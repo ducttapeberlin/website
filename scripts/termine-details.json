@@ -1,6 +1,6 @@
 {
  "https://rausgegangen.de/events/a-berlin-drag-queens-christmas-show-0/": {
-  "fetched": "2026-11-28T14:18:03+01:00",
+  "fetched": "2026-11-28T22:05:48+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -111,7 +111,7 @@
   "tickets_ok": true
  },
  "https://rausgegangen.de/events/a-berlin-drag-queens-christmas-show-1/": {
-  "fetched": "2026-11-28T14:18:03+01:00",
+  "fetched": "2026-11-28T22:05:48+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -228,16 +228,16 @@
   "tickets": "a-berlin-drag-queens-christmas-show-1",
   "tickets_ok": true
  },
- "https://rausgegangen.de/events/christmas-brunch-1/": {
-  "fetched": "2026-11-28T14:18:03+01:00",
+ "https://rausgegangen.de/events/alternative-berlin-tour-subkultur-street-art-underground-eng-9/": {
+  "fetched": "2026-11-28T22:05:48+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "CHRISTMAS BRUNCH | Mit Live-Musik & KinderbetreuungNach einer längeren Pause kehrt unser Brunch einmalig im Dezember als festliches Special zurück.Genießt frisch zubereitete italienische und internationale Köstlichkeiten, begleitet von leckeren Drinks in unserem Loft-Ambiente.Freut euch unter anderem auf cremige Burrata auf sizilianischer Datteltomatencreme, hausgemachte Blinis mit geräuchertem Lachs und unsere legendäre Porchetta nach Ariccia-Style – und vieles mehr aus unserem vielfältigen Brunchbuffet.Am 06.12.2026 sorgt Live-Musik der Konzertviolinistin Tjaša Kastelic ﻿für festlichen Adventszauber.﻿Für Kinder von 3 bis 11 Jahren bieten wir eine Betreuung im separaten Loft „La Cucina“ mit Spielen und eigenem Buffet an.Informationen:Kinder 0–2 Jahre kostenfrei (ohne Betreuung)Keine Garantie für 2er-Tische | Platzierung auch in Lounge-Bereichen möglichKeine Parkplätze vor Ort, nur KartenzahlungGruppen ab 10 Personen bitten wir um separate AnfrageKontakt: reservierung@fabrik23.com | +49 171 1291402Buche heute und storniere bis 48 Stunden vorher kostenlos! ",
-   "endDate": "2026-12-06T14:30+0100",
+   "description": "Diese Tour zeigt die Seite von Berlin, die in keinem Reiseführer steht. Ein Guide aus der Szene führt dich durch Mitte, Kreuzberg und Friedrichshain und erzählt von Street Art, Punk, Techno-Underground und der Hausbesetzerszene. Unterwegs geht es zu Orten wie dem Haus Schwarzenberg, dem YAAM, dem Baumhaus an der Mauer und dem Künstlerhaus Bethanien. Gut zu wissen: Die Tour findet nur auf Englisch statt.Dauer: ca. 3 StundenAb 12 JahrenTreffpunkt: Rathausstraße 6, 10178 BerlinMitbringen: ein AB-Einzelfahrschein für die Öffis und Kleidung passend zum Wetter, eventuell einen RegenschirmBarrierefreiheit: Die Tour ist zu Fuß und mit öffentlichen Verkehrsmitteln unterwegs. Bitte vorab beim Veranstalter nachfragen. Tickets gibt es über Truestory.",
+   "endDate": "2026-12-04T14:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/FhDohmnTjq9YNALVb9sQ_fabrik23-44-2.jpg"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/Bn0K4RR8S8y26b9PYae8_imgi4pxl20231228151726614-1480x710.jpg"
    ],
    "location": {
     "@type": "Place",
@@ -245,24 +245,29 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "13347",
-     "streetAddress": "Gerichtstraße 23"
+     "postalCode": "10178",
+     "streetAddress": "Rathausstraße 6"
     },
-    "name": "Fabrik 23"
+    "name": "Treffpunkt Alternative Berlin Tours (Rathausstraße)"
    },
-   "name": "CHRISTMAS BRUNCH | Mit Live-Musik & Kinderbetreuung",
+   "name": "Alternative Berlin Tour: Subkultur, Street Art & Underground (English)",
    "offers": {
     "@type": "Offer",
-    "price": "59.00",
+    "price": "20.00",
     "priceCurrency": "EUR",
-    "url": "https://www.tickettailor.com/events/fabrik23gmbh1",
-    "validFrom": "2026-12-06T11:00+0100"
+    "url": "https://de.truestory.com/erlebe/alternative-berlin-tour-1/?utm_source=rausgegangen&utm_medium=affiliate&utm_campaign=rausgegangen&utm_content=alternative-berlin-tour-1",
+    "validFrom": "2026-12-04T11:00+0100"
    },
-   "startDate": "2026-12-06T11:00+0100"
+   "organizer": {
+    "@type": "Organization",
+    "name": "Team - TrueStory Living Experiences Germany GmbH",
+    "url": "https://rausgegangen.de/organizations/p-team-truestory-living-experiences-germany-gmbh/"
+   },
+   "startDate": "2026-12-04T11:00+0100"
   }
  },
  "https://rausgegangen.de/events/cosmopolitan-disco-all-night-1/": {
-  "fetched": "2026-11-28T14:18:03+01:00",
+  "fetched": "2026-11-28T22:05:48+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -286,9 +291,9 @@
    "name": "Cosmopolitan - Disco All Night",
    "offers": {
     "@type": "AggregateOffer",
-    "highPrice": "15.44",
+    "highPrice": "17.00",
     "lowPrice": "5.00",
-    "offerCount": 5,
+    "offerCount": 6,
     "offers": [
      {
       "@type": "Offer",
@@ -324,6 +329,13 @@
       "name": "Last Call",
       "price": "15.44",
       "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Abendkasse",
+      "price": "17.00",
+      "priceCurrency": "EUR"
      }
     ],
     "priceCurrency": "EUR"
@@ -351,7 +363,7 @@
   "tickets_ok": true
  },
  "https://rausgegangen.de/events/drag-bingo-bademeister-bar-by-duct-tape-3/": {
-  "fetched": "2026-11-28T14:18:03+01:00",
+  "fetched": "2026-11-28T22:05:48+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -398,7 +410,7 @@
   "seen": "2026-10-27T20:46:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-23/": {
-  "fetched": "2026-11-28T14:18:03+01:00",
+  "fetched": "2026-11-28T22:05:48+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -443,7 +455,7 @@
   "seen": "2026-10-20T15:24:41+02:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-24/": {
-  "fetched": "2026-11-28T14:18:03+01:00",
+  "fetched": "2026-11-28T22:05:48+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -490,7 +502,7 @@
   "seen": "2026-11-15T18:52:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-0/": {
-  "fetched": "2026-11-28T14:18:03+01:00",
+  "fetched": "2026-11-28T22:05:48+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -528,7 +540,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-1/": {
-  "fetched": "2026-11-28T14:18:03+01:00",
+  "fetched": "2026-11-28T22:05:48+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -566,7 +578,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-2/": {
-  "fetched": "2026-11-28T14:18:03+01:00",
+  "fetched": "2026-11-28T22:05:48+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -604,7 +616,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-3/": {
-  "fetched": "2026-11-28T14:18:03+01:00",
+  "fetched": "2026-11-28T22:05:48+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -642,7 +654,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-4/": {
-  "fetched": "2026-11-28T14:18:03+01:00",
+  "fetched": "2026-11-28T22:05:48+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -680,7 +692,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-5/": {
-  "fetched": "2026-11-28T14:18:03+01:00",
+  "fetched": "2026-11-28T22:05:48+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -718,7 +730,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-brunch-christmas-edition-sponsored-by-fritz-kola-0/": {
-  "fetched": "2026-11-28T14:18:03+01:00",
+  "fetched": "2026-11-28T22:05:48+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -769,7 +781,7 @@
   "seen": "2026-10-27T20:46:24+01:00"
  },
  "https://rausgegangen.de/events/duct-tape-11/": {
-  "fetched": "2026-11-28T14:18:03+01:00",
+  "fetched": "2026-11-28T22:05:48+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -803,117 +815,8 @@
   "tickets": "duct-tape-11",
   "tickets_ok": false
  },
- "https://rausgegangen.de/events/fritzsessions-vol-30-mit-edo-saiya-alice-stark-hank-234-lott-0/": {
-  "fetched": "2026-11-28T14:18:03+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Zwischen Hyperpop, Rap und Pop steht bei den FritzSessions ein Line up, das eher nach offenem Tab Chaos als nach sauberem Genre klingt. Und mittendrin EDO SAIYA so nah zu hören, obwohl er sonst längst größere Räume füllt 👀",
-   "endDate": "2026-12-15T05:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/d087df08f6ed4b1fad006de9a423abe6_16x9_fritz_sessions_30_141226-abnahme-neu.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10997",
-     "streetAddress": "Im U-Bhf. Schlesisches Tor"
-    },
-    "name": "Bi Nuu"
-   },
-   "name": "FritzSessions, Vol. 30 mit EDO SAIYA, ALICE STARK, HANK, 234, LOTTA & TOSHA",
-   "offers": {
-    "@type": "Offer",
-    "availability": "https://schema.org/InStock",
-    "price": "14.00",
-    "priceCurrency": "EUR",
-    "url": "https://t.rausgegangen.de/tickets/fritzsessions-vol-30-mit-edo-saiya-alice-stark-hank-234-lott",
-    "validFrom": "2026-11-16T16:30+0100"
-   },
-   "organizer": [
-    {
-     "@type": "Organization",
-     "name": "Bi Nuu",
-     "url": "https://rausgegangen.de/organizations/httpswwwfestsaalshopprodukte474-tickets-muito-kaballa-bi-nuu/"
-    },
-    {
-     "@type": "Organization",
-     "name": "Fritz vom rbb",
-     "url": "https://rausgegangen.de/organizations/fritz-vom-rbb/"
-    }
-   ],
-   "performer": [
-    {
-     "@type": "PerformingGroup",
-     "name": "234"
-    },
-    {
-     "@type": "PerformingGroup",
-     "name": "Alice Stark"
-    },
-    {
-     "@type": "PerformingGroup",
-     "name": "Edo Saiya"
-    }
-   ],
-   "startDate": "2026-12-14T18:00+0100"
-  }
- },
- "https://rausgegangen.de/events/hive-tea-drag-shows-on-the-roof-hosted-by-gieza-poke-vamilie-0/": {
-  "fetched": "2026-11-28T14:18:03+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Zwischen Advent und Drag passt mehr zusammen, als Mariah Carey uns weismachen will. Gieza Poke übernimmt das Hosting, später schiebt Emorine elektronische Tracks auf den Tanzboden 🌈",
-   "endDate": "2026-11-29T01:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/15Yee8aDTmaRZzqHXSzL_90063785011487566309798371448053202981528962n.jpeg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "12043",
-     "streetAddress": "Karl-Marx-Straße 66"
-    },
-    "name": "KLUNKERKRANICH"
-   },
-   "name": "HIVE TEA * DRAG SHOWS ON THE ROOF hosted by Gieza Poke | Vamilienfa†er & Emorine [DJ Sets]",
-   "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": "10.14",
-    "lowPrice": "1.66",
-    "offerCount": 2,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Regulär",
-      "price": "10.14",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Social Access Ticket",
-      "price": "1.66",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
-   },
-   "startDate": "2026-11-28T18:00+0100"
-  }
- },
  "https://rausgegangen.de/events/house-of-pride-hop-berlin-the-main-party-of-berlin-pride-0/": {
-  "fetched": "2026-11-28T14:18:03+01:00",
+  "fetched": "2026-11-28T22:05:48+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -1002,56 +905,8 @@
   "tickets": "house-of-pride-hop-berlin-the-main-party-of-berlin-pride",
   "tickets_ok": true
  },
- "https://rausgegangen.de/events/jacob-fortyhands-munster-barking-up-the-tree-of-life-tour-20-4/": {
-  "fetched": "2026-11-28T14:18:03+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Sie kommen aus einem Familienprojekt und stehen live oft zu siebt auf der Bühne, mitten in einer Zeit, in der sonst eher alles klein gehalten wird. Jacob Fortyhands drehen diesen Kontrast einfach um 👀",
-   "endDate": "2027-09-14T06:00+0200",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/FLfZP0SOuyspxBqiKHFA_image00004-kopie-komprimiert.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10777",
-     "streetAddress": "Nollendorfplatz 5"
-    },
-    "name": "Mikropol"
-   },
-   "name": "Jacob Fortyhands - Barking up the tree of life Tour 2027",
-   "offers": {
-    "@type": "Offer",
-    "price": 0,
-    "priceCurrency": "EUR",
-    "url": "https://www.eventim.de/artist/jacob-fortyhands/",
-    "validFrom": "2027-09-13T20:00+0200"
-   },
-   "organizer": {
-    "@type": "Organization",
-    "name": "PRK Dreamhaus",
-    "url": "https://rausgegangen.de/organizations/dreamhaus/"
-   },
-   "performer": [
-    {
-     "@type": "PerformingGroup",
-     "name": "Jacob Fortyhands"
-    },
-    {
-     "@type": "PerformingGroup",
-     "name": "Jacob Fortyhands"
-    }
-   ],
-   "startDate": "2027-09-13T20:00+0200"
-  }
- },
  "https://rausgegangen.de/events/jung-fesch-das-drag-fruhschoppen-im-wirtshaus-fesch-1/": {
-  "fetched": "2026-11-28T14:18:03+01:00",
+  "fetched": "2026-11-28T22:05:48+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -1107,16 +962,16 @@
   "tickets": "jung-fesch-das-drag-fruhschoppen-im-wirtshaus-fesch-1",
   "tickets_ok": true
  },
- "https://rausgegangen.de/events/love-at-first-slide-berlin-power-point-dating-by-rausgegange-14/": {
-  "fetched": "2026-11-28T14:18:03+01:00",
+ "https://rausgegangen.de/events/liyos-first-headliner-show-1/": {
+  "fetched": "2026-11-28T22:05:48+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Wir bringen mit LOVE AT FIRST SLIDE Dating auf die Bühne: Freund:innen stellen in kurzen Power Point Präsentationen ihre Lieblingssingle vor – charmant, humorvoll und ganz ohne Swipe. Nach den witzigen Pitches kannst du bei Speed-Dating und Barabend neue Begegnungen entdecken. 💘🎤💫",
-   "endDate": "2026-12-02T23:30+0100",
+   "description": "Erste eigene Headliner Show, und LIYO bringt sie genau zum EP Release auf die Bühne. Zwischen Ex Ärger und Systemkritik dürfte das eher ein Abend zum Mitschreien als zum höflichen Nicken werden ⚡",
+   "endDate": "2027-02-20T05:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/G4DW5S6EQHOrXfM562GP_lafsbannerappstraight-2-5.png"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/2a1078d0064a48a09f243860f828f319_liyo-quer_jola-wittekopf.jpg"
    ],
    "location": {
     "@type": "Place",
@@ -1124,83 +979,121 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10625",
-     "streetAddress": "Kantstraße 127"
+     "postalCode": "10999",
+     "streetAddress": "Skalitzer Str. 134"
     },
-    "name": "Dufte Berlin"
+    "name": "Monarch"
    },
-   "name": "LOVE AT FIRST SLIDE Berlin | Power Point Dating by Rausgegangen 💖",
+   "name": "LIYO’S FIRST HEADLINER SHOW?????",
    "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": "19.50",
-    "lowPrice": "10.00",
-    "offerCount": 5,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Presenterticket",
-      "price": "10.00",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Publikum Ticket | Ich bin eine hetero Frau",
-      "price": "19.50",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Publikum Ticket | Ich bin ein hetero Mann",
-      "price": "19.50",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Publikum Ticket | Ich bin queer",
-      "price": "19.50",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Mitgegangen",
-      "price": "3.80",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
+    "@type": "Offer",
+    "availability": "https://schema.org/InStock",
+    "price": "26.04",
+    "priceCurrency": "EUR",
+    "url": "https://t.rausgegangen.de/tickets/liyos-first-headliner-show",
+    "validFrom": "2026-11-24T10:50+0100"
    },
    "organizer": [
     {
      "@type": "Organization",
-     "name": "LOVE AT FIRST SLIDE BERLIN by Rausgegangen",
-     "url": "https://rausgegangen.de/organizations/love-at-first-slide-berlin-by-rausgegangen/"
+     "name": "eskapaden booking",
+     "url": "https://rausgegangen.de/organizations/page-for-team-eskapaden-booking-1/"
     },
     {
      "@type": "Organization",
-     "name": "Love at first Slide by Rausgegangen",
-     "url": "https://rausgegangen.de/organizations/page-for-team-love-at-first-slide-by-rausgegangen/"
+     "name": "Marc Feldmann",
+     "url": "https://rausgegangen.de/organizations/marc-feldmann/"
     },
     {
      "@type": "Organization",
-     "name": "LOVE AT FIRST SLIDE by Rausgegangen",
-     "url": "https://rausgegangen.de/organizations/love-at-first-slide-by-rausgegangen/"
-    },
-    {
-     "@type": "Organization",
-     "name": "Team Rausgegangen",
-     "url": "https://rausgegangen.de/organizations/team-rausgegangen/"
+     "name": "Nur2 Productions GmbH",
+     "url": "https://rausgegangen.de/organizations/nur2-productions-gmbh/"
     }
    ],
-   "startDate": "2026-12-02T19:00+0100"
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "LIYO"
+   },
+   "startDate": "2027-02-19T19:30+0100"
+  }
+ },
+ "https://rausgegangen.de/events/nnavy-1/": {
+  "fetched": "2026-11-28T22:05:48+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Zwischen Soul, R&B und Jazz steht bei NNAVY vor allem diese Stimme im Raum, die man schon von COLORSxSTUDIOS kennt. Gerade startet sie mit ihrem Debütalbum I’ll Wait For You in ein neues Kapitel 🎟️",
+   "endDate": "2027-04-28T22:00+0200",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/040868a2185c491397fa4742df7c6edf_nnavy_spring2027_1920x1080_de.jpg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10997",
+     "streetAddress": "Skalitzer Strasse 85-86"
+    },
+    "name": "Privatclub Berlin"
+   },
+   "name": "NNAVY // SUPPORT: AKA KELZZ",
+   "offers": {
+    "@type": "Offer",
+    "price": "29.50",
+    "priceCurrency": "EUR",
+    "url": "https://www.reservix.de/tickets-nnavy-ill-wait-for-you-spring-tour-2027-in-berlin-privatclub-berlin-am-28-4-2027/e2635191",
+    "validFrom": "2027-04-28T19:00+0200"
+   },
+   "organizer": {
+    "@type": "Organization",
+    "name": "RBK Fusion",
+    "url": "https://rausgegangen.de/organizations/rbk-fusion/"
+   },
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "NNAVY"
+   },
+   "startDate": "2027-04-28T19:00+0200"
+  }
+ },
+ "https://rausgegangen.de/events/paul-van-dyk-7/": {
+  "fetched": "2026-11-28T22:05:48+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Paul van Dyk kommt am 23. Januar 2027 in die Uber Eats Music Hall und verwandelt die Berliner Halle in einen riesigen Club.Der DJ und Produzent verbindet euphorische Melodien mit treibenden Beats. Mit Tracks wie „For An Angel“ hat er die elektronische Tanzmusik geprägt und eine der bekanntesten Trance-Hymnen geschaffen.🎫 Tickets gibt’s ab sofort bei axs.com/de.",
+   "endDate": "2027-01-24T05:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/83e5251d6d004fe6a316cba10ec14b8d_rausgegangen-3.png"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10243",
+     "streetAddress": "Uber-Platz"
+    },
+    "name": "Uber Eats Music Hall"
+   },
+   "name": "Paul van Dyk",
+   "offers": {
+    "@type": "Offer",
+    "price": "52.15",
+    "priceCurrency": "EUR",
+    "url": "https://www.axs.com/de/events/1479524/paul-van-dyk-tickets?cpch=Affiliate_Rausgegangen&cpcn=AXSDE_20261125_Affiliate_Rausgegangen_Paul-van-Dyk_BER_2027&cpdn=AXSDE_20261125_Affiliate_Rausgegangen_Paul-van-Dyk_BER_2027",
+    "validFrom": "2027-01-23T21:00+0100"
+   },
+   "startDate": "2027-01-23T21:00+0100"
   }
  },
  "https://rausgegangen.de/events/sleigh-queens-a-very-christmas-drag-show-0/": {
-  "fetched": "2026-11-28T14:18:03+01:00",
+  "fetched": "2026-11-28T22:05:48+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -1238,16 +1131,16 @@
   },
   "seen": "2026-11-15T18:52:24+01:00"
  },
- "https://rausgegangen.de/events/sojawachs-duftkerzen-gieen-bei-the-bequem-2/": {
-  "fetched": "2026-11-28T14:18:03+01:00",
+ "https://rausgegangen.de/events/speed-dating-berlin-30-45-jahre-0/": {
+  "fetched": "2026-11-28T22:05:48+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Gieß deine eigene Duftkerze: Bei the bequem in Kreuzberg zeigt dir Gründerin Anastasia Schritt für Schritt, wie aus pflanzlichem Sojawachs und ausgewählten Duftölen deine persönliche Kerze entsteht.Du erfährst, worauf es bei den Rohstoffen ankommt, wie Düfte im Raum wirken und wie du Docht und Wachs richtig verarbeitest. Bei Tee oder Kaffee und Gebäck wählst du deinen Duft und gießt die Kerze selbst. Am Ende nimmst du sie mit nach Hause.Inklusive: Kerzenworkshop (ca. 1,5 Stunden), Einführung in Kerzenhandwerk und Duftöle, alle Materialien inkl. 100 % Sojawachs, Tee, Kaffee, Wasser und Gebäck, deine selbst gegossene Duftkerze.Gut zu wissen: Der Workshop findet auf Englisch statt. Ab 16 Jahren.Hinter the bequem steht Anastasia, die seit 2017 in Berlin lebt. Weil sie selten den passenden Raumduft fand, entwickelte sie eigene Rezepturen und vertiefte ihr Wissen 2022 am Parfümerie-Institut in Südfrankreich.Den Workshop gibt es auch als Geschenkgutschein bei Truestory – der Gutschein kommt direkt per E-Mail.",
-   "endDate": "2026-12-16T20:15+0100",
+   "description": "Swipen fällt aus, stattdessen sitzt Du alle paar Minuten schon dem nächsten Menschen gegenüber. Für die Gespräche gibt es kleine Anstöße, danach bleibt noch Zeit fürs Weiterreden 🙂",
+   "endDate": "2026-12-08T23:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/MyejuntaRsieaGTsycL6_dsc0908-5vsco-copy.JPG"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/YHsOcABSsCHTKph7xjgw_speeddating260806templatebannerapp-1-1.png"
    ],
    "location": {
     "@type": "Place",
@@ -1255,25 +1148,48 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10965",
-     "streetAddress": "Kreuzbergstraße 8"
+     "postalCode": "10625",
+     "streetAddress": "Kantstraße 127"
     },
-    "name": "the bequem"
+    "name": "Dufte Berlin"
    },
-   "name": "Sojawachs-Duftkerzen gießen bei the bequem",
+   "name": "SPEED DATING Berlin | 30 - 45 Jahre | by Rausgegangen",
    "offers": {
-    "@type": "Offer",
-    "price": "50.00",
-    "priceCurrency": "EUR",
-    "url": "https://de.truestory.com/erlebe/duftkerzen-giessen-the-beqeuem/?utm_source=rausgegangen&utm_medium=affiliate&utm_campaign=rausgegangen&utm_content=duftkerzen-giessen-the-beqeuem",
-    "validFrom": "2026-12-16T18:30+0100"
+    "@type": "AggregateOffer",
+    "highPrice": null,
+    "lowPrice": null,
+    "offerCount": 2,
+    "offers": [
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Ticket | Ich bin ein Mann",
+      "price": "24.90",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Ticket | Ich bin eine Frau",
+      "price": "24.90",
+      "priceCurrency": "EUR"
+     }
+    ],
+    "priceCurrency": "EUR"
    },
-   "organizer": {
-    "@type": "Organization",
-    "name": "Team - TrueStory Living Experiences Germany GmbH",
-    "url": "https://rausgegangen.de/organizations/p-team-truestory-living-experiences-germany-gmbh/"
-   },
-   "startDate": "2026-12-16T18:30+0100"
+   "organizer": [
+    {
+     "@type": "Organization",
+     "name": "Rausgegangen Events",
+     "url": "https://rausgegangen.de/organizations/rausgegangen-events/"
+    },
+    {
+     "@type": "Organization",
+     "name": "Speed Dating by Rausgegangen",
+     "url": "https://rausgegangen.de/organizations/speed-dating-by-rausgegangen/"
+    }
+   ],
+   "startDate": "2026-12-08T19:30+0100"
   }
  }
 }

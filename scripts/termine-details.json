@@ -228,44 +228,6 @@
   "tickets": "a-berlin-drag-queens-christmas-show-1",
   "tickets_ok": true
  },
- "https://rausgegangen.de/events/alternative-berlin-tour-subkultur-street-art-underground-eng-9/": {
-  "fetched": "2026-11-28T22:05:48+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Diese Tour zeigt die Seite von Berlin, die in keinem Reiseführer steht. Ein Guide aus der Szene führt dich durch Mitte, Kreuzberg und Friedrichshain und erzählt von Street Art, Punk, Techno-Underground und der Hausbesetzerszene. Unterwegs geht es zu Orten wie dem Haus Schwarzenberg, dem YAAM, dem Baumhaus an der Mauer und dem Künstlerhaus Bethanien. Gut zu wissen: Die Tour findet nur auf Englisch statt.Dauer: ca. 3 StundenAb 12 JahrenTreffpunkt: Rathausstraße 6, 10178 BerlinMitbringen: ein AB-Einzelfahrschein für die Öffis und Kleidung passend zum Wetter, eventuell einen RegenschirmBarrierefreiheit: Die Tour ist zu Fuß und mit öffentlichen Verkehrsmitteln unterwegs. Bitte vorab beim Veranstalter nachfragen. Tickets gibt es über Truestory.",
-   "endDate": "2026-12-04T14:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/Bn0K4RR8S8y26b9PYae8_imgi4pxl20231228151726614-1480x710.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10178",
-     "streetAddress": "Rathausstraße 6"
-    },
-    "name": "Treffpunkt Alternative Berlin Tours (Rathausstraße)"
-   },
-   "name": "Alternative Berlin Tour: Subkultur, Street Art & Underground (English)",
-   "offers": {
-    "@type": "Offer",
-    "price": "20.00",
-    "priceCurrency": "EUR",
-    "url": "https://de.truestory.com/erlebe/alternative-berlin-tour-1/?utm_source=rausgegangen&utm_medium=affiliate&utm_campaign=rausgegangen&utm_content=alternative-berlin-tour-1",
-    "validFrom": "2026-12-04T11:00+0100"
-   },
-   "organizer": {
-    "@type": "Organization",
-    "name": "Team - TrueStory Living Experiences Germany GmbH",
-    "url": "https://rausgegangen.de/organizations/p-team-truestory-living-experiences-germany-gmbh/"
-   },
-   "startDate": "2026-12-04T11:00+0100"
-  }
- },
  "https://rausgegangen.de/events/cosmopolitan-disco-all-night-1/": {
   "fetched": "2026-11-28T22:05:48+01:00",
   "ld": {
@@ -361,6 +323,38 @@
   "seen": "2026-10-20T15:24:41+02:00",
   "tickets": "cosmopolitan-disco-all-night-1",
   "tickets_ok": true
+ },
+ "https://rausgegangen.de/events/dein-moment-dein-wein-die-mosel-zu-gast-in-berlin-0/": {
+  "fetched": "2026-11-29T03:20:27+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Schieferboden und steile Hänge sind weit weg, im Glas landet trotzdem Mosel. In Berliner Weinläden und Restaurants kannst Du Rieslinge der Region probieren und Dich einmal quer durch diese Weingegend kosten 👩🏻‍🍳",
+   "endDate": "2026-12-20T00:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/leL5ZuVfRYiO3x90gloF_2.png"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": null,
+     "streetAddress": null
+    },
+    "name": "Berlin"
+   },
+   "name": "Dein Moment. Dein Wein: Die Mosel zu Gast in Berlin",
+   "offers": {
+    "@type": "Offer",
+    "price": "0.00",
+    "priceCurrency": "EUR",
+    "validFrom": "2026-12-07T00:00+0100"
+   },
+   "startDate": "2026-12-07T00:00+0100"
+  }
  },
  "https://rausgegangen.de/events/drag-bingo-bademeister-bar-by-duct-tape-3/": {
   "fetched": "2026-11-28T22:05:48+01:00",
@@ -962,103 +956,6 @@
   "tickets": "jung-fesch-das-drag-fruhschoppen-im-wirtshaus-fesch-1",
   "tickets_ok": true
  },
- "https://rausgegangen.de/events/liyos-first-headliner-show-1/": {
-  "fetched": "2026-11-28T22:05:48+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Erste eigene Headliner Show, und LIYO bringt sie genau zum EP Release auf die Bühne. Zwischen Ex Ärger und Systemkritik dürfte das eher ein Abend zum Mitschreien als zum höflichen Nicken werden ⚡",
-   "endDate": "2027-02-20T05:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/2a1078d0064a48a09f243860f828f319_liyo-quer_jola-wittekopf.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10999",
-     "streetAddress": "Skalitzer Str. 134"
-    },
-    "name": "Monarch"
-   },
-   "name": "LIYO’S FIRST HEADLINER SHOW?????",
-   "offers": {
-    "@type": "Offer",
-    "availability": "https://schema.org/InStock",
-    "price": "26.04",
-    "priceCurrency": "EUR",
-    "url": "https://t.rausgegangen.de/tickets/liyos-first-headliner-show",
-    "validFrom": "2026-11-24T10:50+0100"
-   },
-   "organizer": [
-    {
-     "@type": "Organization",
-     "name": "eskapaden booking",
-     "url": "https://rausgegangen.de/organizations/page-for-team-eskapaden-booking-1/"
-    },
-    {
-     "@type": "Organization",
-     "name": "Marc Feldmann",
-     "url": "https://rausgegangen.de/organizations/marc-feldmann/"
-    },
-    {
-     "@type": "Organization",
-     "name": "Nur2 Productions GmbH",
-     "url": "https://rausgegangen.de/organizations/nur2-productions-gmbh/"
-    }
-   ],
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "LIYO"
-   },
-   "startDate": "2027-02-19T19:30+0100"
-  }
- },
- "https://rausgegangen.de/events/nnavy-1/": {
-  "fetched": "2026-11-28T22:05:48+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Zwischen Soul, R&B und Jazz steht bei NNAVY vor allem diese Stimme im Raum, die man schon von COLORSxSTUDIOS kennt. Gerade startet sie mit ihrem Debütalbum I’ll Wait For You in ein neues Kapitel 🎟️",
-   "endDate": "2027-04-28T22:00+0200",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/040868a2185c491397fa4742df7c6edf_nnavy_spring2027_1920x1080_de.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10997",
-     "streetAddress": "Skalitzer Strasse 85-86"
-    },
-    "name": "Privatclub Berlin"
-   },
-   "name": "NNAVY // SUPPORT: AKA KELZZ",
-   "offers": {
-    "@type": "Offer",
-    "price": "29.50",
-    "priceCurrency": "EUR",
-    "url": "https://www.reservix.de/tickets-nnavy-ill-wait-for-you-spring-tour-2027-in-berlin-privatclub-berlin-am-28-4-2027/e2635191",
-    "validFrom": "2027-04-28T19:00+0200"
-   },
-   "organizer": {
-    "@type": "Organization",
-    "name": "RBK Fusion",
-    "url": "https://rausgegangen.de/organizations/rbk-fusion/"
-   },
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "NNAVY"
-   },
-   "startDate": "2027-04-28T19:00+0200"
-  }
- },
  "https://rausgegangen.de/events/paul-van-dyk-7/": {
   "fetched": "2026-11-28T22:05:48+01:00",
   "ld": {
@@ -1131,16 +1028,16 @@
   },
   "seen": "2026-11-15T18:52:24+01:00"
  },
- "https://rausgegangen.de/events/speed-dating-berlin-30-45-jahre-0/": {
-  "fetched": "2026-11-28T22:05:48+01:00",
+ "https://rausgegangen.de/events/ubin-eoh-honey-blondie-lesung-2027-0/": {
+  "fetched": "2026-11-29T03:20:27+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Swipen fällt aus, stattdessen sitzt Du alle paar Minuten schon dem nächsten Menschen gegenüber. Für die Gespräche gibt es kleine Anstöße, danach bleibt noch Zeit fürs Weiterreden 🙂",
-   "endDate": "2026-12-08T23:00+0100",
+   "description": "Ein Berlin der 90er, erzählt über eine Freundschaft, die lange nachwirkt. Ubin Eoh liest aus ihrem Debütroman Honey & Blondie und bringt genau diesen persönlichen Ton mit, den man aus ihrem Podcast kennt 💌",
+   "endDate": "2027-02-04T05:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/YHsOcABSsCHTKph7xjgw_speeddating260806templatebannerapp-1-1.png"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/vwFM8GdSDidLXCZmOCKA_eohubincnevenallgeier.png"
    ],
    "location": {
     "@type": "Place",
@@ -1148,48 +1045,25 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10625",
-     "streetAddress": "Kantstraße 127"
+     "postalCode": "10119",
+     "streetAddress": "Schönhauser Allee 176"
     },
-    "name": "Dufte Berlin"
+    "name": "Pfefferberg Theater"
    },
-   "name": "SPEED DATING Berlin | 30 - 45 Jahre | by Rausgegangen",
+   "name": "Ubin Eoh /// Honey & Blondie - Lesung 2027",
    "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": null,
-    "lowPrice": null,
-    "offerCount": 2,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Ticket | Ich bin ein Mann",
-      "price": "24.90",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Ticket | Ich bin eine Frau",
-      "price": "24.90",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
+    "@type": "Offer",
+    "price": "24.80",
+    "priceCurrency": "EUR",
+    "url": "https://www.eventim.de/noapp/event/ubin-eoh-lesung-honey-blondie-literatur-live-pfefferberg-theater-22383841/?affiliate=AAG&utm_campaign=allartistsagency&utm_source=AAG&utm_medium=dp",
+    "validFrom": "2027-02-03T20:00+0100"
    },
-   "organizer": [
-    {
-     "@type": "Organization",
-     "name": "Rausgegangen Events",
-     "url": "https://rausgegangen.de/organizations/rausgegangen-events/"
-    },
-    {
-     "@type": "Organization",
-     "name": "Speed Dating by Rausgegangen",
-     "url": "https://rausgegangen.de/organizations/speed-dating-by-rausgegangen/"
-    }
-   ],
-   "startDate": "2026-12-08T19:30+0100"
+   "organizer": {
+    "@type": "Organization",
+    "name": "All Artists Agency",
+    "url": "https://rausgegangen.de/organizations/all-artists-agency-1/"
+   },
+   "startDate": "2027-02-03T20:00+0100"
   }
  }
 }

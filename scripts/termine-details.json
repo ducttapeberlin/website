@@ -1,6 +1,6 @@
 {
  "https://rausgegangen.de/events/a-berlin-drag-queens-christmas-show-0/": {
-  "fetched": "2026-11-28T22:05:48+01:00",
+  "fetched": "2026-11-29T11:42:20+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -111,7 +111,7 @@
   "tickets_ok": true
  },
  "https://rausgegangen.de/events/a-berlin-drag-queens-christmas-show-1/": {
-  "fetched": "2026-11-28T22:05:48+01:00",
+  "fetched": "2026-11-29T11:42:20+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -228,8 +228,46 @@
   "tickets": "a-berlin-drag-queens-christmas-show-1",
   "tickets_ok": true
  },
+ "https://rausgegangen.de/events/berlinale-spotlight-forum-chronos-fluss-der-zeit-0/": {
+  "fetched": "2026-11-29T11:42:20+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "„Sarmatische Zeit“ heißt der Gedichtband von Johannes Bobrowski, der für Volker Koepp zum poetischen wie persönlichen Leitmotiv für diese bildstarke wie weitläufige Sondierung einer Region zwischen Ostsee und Schwarzem Meer, entlang der Ströme Memel, Dnister und Pruth wird. Herkunfts-, Sehnsuchts- und Tatort zugleich: Sammelbecken unterschiedlicher Kulturen und Zugehörigkeiten, über ein halbes Jahrhundert Bezugs- und Fluchtpunkt im Schaffen des großen Chronisten sowie Schauplatz wiederkehrender Grausamkeit und Vernichtung. Die Rückkehr zum eigenen Werk mit neuen und alten Weggefährtinnen und Weggefährten wird zur gleichzeitigen Rückschau und Reaktualisierung.Wie durch Delta-Arme entstehen Verbindungen zur deutschen Geschichte und zum gesamteuropäischen Kontext, zwischen Vergangenheit und Gegenwart. Und für einen langen Augenblick scheint in diesem Fluss die Zeit erschreckend stillzustehen, denn spätestens seit Beginn des russischen Angriffskriegs auf die Ukraine 2022 ist das Echo der dieser Region eingeschriebenen Gewalterfahrung nicht mehr zu überhören. Was seinen Ursprung in Gedichten über das Memelland nimmt, entwickelt sich zu einer epochalen Kontemplation über den Menschen in Zeit und Raum.  Volker KoeppGeboren 1944 in Stettin, aufgewachsen in Berlin. Nach einer Ausbildung zum Maschinenschlosser studierte Volker Koepp an der TU Dresden, anschließend an der Deutschen Hochschule für Filmkunst in Babelsberg. Von 1970 bis 1991 war er als Regisseur am DEFA-Studio für Dokumentarfilm beschäftigt. Seither ist er als freier Regisseur, Autor, Produzent sowie in der Lehre tätig. Volker Koepp war mehrfach im Berlinale Forum zu Gast. Neben diversen Auszeichnungen für sein filmisches Werk erhielt er 2014 das Bundesverdienstkreuz 1. Klasse und wurde 2021 Ehrenmitglied der Deutschen Filmakademie.PROGRAMM Begrüßung Dr. Roland Borchers, Direktor, Dokumentationszentrum Flucht, Vertreibung, Versöhnung (Berlin)FilmvorführungChronos – Fluss der ZeitVon: Volker Koepp, Regie, BuchLand: Deutschland 2026Sprache: Deutsch, Ukrainisch, Litauisch, Belarussisch, Russisch, Rumänisch (mit deutschen Untertiteln)Dauer: 200 MinutenFilmgesprächVolker Koepp, RegisseurModeration: Barbara Wurm, Leiterin Berlinale Forum (Berlin) WEITERE HINWEISEEinlass: 17.30 UhrSprache: DeutschEINTRITT FREI MIT ANMELDUNG Das Berlinale Spotlight: Panorama Dokumente, Forum & Generation ist eine Kooperation zwischen dem Dokumentationszentrum Flucht, Vertreibung, Versöhnung und dem European Film Market (EFM) der Internationalen Filmfestspiele Berlin.",
+   "endDate": "2026-12-09T22:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/wDCbAMuThyJFRzPkNbAz_chronospresse01.jpg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10963",
+     "streetAddress": "Stresemannstraße 90"
+    },
+    "name": "Dokumentationszentrum Flucht, Vertreibung, Versöhnung"
+   },
+   "name": "Berlinale Spotlight – Forum: Chronos – Fluss der Zeit",
+   "offers": {
+    "@type": "Offer",
+    "price": "0.00",
+    "priceCurrency": "EUR",
+    "url": "https://buchungen.flucht-vertreibung-versoehnung.de/de/tickets/112",
+    "validFrom": "2026-12-09T18:00+0100"
+   },
+   "organizer": {
+    "@type": "Organization",
+    "name": "Dokumentationszentrum Flucht, Vertreibung, Versöhnung",
+    "url": "https://rausgegangen.de/organizations/dokumentationszentrum-flucht-vertreibung-versohnung/"
+   },
+   "startDate": "2026-12-09T18:00+0100"
+  }
+ },
  "https://rausgegangen.de/events/cosmopolitan-disco-all-night-1/": {
-  "fetched": "2026-11-28T22:05:48+01:00",
+  "fetched": "2026-11-29T11:42:20+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -255,51 +293,8 @@
     "@type": "AggregateOffer",
     "highPrice": "17.00",
     "lowPrice": "5.00",
-    "offerCount": 6,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Opening Drop",
-      "price": "5.00",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Halloween 2 for 1",
-      "price": "5.37",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "First Sip",
-      "price": "10.14",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Second Round",
-      "price": "13.32",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Last Call",
-      "price": "15.44",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Abendkasse",
-      "price": "17.00",
-      "priceCurrency": "EUR"
-     }
-    ],
+    "offerCount": 0,
+    "offers": [],
     "priceCurrency": "EUR"
    },
    "organizer": [
@@ -324,16 +319,16 @@
   "tickets": "cosmopolitan-disco-all-night-1",
   "tickets_ok": true
  },
- "https://rausgegangen.de/events/dein-moment-dein-wein-die-mosel-zu-gast-in-berlin-0/": {
-  "fetched": "2026-11-29T03:20:27+01:00",
+ "https://rausgegangen.de/events/die-mehr-oder-weniger-gute-gewinne-gewinn-show-0/": {
+  "fetched": "2026-11-29T11:42:20+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Schieferboden und steile Hänge sind weit weg, im Glas landet trotzdem Mosel. In Berliner Weinläden und Restaurants kannst Du Rieslinge der Region probieren und Dich einmal quer durch diese Weingegend kosten 👩🏻‍🍳",
-   "endDate": "2026-12-20T00:00+0100",
+   "description": "Fernsehen ohne Kamera und ohne Samstag, aber mit genau diesem leicht absurden Spielshowgefühl. Ludwig Otto Henze holt das Publikum mitten rein, und am Ende gehen mehr oder weniger gute Gewinne über den Tisch 🤭",
+   "endDate": "2027-01-21T05:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/leL5ZuVfRYiO3x90gloF_2.png"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/1O9PG9lNTJOBYaLvAmX1_breit.png"
    ],
    "location": {
     "@type": "Place",
@@ -341,23 +336,30 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": null,
-     "streetAddress": null
+     "postalCode": "12435",
+     "streetAddress": "Am Flutgraben 2"
     },
-    "name": "Berlin"
+    "name": "Festsaal Kreuzberg"
    },
-   "name": "Dein Moment. Dein Wein: Die Mosel zu Gast in Berlin",
+   "name": "Die Mehr Oder Weniger Gute Gewinne Gewinn Show",
    "offers": {
     "@type": "Offer",
-    "price": "0.00",
+    "availability": "https://schema.org/InStock",
+    "price": "17.42",
     "priceCurrency": "EUR",
-    "validFrom": "2026-12-07T00:00+0100"
+    "url": "https://www.festsaal.shop/catalog/tickets/584-tickets-die-mehr-oder-weniger-gute-gewinne-gewinn-show-festsaal-kreuzberg-berlin-am-20-01-2027",
+    "validFrom": "2026-11-23T10:43+0100"
    },
-   "startDate": "2026-12-07T00:00+0100"
+   "organizer": {
+    "@type": "Organization",
+    "name": "Festsaal Kreuzberg",
+    "url": "https://rausgegangen.de/organizations/festsaal-kreuzberg-ah-e0rn/"
+   },
+   "startDate": "2027-01-20T19:00+0100"
   }
  },
  "https://rausgegangen.de/events/drag-bingo-bademeister-bar-by-duct-tape-3/": {
-  "fetched": "2026-11-28T22:05:48+01:00",
+  "fetched": "2026-11-29T11:42:20+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -404,7 +406,7 @@
   "seen": "2026-10-27T20:46:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-23/": {
-  "fetched": "2026-11-28T22:05:48+01:00",
+  "fetched": "2026-11-29T11:42:20+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -449,7 +451,7 @@
   "seen": "2026-10-20T15:24:41+02:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-24/": {
-  "fetched": "2026-11-28T22:05:48+01:00",
+  "fetched": "2026-11-29T11:42:20+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -496,7 +498,7 @@
   "seen": "2026-11-15T18:52:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-0/": {
-  "fetched": "2026-11-28T22:05:48+01:00",
+  "fetched": "2026-11-29T11:42:20+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -534,7 +536,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-1/": {
-  "fetched": "2026-11-28T22:05:48+01:00",
+  "fetched": "2026-11-29T11:42:20+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -572,7 +574,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-2/": {
-  "fetched": "2026-11-28T22:05:48+01:00",
+  "fetched": "2026-11-29T11:42:20+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -610,7 +612,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-3/": {
-  "fetched": "2026-11-28T22:05:48+01:00",
+  "fetched": "2026-11-29T11:42:20+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -648,7 +650,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-4/": {
-  "fetched": "2026-11-28T22:05:48+01:00",
+  "fetched": "2026-11-29T11:42:20+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -686,7 +688,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-5/": {
-  "fetched": "2026-11-28T22:05:48+01:00",
+  "fetched": "2026-11-29T11:42:20+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -724,7 +726,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-brunch-christmas-edition-sponsored-by-fritz-kola-0/": {
-  "fetched": "2026-11-28T22:05:48+01:00",
+  "fetched": "2026-11-29T11:42:20+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -775,7 +777,7 @@
   "seen": "2026-10-27T20:46:24+01:00"
  },
  "https://rausgegangen.de/events/duct-tape-11/": {
-  "fetched": "2026-11-28T22:05:48+01:00",
+  "fetched": "2026-11-29T11:42:20+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -810,7 +812,7 @@
   "tickets_ok": false
  },
  "https://rausgegangen.de/events/house-of-pride-hop-berlin-the-main-party-of-berlin-pride-0/": {
-  "fetched": "2026-11-28T22:05:48+01:00",
+  "fetched": "2026-11-29T11:42:20+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -899,8 +901,56 @@
   "tickets": "house-of-pride-hop-berlin-the-main-party-of-berlin-pride",
   "tickets_ok": true
  },
+ "https://rausgegangen.de/events/jacob-fortyhands-munster-barking-up-the-tree-of-life-tour-20-4/": {
+  "fetched": "2026-11-29T11:42:20+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Sie kommen aus einem Familienprojekt und stehen live oft zu siebt auf der Bühne, mitten in einer Zeit, in der sonst eher alles klein gehalten wird. Jacob Fortyhands drehen diesen Kontrast einfach um 👀",
+   "endDate": "2027-09-14T06:00+0200",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/FLfZP0SOuyspxBqiKHFA_image00004-kopie-komprimiert.jpg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10777",
+     "streetAddress": "Nollendorfplatz 5"
+    },
+    "name": "Mikropol"
+   },
+   "name": "Jacob Fortyhands - Barking up the tree of life Tour 2027",
+   "offers": {
+    "@type": "Offer",
+    "price": 0,
+    "priceCurrency": "EUR",
+    "url": "https://www.eventim.de/artist/jacob-fortyhands/",
+    "validFrom": "2027-09-13T20:00+0200"
+   },
+   "organizer": {
+    "@type": "Organization",
+    "name": "PRK Dreamhaus",
+    "url": "https://rausgegangen.de/organizations/dreamhaus/"
+   },
+   "performer": [
+    {
+     "@type": "PerformingGroup",
+     "name": "Jacob Fortyhands"
+    },
+    {
+     "@type": "PerformingGroup",
+     "name": "Jacob Fortyhands"
+    }
+   ],
+   "startDate": "2027-09-13T20:00+0200"
+  }
+ },
  "https://rausgegangen.de/events/jung-fesch-das-drag-fruhschoppen-im-wirtshaus-fesch-1/": {
-  "fetched": "2026-11-28T22:05:48+01:00",
+  "fetched": "2026-11-29T11:42:20+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -956,16 +1006,16 @@
   "tickets": "jung-fesch-das-drag-fruhschoppen-im-wirtshaus-fesch-1",
   "tickets_ok": true
  },
- "https://rausgegangen.de/events/paul-van-dyk-7/": {
-  "fetched": "2026-11-28T22:05:48+01:00",
+ "https://rausgegangen.de/events/kafvka-widerstand-tour-202728-15/": {
+  "fetched": "2026-11-29T11:42:20+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Paul van Dyk kommt am 23. Januar 2027 in die Uber Eats Music Hall und verwandelt die Berliner Halle in einen riesigen Club.Der DJ und Produzent verbindet euphorische Melodien mit treibenden Beats. Mit Tracks wie „For An Angel“ hat er die elektronische Tanzmusik geprägt und eine der bekanntesten Trance-Hymnen geschaffen.🎫 Tickets gibt’s ab sofort bei axs.com/de.",
-   "endDate": "2027-01-24T05:00+0100",
+   "description": "Wut vorne, Hoffnung dahinter: KAFVKA gehen mit ihrem neuen Album Widerstand auf Tour und sagen ziemlich klar, worum es ihnen geht. Zwischen verzerrten Gitarren und Haltung wird das eher ein gemeinsamer Aufschlag als bloß ein Konzert ✊",
+   "endDate": "2028-03-11T22:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/83e5251d6d004fe6a316cba10ec14b8d_rausgegangen-3.png"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/d41f3e91959141d2b9a0d19cb4cd464d_kafvka_hh_27326_d_credit_janishinz2026-03-27-154.jpg"
    ],
    "location": {
     "@type": "Place",
@@ -973,20 +1023,29 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10243",
-     "streetAddress": "Uber-Platz"
+     "postalCode": "10967",
+     "streetAddress": "Hasenheide 107"
     },
-    "name": "Uber Eats Music Hall"
+    "name": "Huxleys Neue Welt"
    },
-   "name": "Paul van Dyk",
+   "name": "KAFVKA - WIDERSTAND TOUR 2027/28",
    "offers": {
     "@type": "Offer",
-    "price": "52.15",
+    "price": 0,
     "priceCurrency": "EUR",
-    "url": "https://www.axs.com/de/events/1479524/paul-van-dyk-tickets?cpch=Affiliate_Rausgegangen&cpcn=AXSDE_20261125_Affiliate_Rausgegangen_Paul-van-Dyk_BER_2027&cpdn=AXSDE_20261125_Affiliate_Rausgegangen_Paul-van-Dyk_BER_2027",
-    "validFrom": "2027-01-23T21:00+0100"
+    "url": "https://shop.kafvka.de/tickets",
+    "validFrom": "2028-03-11T19:00+0100"
    },
-   "startDate": "2027-01-23T21:00+0100"
+   "organizer": {
+    "@type": "Organization",
+    "name": "Kiki's kleiner Tourneeservice",
+    "url": "https://rausgegangen.de/organizations/kikis-kleiner-tourneeservice/"
+   },
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "KAFVKA"
+   },
+   "startDate": "2028-03-11T19:00+0100"
   }
  },
  "https://rausgegangen.de/events/sleigh-queens-a-very-christmas-drag-show-0/": {
@@ -1027,43 +1086,5 @@
    "startDate": "2026-12-19T19:30+0100"
   },
   "seen": "2026-11-15T18:52:24+01:00"
- },
- "https://rausgegangen.de/events/ubin-eoh-honey-blondie-lesung-2027-0/": {
-  "fetched": "2026-11-29T03:20:27+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Ein Berlin der 90er, erzählt über eine Freundschaft, die lange nachwirkt. Ubin Eoh liest aus ihrem Debütroman Honey & Blondie und bringt genau diesen persönlichen Ton mit, den man aus ihrem Podcast kennt 💌",
-   "endDate": "2027-02-04T05:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/vwFM8GdSDidLXCZmOCKA_eohubincnevenallgeier.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10119",
-     "streetAddress": "Schönhauser Allee 176"
-    },
-    "name": "Pfefferberg Theater"
-   },
-   "name": "Ubin Eoh /// Honey & Blondie - Lesung 2027",
-   "offers": {
-    "@type": "Offer",
-    "price": "24.80",
-    "priceCurrency": "EUR",
-    "url": "https://www.eventim.de/noapp/event/ubin-eoh-lesung-honey-blondie-literatur-live-pfefferberg-theater-22383841/?affiliate=AAG&utm_campaign=allartistsagency&utm_source=AAG&utm_medium=dp",
-    "validFrom": "2027-02-03T20:00+0100"
-   },
-   "organizer": {
-    "@type": "Organization",
-    "name": "All Artists Agency",
-    "url": "https://rausgegangen.de/organizations/all-artists-agency-1/"
-   },
-   "startDate": "2027-02-03T20:00+0100"
-  }
  }
 }

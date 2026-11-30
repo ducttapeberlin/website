@@ -206,6 +206,7 @@ section { padding: clamp(56px, 8vw, 104px) 0; border-bottom: 1px solid var(--lin
 @media (min-width: 560px) { .about h2 { white-space: nowrap; } }
 .about-title { color: var(--yellow); }
 .about .lead { margin-bottom: 20px; max-width: none; }
+.about .lead a { color: var(--yellow); text-decoration: underline; text-underline-offset: 3px; }
 .about p:not(.kicker) { color: #D8D8D2; }
 .members { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: clamp(40px, 5vw, 64px); }
 .member { text-decoration: none; display: block; min-width: 0; }

@@ -1,6 +1,43 @@
 {
+ "https://rausgegangen.de/events/6euroneunzig-titten-auf-den-tisch-tour-2027-0/": {
+  "fetched": "2026-11-30T03:02:47+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Mutterschaft als Grund, leiser zu werden? Kat und Nina von 6euroneunzig sehen das anders und gehen mit ihrem Debütalbum auf Tour. Zwischen Club und Rap steht der Titel schon wie eine Ansage im Raum 💅🏼",
+   "endDate": "2027-04-16T23:30+0200",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/1SvHq3XcSPKiqR3rZyIt_69tour2027rausgegangeneventheader.jpg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "12435",
+     "streetAddress": "Am Flutgraben 2"
+    },
+    "name": "Festsaal Kreuzberg"
+   },
+   "name": "6euroneunzig - Titten auf den Tisch Tour 2027",
+   "offers": {
+    "@type": "Offer",
+    "price": "42.00",
+    "priceCurrency": "EUR",
+    "url": "https://www.eventim.de/noapp/event/6euroneunzig-titten-auf-dem-tisch-tour-2027-festsaal-kreuzberg-22288617/?affiliate=BBK&utm_campaign=GmbH&utm_source=BBK&utm_medium=dp",
+    "validFrom": "2027-04-16T19:00+0200"
+   },
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "6Euroneunzig"
+   },
+   "startDate": "2027-04-16T19:00+0200"
+  }
+ },
  "https://rausgegangen.de/events/a-berlin-drag-queens-christmas-show-0/": {
-  "fetched": "2026-11-29T20:26:44+01:00",
+  "fetched": "2026-11-30T03:02:47+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -111,7 +148,7 @@
   "tickets_ok": true
  },
  "https://rausgegangen.de/events/a-berlin-drag-queens-christmas-show-1/": {
-  "fetched": "2026-11-29T20:26:44+01:00",
+  "fetched": "2026-11-30T03:02:47+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -228,16 +265,16 @@
   "tickets": "a-berlin-drag-queens-christmas-show-1",
   "tickets_ok": true
  },
- "https://rausgegangen.de/events/bln-reunion-indoor-festival-0/": {
-  "fetched": "2026-11-29T20:26:44+01:00",
+ "https://rausgegangen.de/events/dein-moment-dein-wein-die-mosel-zu-gast-in-berlin-0/": {
+  "fetched": "2026-11-30T03:02:47+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Drei Floors, 14 Acts, und die neue Eventhalle ist für eine lange elektronische Nacht mitgedacht. Nach vier ausverkauften Ausgaben geht BLN Reunion in die Winterrunde, mit AKA AKA, K Paul und Sascha Braemer 🪩",
-   "endDate": "2026-12-13T05:00+0100",
+   "description": "Schieferboden und steile Hänge sind weit weg, im Glas landet trotzdem Mosel. In Berliner Weinläden und Restaurants kannst Du Rieslinge der Region probieren und Dich einmal quer durch diese Weingegend kosten 👩🏻‍🍳",
+   "endDate": "2026-12-20T00:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/UByHSSIrQtq4vum0PE35_bln1920x1080variantec.jpg"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/leL5ZuVfRYiO3x90gloF_2.png"
    ],
    "location": {
     "@type": "Place",
@@ -245,114 +282,62 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10997",
-     "streetAddress": "Köpenicker Straße 16"
+     "postalCode": null,
+     "streetAddress": null
     },
-    "name": "Spindler & Klatt"
+    "name": "Berlin"
    },
-   "name": "BLN REUNION INDOOR FESTIVAL - AKA AKA, K-Paul, Sascha Braemer, Blondee uvm.",
-   "offers": {
-    "@type": "Offer",
-    "price": "22.90",
-    "priceCurrency": "EUR",
-    "url": "https://open-air-berlin.ticket.io/ZO7IuWhk/",
-    "validFrom": "2026-12-12T21:00+0100"
-   },
-   "organizer": {
-    "@type": "Organization",
-    "name": "Open Air 030 Berlin",
-    "url": "https://rausgegangen.de/organizations/open-air-030-berlin/"
-   },
-   "startDate": "2026-12-12T21:00+0100"
-  }
- },
- "https://rausgegangen.de/events/cosmopolitan-disco-all-night-1/": {
-  "fetched": "2026-11-29T20:26:44+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "COSMOPOLITAN is back 💖🪩 A night of queer disco, hot melodies and late-night house. 🎶✨ See you on the dancefloor. 💃🕺🍸 Welcome shot 🍬 Candy & shots with Harpy Fatale 🎧 Line-up: EMI · Fixie Fate · Bizarre Billy b2b DIN3000 🎭 Show: Duct Tape · Vyla Virus👗 No dress code — wear whatever makes you feel good. Dressing to the theme is welcome, but completely optional.📍 Privatclub, Skalitzer Straße 85–86, 10997 Berlin 🗓️ 28 November · Doors 11 PM 🕚—————————— Presented by Duct Tape × Anytime Artwork: Daniel Hristov, Christian Dogan Typography & Color Palette: EMI",
-   "endDate": "2026-11-29T06:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/s8eTgyTOR9WNFp0WOXUX_img8438.jpeg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10997",
-     "streetAddress": "Skalitzer Strasse 85-86"
-    },
-    "name": "Privatclub Berlin"
-   },
-   "name": "Cosmopolitan - Disco All Night",
-   "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": "17.00",
-    "lowPrice": "5.00",
-    "offerCount": 0,
-    "offers": [],
-    "priceCurrency": "EUR"
-   },
-   "organizer": [
-    {
-     "@type": "Organization",
-     "name": "Anytime Studios - Creative Production Company",
-     "url": "https://rausgegangen.de/organizations/anytime-studios-creative-production-company/"
-    },
-    {
-     "@type": "Organization",
-     "name": "DUCT TAPE",
-     "url": "https://rausgegangen.de/organizations/duct-tape/"
-    }
-   ],
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "Fixie Fate"
-   },
-   "startDate": "2026-11-28T23:30+0100"
-  },
-  "seen": "2026-10-20T15:24:41+02:00",
-  "tickets": "cosmopolitan-disco-all-night-1",
-  "tickets_ok": true
- },
- "https://rausgegangen.de/events/der-schatz-eine-bohmische-familiengeschichte-0/": {
-  "fetched": "2026-11-29T20:26:44+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "April 1945. Die Rote Armee rückt unaufhaltsam vor. Am Fuß des Riesengebirges vergräbt Otto Ther eine Kiste mit einem Diamantkreuz, Schmuck und poliertem Silberbesteck. Sie soll überdauern, bis die Familie nach Hohenelbe, heute Vrchlabí, zurückkehren kann.Jahrzehnte später reist sein Enkel, der Historiker Philipp Ther, mit seinem Vater immer wieder in die verlorene Heimat. Das örtliche Museum übergibt ihnen drei Kisten, für den Historiker ein Schatz ganz anderer Art. Die Familiendokumente darin zeigen, wie tief die eigene Familie in den Nationalsozialismus verstrickt war.In „Mein Schatz“ verbindet Philipp Ther Familien- und Zeitgeschichte zu einer persönlichen Erzählung über Herkunft, Schuld und Erinnerung.„Philipp Ther ist ein sozialhistorischer Prosakünstler.“ Gustav Seibt PROGRAMM BegrüßungDr. Roland Borchers, Direktor, Dokumentationszentrum Flucht, Vertreibung, Versöhnung (Berlin)Lesung und GesprächProf. Dr. Philipp Ther, AutorModeration: em. Prof. Dr. Jürgen Kocka, Freie Universität (Berlin)Der Autor steht nach der Lesung für eine Signierstunde bereit. Im Anschluss laden wir Sie zu einem kleinen Empfang ein.  WEITERE HINWEISE   Büchertisch: Buchhandlung „Der Zauberberg“Einlass: 18.00 Uhr   Sprache: DeutschEINTRITT FREI, MIT ANMELDUNGDie Veranstaltung wird aufgezeichnet und auf unserem YouTube-Kanal Flucht, Vertreibung, Versöhnung veröffentlicht.",
-   "endDate": "2026-12-02T20:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/iONiEZu9RfK8U0wtzZgo_der-schatz-2.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10963",
-     "streetAddress": "Stresemannstraße 90"
-    },
-    "name": "Dokumentationszentrum Flucht, Vertreibung, Versöhnung"
-   },
-   "name": "Der Schatz – Eine böhmische Familiengeschichte",
+   "name": "Dein Moment. Dein Wein: Die Mosel zu Gast in Berlin",
    "offers": {
     "@type": "Offer",
     "price": "0.00",
     "priceCurrency": "EUR",
-    "validFrom": "2026-12-02T18:30+0100"
+    "validFrom": "2026-12-07T00:00+0100"
    },
-   "startDate": "2026-12-02T18:30+0100"
+   "startDate": "2026-12-07T00:00+0100"
+  }
+ },
+ "https://rausgegangen.de/events/die-mehr-oder-weniger-gute-gewinne-gewinn-show-0/": {
+  "fetched": "2026-11-30T03:02:47+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Fernsehen ohne Kamera und ohne Samstag, aber mit genau diesem leicht absurden Spielshowgefühl. Ludwig Otto Henze holt das Publikum mitten rein, und am Ende gehen mehr oder weniger gute Gewinne über den Tisch 🤭",
+   "endDate": "2027-01-21T05:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/1O9PG9lNTJOBYaLvAmX1_breit.png"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "12435",
+     "streetAddress": "Am Flutgraben 2"
+    },
+    "name": "Festsaal Kreuzberg"
+   },
+   "name": "Die Mehr Oder Weniger Gute Gewinne Gewinn Show",
+   "offers": {
+    "@type": "Offer",
+    "availability": "https://schema.org/InStock",
+    "price": "17.42",
+    "priceCurrency": "EUR",
+    "url": "https://www.festsaal.shop/catalog/tickets/584-tickets-die-mehr-oder-weniger-gute-gewinne-gewinn-show-festsaal-kreuzberg-berlin-am-20-01-2027",
+    "validFrom": "2026-11-23T10:43+0100"
+   },
+   "organizer": {
+    "@type": "Organization",
+    "name": "Festsaal Kreuzberg",
+    "url": "https://rausgegangen.de/organizations/festsaal-kreuzberg-ah-e0rn/"
+   },
+   "startDate": "2027-01-20T19:00+0100"
   }
  },
  "https://rausgegangen.de/events/drag-bingo-bademeister-bar-by-duct-tape-3/": {
-  "fetched": "2026-11-29T20:26:44+01:00",
+  "fetched": "2026-11-30T03:02:47+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -399,7 +384,7 @@
   "seen": "2026-10-27T20:46:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-23/": {
-  "fetched": "2026-11-29T20:26:44+01:00",
+  "fetched": "2026-11-30T03:02:47+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -444,7 +429,7 @@
   "seen": "2026-10-20T15:24:41+02:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-24/": {
-  "fetched": "2026-11-29T20:26:44+01:00",
+  "fetched": "2026-11-30T03:02:47+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -491,7 +476,7 @@
   "seen": "2026-11-15T18:52:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-0/": {
-  "fetched": "2026-11-29T20:26:44+01:00",
+  "fetched": "2026-11-30T03:02:47+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -529,7 +514,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-1/": {
-  "fetched": "2026-11-29T20:26:44+01:00",
+  "fetched": "2026-11-30T03:02:47+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -567,7 +552,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-2/": {
-  "fetched": "2026-11-29T20:26:44+01:00",
+  "fetched": "2026-11-30T03:02:47+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -605,7 +590,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-3/": {
-  "fetched": "2026-11-29T20:26:44+01:00",
+  "fetched": "2026-11-30T03:02:47+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -643,7 +628,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-4/": {
-  "fetched": "2026-11-29T20:26:44+01:00",
+  "fetched": "2026-11-30T03:02:47+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -681,7 +666,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-5/": {
-  "fetched": "2026-11-29T20:26:44+01:00",
+  "fetched": "2026-11-30T03:02:47+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -719,7 +704,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-brunch-christmas-edition-sponsored-by-fritz-kola-0/": {
-  "fetched": "2026-11-29T20:26:44+01:00",
+  "fetched": "2026-11-30T03:02:47+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -770,7 +755,7 @@
   "seen": "2026-10-27T20:46:24+01:00"
  },
  "https://rausgegangen.de/events/duct-tape-11/": {
-  "fetched": "2026-11-29T20:26:44+01:00",
+  "fetched": "2026-11-30T03:02:47+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -804,51 +789,8 @@
   "tickets": "duct-tape-11",
   "tickets_ok": false
  },
- "https://rausgegangen.de/events/ezra-collective-10/": {
-  "fetched": "2026-11-29T20:26:44+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Ezra Collective verbindet Jazz mit Afrobeat und Hip-Hop und erzählt mit ihrem neuen Album die Geschichte der schwarzen Diaspora aus drei Perspektiven. Ihre Musik fühlt sich an wie ein mitreißendes Gespräch zwischen Kontinenten und Generationen – Hoffnung klingt hier wie ein Versprechen 👀",
-   "endDate": "2027-02-14T05:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/m754THj7QeuoRL25IafH_ezracollectivesergio-pontieralbum-anc-lead.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10965",
-     "streetAddress": "Columbiadamm 13-21"
-    },
-    "name": "Columbiahalle"
-   },
-   "name": "EZRA COLLECTIVE",
-   "offers": {
-    "@type": "Offer",
-    "availability": "https://schema.org/InStock",
-    "price": "46.35",
-    "priceCurrency": "EUR",
-    "url": "https://t.rausgegangen.de/tickets/ezra-collective-2",
-    "validFrom": "2026-07-10T11:00+0200"
-   },
-   "organizer": {
-    "@type": "Organization",
-    "name": "Greyzone Concerts",
-    "url": "https://rausgegangen.de/organizations/greyzone-concerts-ah-q3qn/"
-   },
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "Ezra Collective"
-   },
-   "startDate": "2027-02-13T20:00+0100"
-  }
- },
  "https://rausgegangen.de/events/house-of-pride-hop-berlin-the-main-party-of-berlin-pride-0/": {
-  "fetched": "2026-11-29T20:26:44+01:00",
+  "fetched": "2026-11-30T03:02:47+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -937,8 +879,56 @@
   "tickets": "house-of-pride-hop-berlin-the-main-party-of-berlin-pride",
   "tickets_ok": true
  },
+ "https://rausgegangen.de/events/jacob-fortyhands-munster-barking-up-the-tree-of-life-tour-20-4/": {
+  "fetched": "2026-11-30T03:02:47+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Sie kommen aus einem Familienprojekt und stehen live oft zu siebt auf der Bühne, mitten in einer Zeit, in der sonst eher alles klein gehalten wird. Jacob Fortyhands drehen diesen Kontrast einfach um 👀",
+   "endDate": "2027-09-14T06:00+0200",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/FLfZP0SOuyspxBqiKHFA_image00004-kopie-komprimiert.jpg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10777",
+     "streetAddress": "Nollendorfplatz 5"
+    },
+    "name": "Mikropol"
+   },
+   "name": "Jacob Fortyhands - Barking up the tree of life Tour 2027",
+   "offers": {
+    "@type": "Offer",
+    "price": 0,
+    "priceCurrency": "EUR",
+    "url": "https://www.eventim.de/artist/jacob-fortyhands/",
+    "validFrom": "2027-09-13T20:00+0200"
+   },
+   "organizer": {
+    "@type": "Organization",
+    "name": "PRK Dreamhaus",
+    "url": "https://rausgegangen.de/organizations/dreamhaus/"
+   },
+   "performer": [
+    {
+     "@type": "PerformingGroup",
+     "name": "Jacob Fortyhands"
+    },
+    {
+     "@type": "PerformingGroup",
+     "name": "Jacob Fortyhands"
+    }
+   ],
+   "startDate": "2027-09-13T20:00+0200"
+  }
+ },
  "https://rausgegangen.de/events/jung-fesch-das-drag-fruhschoppen-im-wirtshaus-fesch-1/": {
-  "fetched": "2026-11-29T20:26:44+01:00",
+  "fetched": "2026-11-30T03:02:47+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -994,41 +984,8 @@
   "tickets": "jung-fesch-das-drag-fruhschoppen-im-wirtshaus-fesch-1",
   "tickets_ok": true
  },
- "https://rausgegangen.de/events/naia-night-frauen-lernen-ki-in-kleiner-gruppe-ohne-fachchine-2/": {
-  "fetched": "2026-11-29T20:26:44+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Du nutzt KI noch gar nicht oder nur sehr selten? Dann ist das dein Abend.Bei der NaiA Night probierst du KI selbst aus, in einer kleinen Gruppe und in lockerer Atmosphäre. Mit echten Aufgaben aus deinem Alltag, ohne Vorkenntnisse und ohne Fachchinesisch. Kein Vortrag, kein Kurs, kein Frontalunterricht. Du gehst nach Hause mit dem Gefühl: Ich kann das.Für wen: Frauen, die KI zum ersten Mal selbst in die Hand nehmen wollen. Was du mitbringst: Neugier und dein Handy. Kosten: aktuell kostenlos Plätze: begrenzt, bitte vorher anmeldenMehr unter: www.naia.rocks",
-   "endDate": "2026-12-02T20:30+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/30e48ade77634389bde3f6f4f6c715a3_naia-night_wie-schwer-kann-es-sein_16x9_2560x1440.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10435",
-     "streetAddress": "Kollwitzstraße 83"
-    },
-    "name": "Anna Blume Cafe"
-   },
-   "name": "NaiA Night: Frauen lernen KI in kleiner Gruppe, ohne Fachchinesisch und ohne Vorkenntnisse.",
-   "offers": {
-    "@type": "Offer",
-    "price": "0.00",
-    "priceCurrency": "EUR",
-    "url": "https://luma.com/s97qc5j5",
-    "validFrom": "2026-12-02T18:00+0100"
-   },
-   "startDate": "2026-12-02T18:00+0100"
-  }
- },
  "https://rausgegangen.de/events/sleigh-queens-a-very-christmas-drag-show-0/": {
-  "fetched": "2026-11-29T20:26:44+01:00",
+  "fetched": "2026-11-30T03:02:47+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -1065,76 +1022,5 @@
    "startDate": "2026-12-19T19:30+0100"
   },
   "seen": "2026-11-15T18:52:24+01:00"
- },
- "https://rausgegangen.de/events/sly5thave-1/": {
-  "fetched": "2026-11-29T20:26:44+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Bei Sly5thAve hängen Hip Hop Produktionen neben Jazz Improvisation und Orchester ziemlich mühelos aneinander. Auf Liberation hat er zum ersten Mal alle Arrangements selbst geschrieben, das sagt schon viel über den Anspruch 👀",
-   "endDate": "2026-12-14T05:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/MCS7Jy2nQCaYWDXSJOTg_dmz6349loresonline.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10963",
-     "streetAddress": "Obentrautstr. 19-21"
-    },
-    "name": "Gretchen"
-   },
-   "name": "Sly5thAve",
-   "offers": {
-    "@type": "Offer",
-    "availability": "https://schema.org/InStock",
-    "price": "27.90",
-    "priceCurrency": "EUR",
-    "url": "https://t.rausgegangen.de/tickets/sly5thave-1",
-    "validFrom": "2025-12-05T11:00+0100"
-   },
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "Sly5thAve"
-   },
-   "startDate": "2026-12-13T19:30+0100"
-  }
- },
- "https://rausgegangen.de/events/vegetarisches-all-you-can-taste-menu-im-cafe-zeitouna-14/": {
-  "fetched": "2026-11-29T20:26:44+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Entdeckt gemeinsam die Vielfalt der levantinischen Küche: Im gemütlichen Café Zeitouna in Neukölln erwartet euch ein vegetarisches „All You Can Taste“-Erlebnis. Auf reich gedeckten Platten serviert euch das Team die Highlights der Speisekarte – feine Dips, frische Meze und hausgemachte Spezialitäten nach überlieferten Familienrezepten.Inklusive: ca. 1,5–2 Stunden Genuss, großzügige Platte mit allen Highlights der Karte, optional mit abgestimmter Weinbegleitung.Gut zu wissen: Buchbar ab 2 Personen, montags sowie donnerstags bis sonntags (Mo und Do ab 17 Uhr, Fr und Sa ab 18 Uhr, So ab 14 Uhr). Kinder ab 10 Jahren in Begleitung eines Erwachsenen. Die Location ist barrierefrei.Das Erlebnis gibt es auch als Geschenkgutschein bei Truestory – der Gutschein kommt direkt per E-Mail.",
-   "endDate": "2026-11-30T19:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/iw69fi6cTyy7vfaaVRQe_1000083831.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "12059",
-     "streetAddress": "Treptower Straße 91"
-    },
-    "name": "Café Zeitouna"
-   },
-   "name": "Vegetarisches „All You Can Taste“-Menü im Café Zeitouna",
-   "offers": {
-    "@type": "Offer",
-    "price": "35.00",
-    "priceCurrency": "EUR",
-    "url": "https://de.truestory.com/erlebe/vegetarisches-all-you-can-taste-menue-cafe-zeitouna/?utm_source=rausgegangen&utm_medium=affiliate&utm_campaign=rausgegangen&utm_content=vegetarisches-all-you-can-taste-menue-cafe-zeitouna",
-    "validFrom": "2026-11-30T17:00+0100"
-   },
-   "startDate": "2026-11-30T17:00+0100"
-  }
  }
 }

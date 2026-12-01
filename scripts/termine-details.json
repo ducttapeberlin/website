@@ -228,16 +228,16 @@
   "tickets": "a-berlin-drag-queens-christmas-show-1",
   "tickets_ok": true
  },
- "https://rausgegangen.de/events/clarchens-chocolate-slam-0/": {
-  "fetched": "2026-12-01T19:28:59+01:00",
+ "https://rausgegangen.de/events/bln-reunion-indoor-festival-0/": {
+  "fetched": "2026-12-01T20:03:41+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Der \"Willy Wonka vom Prenzlauer Berg\" (Zitat: Tagesspiegel), Ronald Kellner von With Choc and Charme, trifft auf Poetry Slam – zwei der besten Ideen, die Berlin je hatte. Bei dieser süßen Spezialausgabe verbinden sich exquisite Schokoladenverkostung und live vorgetragene Texte zu einem Abend für alle Sinne. Feine Aromen treffen auf feine Pointen, zartschmelzende Pralinen auf wortgewaltige Performances. Und wenn am Ende die Glückshormone Purzelbäume schlagen, wisst ihr vielleicht selbst nicht mehr: Lag's an der Schokolade oder an den Texten?Die Slam-Reihe im Clärchens Ballhaus versammelt regelmäßig die außergewöhnlichsten Spezialformate der Berliner Poetry-Slam-Szene. Von Crime-Season bis Erotik Slam, von Weinverkostung bis Wortgewitter – hier wird Poetry Slam immer wieder neu erfunden.Und wo könnte das besser funktionieren als im legendären Clärchens Ballhaus? Zwischen Spiegelsaal, Kronleuchtern und Berliner Geschichte wird jeder Abend zum Erlebnis. Ein Ort, an dem Eleganz und Ekstase seit über hundert Jahren Hand in Hand tanzen – und an diesem Abend eben auch Schokolade und Poesie.",
-   "endDate": "2026-12-13T22:00+0100",
+   "description": "Drei Floors, 14 Acts, und die neue Eventhalle ist für eine lange elektronische Nacht mitgedacht. Nach vier ausverkauften Ausgaben geht BLN Reunion in die Winterrunde, mit AKA AKA, K Paul und Sascha Braemer 🪩",
+   "endDate": "2026-12-13T05:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/uWgu6Z6BQrGnYua7uWKw_schokoladenslam-fotologo-cjonassamsonfotos-3.jpg"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/UByHSSIrQtq4vum0PE35_bln1920x1080variantec.jpg"
    ],
    "location": {
     "@type": "Place",
@@ -245,67 +245,57 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10117",
-     "streetAddress": "Auguststraße 24"
+     "postalCode": "10997",
+     "streetAddress": "Köpenicker Straße 16"
     },
-    "name": "Spiegelsaal | Clärchens Ballhaus"
+    "name": "Spindler & Klatt"
    },
-   "name": "Clärchens Chocolate Slam",
+   "name": "BLN REUNION INDOOR FESTIVAL - AKA AKA, K-Paul, Sascha Braemer, Blondee uvm.",
    "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": "15.90",
-    "lowPrice": "3.50",
-    "offerCount": 4,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Eintritt & Tasting",
-      "price": "25.90",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Begleiterticket Schwerbehinderte",
-      "price": "0.00",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Schwerbehindertenausweis B-Ticket (inkl. 1 Begleiter-Ticket)",
-      "price": "25.90",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Bestplatz Sitzreservierung",
-      "price": "3.50",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
+    "@type": "Offer",
+    "price": "22.90",
+    "priceCurrency": "EUR",
+    "url": "https://open-air-berlin.ticket.io/ZO7IuWhk/",
+    "validFrom": "2026-12-12T21:00+0100"
    },
-   "organizer": [
-    {
-     "@type": "Organization",
-     "name": "Clärchens Ballhaus",
-     "url": "https://rausgegangen.de/organizations/page-for-team-clarchens-ballhaus/"
-    },
-    {
-     "@type": "Organization",
-     "name": "Kiezpoeten",
-     "url": "https://rausgegangen.de/organizations/kiezpoeten-3/"
-    },
-    {
-     "@type": "Organization",
-     "name": "Test",
-     "url": "https://rausgegangen.de/organizations/test-254/"
-    }
+   "organizer": {
+    "@type": "Organization",
+    "name": "Open Air 030 Berlin",
+    "url": "https://rausgegangen.de/organizations/open-air-030-berlin/"
+   },
+   "startDate": "2026-12-12T21:00+0100"
+  }
+ },
+ "https://rausgegangen.de/events/dein-moment-dein-wein-die-mosel-zu-gast-in-berlin-0/": {
+  "fetched": "2026-12-01T20:03:41+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Schieferboden und steile Hänge sind weit weg, im Glas landet trotzdem Mosel. In Berliner Weinläden und Restaurants kannst Du Rieslinge der Region probieren und Dich einmal quer durch diese Weingegend kosten 👩🏻‍🍳",
+   "endDate": "2026-12-20T00:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/leL5ZuVfRYiO3x90gloF_2.png"
    ],
-   "startDate": "2026-12-13T20:00+0100"
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": null,
+     "streetAddress": null
+    },
+    "name": "Berlin"
+   },
+   "name": "Dein Moment. Dein Wein: Die Mosel zu Gast in Berlin",
+   "offers": {
+    "@type": "Offer",
+    "price": "0.00",
+    "priceCurrency": "EUR",
+    "validFrom": "2026-12-07T00:00+0100"
+   },
+   "startDate": "2026-12-07T00:00+0100"
   }
  },
  "https://rausgegangen.de/events/der-schatz-eine-bohmische-familiengeschichte-0/": {
@@ -386,6 +376,158 @@
    "startDate": "2026-12-10T19:00+0100"
   },
   "seen": "2026-10-27T20:46:24+01:00"
+ },
+ "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-0/": {
+  "fetched": "2026-12-01T20:03:41+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "DRAG BINGO @ BADEMEISTER 🎱Weißensee, wir sind wieder da! 💋Einmal im Monat verwandelt DUCT TAPE die Bademeister Bar in das Zuhause unseres Drag Bingos. Wir lieben es, nach Weißensee zu kommen und finden: Der Kiez kann ruhig noch ein bisschen mehr Drag vertragen.Freut euch auf einen Abend mit Bingo, Drag Show und Bar Night, gehostet von EMI, Symba oder Magda von Pfeffer aus dem DUCT TAPE Kollektiv. In mehreren Bingo-Runden wird gespielt, gewonnen, performt und natürlich auch ein bisschen eskaliert.Für 5€ bekommt ihr drei Bingo-Scheine für den gesamten Abend und damit die Chance auf verschiedene Preise. Dazu gibt’s Drinks und die leckeren deutschen Snackteller der Bademeister Bar. Also kommt hungrig, durstig und ready to win. 🍻🥨Bringt eure Freund*innen mit und macht euch bereit für ein bisschen mehr Drag in Weißensee.📅 24.09. · 22.10. · 19.11. · 10.12. 🎱 Bingo-Schein: 5 € 💋 Hosted by EMI, Symba & Magda von Pfeffer 📍 Bademeister Bar, Weißensee",
+   "endDate": "2027-01-21T22:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/MHRsSAVSTFKLckljeSrU_cefc30c5-4816-4717-beb8-aad821a67f32.jpeg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "13088",
+     "streetAddress": "Bizetstraße 143"
+    },
+    "name": "Bademeister Bar"
+   },
+   "name": "DRAG BINGO NIGHT @ Bademeister Bar by DUCT TAPE",
+   "offers": {
+    "@type": "Offer",
+    "price": 0,
+    "priceCurrency": "EUR",
+    "validFrom": "2027-01-21T19:00+0100"
+   },
+   "organizer": {
+    "@type": "Organization",
+    "name": "DUCT TAPE",
+    "url": "https://rausgegangen.de/organizations/duct-tape/"
+   },
+   "startDate": "2027-01-21T19:00+0100"
+  },
+  "seen": "2026-12-01T20:03:41+01:00"
+ },
+ "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-1/": {
+  "fetched": "2026-12-01T20:03:41+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "DRAG BINGO @ BADEMEISTER 🎱Weißensee, wir sind wieder da! 💋Einmal im Monat verwandelt DUCT TAPE die Bademeister Bar in das Zuhause unseres Drag Bingos. Wir lieben es, nach Weißensee zu kommen und finden: Der Kiez kann ruhig noch ein bisschen mehr Drag vertragen.Freut euch auf einen Abend mit Bingo, Drag Show und Bar Night, gehostet von EMI, Symba oder Magda von Pfeffer aus dem DUCT TAPE Kollektiv. In mehreren Bingo-Runden wird gespielt, gewonnen, performt und natürlich auch ein bisschen eskaliert.Für 5€ bekommt ihr drei Bingo-Scheine für den gesamten Abend und damit die Chance auf verschiedene Preise. Dazu gibt’s Drinks und die leckeren deutschen Snackteller der Bademeister Bar. Also kommt hungrig, durstig und ready to win. 🍻🥨Bringt eure Freund*innen mit und macht euch bereit für ein bisschen mehr Drag in Weißensee.📅 24.09. · 22.10. · 19.11. · 10.12. 🎱 Bingo-Schein: 5 € 💋 Hosted by EMI, Symba & Magda von Pfeffer 📍 Bademeister Bar, Weißensee",
+   "endDate": "2027-02-25T22:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/MHRsSAVSTFKLckljeSrU_cefc30c5-4816-4717-beb8-aad821a67f32.jpeg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "13088",
+     "streetAddress": "Bizetstraße 143"
+    },
+    "name": "Bademeister Bar"
+   },
+   "name": "DRAG BINGO NIGHT @ Bademeister Bar by DUCT TAPE",
+   "offers": {
+    "@type": "Offer",
+    "price": 0,
+    "priceCurrency": "EUR",
+    "validFrom": "2027-02-25T19:00+0100"
+   },
+   "organizer": {
+    "@type": "Organization",
+    "name": "DUCT TAPE",
+    "url": "https://rausgegangen.de/organizations/duct-tape/"
+   },
+   "startDate": "2027-02-25T19:00+0100"
+  },
+  "seen": "2026-12-01T20:03:41+01:00"
+ },
+ "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-2/": {
+  "fetched": "2026-12-01T20:03:41+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "DRAG BINGO @ BADEMEISTER 🎱Weißensee, wir sind wieder da! 💋Einmal im Monat verwandelt DUCT TAPE die Bademeister Bar in das Zuhause unseres Drag Bingos. Wir lieben es, nach Weißensee zu kommen und finden: Der Kiez kann ruhig noch ein bisschen mehr Drag vertragen.Freut euch auf einen Abend mit Bingo, Drag Show und Bar Night, gehostet von EMI, Symba oder Magda von Pfeffer aus dem DUCT TAPE Kollektiv. In mehreren Bingo-Runden wird gespielt, gewonnen, performt und natürlich auch ein bisschen eskaliert.Für 5€ bekommt ihr drei Bingo-Scheine für den gesamten Abend und damit die Chance auf verschiedene Preise. Dazu gibt’s Drinks und die leckeren deutschen Snackteller der Bademeister Bar. Also kommt hungrig, durstig und ready to win. 🍻🥨Bringt eure Freund*innen mit und macht euch bereit für ein bisschen mehr Drag in Weißensee.📅 24.09. · 22.10. · 19.11. · 10.12. 🎱 Bingo-Schein: 5 € 💋 Hosted by EMI, Symba & Magda von Pfeffer 📍 Bademeister Bar, Weißensee",
+   "endDate": "2027-03-25T22:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/MHRsSAVSTFKLckljeSrU_cefc30c5-4816-4717-beb8-aad821a67f32.jpeg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "13088",
+     "streetAddress": "Bizetstraße 143"
+    },
+    "name": "Bademeister Bar"
+   },
+   "name": "DRAG BINGO NIGHT @ Bademeister Bar by DUCT TAPE",
+   "offers": {
+    "@type": "Offer",
+    "price": 0,
+    "priceCurrency": "EUR",
+    "validFrom": "2027-03-25T19:00+0100"
+   },
+   "organizer": {
+    "@type": "Organization",
+    "name": "DUCT TAPE",
+    "url": "https://rausgegangen.de/organizations/duct-tape/"
+   },
+   "startDate": "2027-03-25T19:00+0100"
+  },
+  "seen": "2026-12-01T20:03:41+01:00"
+ },
+ "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-3/": {
+  "fetched": "2026-12-01T20:03:41+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "DRAG BINGO @ BADEMEISTER 🎱Weißensee, wir sind wieder da! 💋Einmal im Monat verwandelt DUCT TAPE die Bademeister Bar in das Zuhause unseres Drag Bingos. Wir lieben es, nach Weißensee zu kommen und finden: Der Kiez kann ruhig noch ein bisschen mehr Drag vertragen.Freut euch auf einen Abend mit Bingo, Drag Show und Bar Night, gehostet von EMI, Symba oder Magda von Pfeffer aus dem DUCT TAPE Kollektiv. In mehreren Bingo-Runden wird gespielt, gewonnen, performt und natürlich auch ein bisschen eskaliert.Für 5€ bekommt ihr drei Bingo-Scheine für den gesamten Abend und damit die Chance auf verschiedene Preise. Dazu gibt’s Drinks und die leckeren deutschen Snackteller der Bademeister Bar. Also kommt hungrig, durstig und ready to win. 🍻🥨Bringt eure Freund*innen mit und macht euch bereit für ein bisschen mehr Drag in Weißensee.📅 24.09. · 22.10. · 19.11. · 10.12. 🎱 Bingo-Schein: 5 € 💋 Hosted by EMI, Symba & Magda von Pfeffer 📍 Bademeister Bar, Weißensee",
+   "endDate": "2027-04-22T22:00+0200",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/MHRsSAVSTFKLckljeSrU_cefc30c5-4816-4717-beb8-aad821a67f32.jpeg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "13088",
+     "streetAddress": "Bizetstraße 143"
+    },
+    "name": "Bademeister Bar"
+   },
+   "name": "DRAG BINGO NIGHT @ Bademeister Bar by DUCT TAPE",
+   "offers": {
+    "@type": "Offer",
+    "price": 0,
+    "priceCurrency": "EUR",
+    "validFrom": "2027-04-22T19:00+0200"
+   },
+   "organizer": {
+    "@type": "Organization",
+    "name": "DUCT TAPE",
+    "url": "https://rausgegangen.de/organizations/duct-tape/"
+   },
+   "startDate": "2027-04-22T19:00+0200"
+  },
+  "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-23/": {
   "fetched": "2026-12-01T19:28:59+01:00",
@@ -793,42 +935,6 @@
   "tickets": "duct-tape-11",
   "tickets_ok": false
  },
- "https://rausgegangen.de/events/galana-echoes-of-sefarad-0/": {
-  "fetched": "2026-12-01T19:28:59+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "JOIN US ON A MUSICAL JOURNEY THROUGH THE SEPHARDIC FOLKLORE OF THE MEDITERRANEAN!World jazz with the intensity of chamber music and the energy for the big stage. Traditional Ladino songs, reinterpreted through the language of contemporary jazz. Five musical personalities who blend their diverse cultural and artistic backgrounds into a distinctive sound. A journey through the Mediterranean, both uplifting and contemplative, inviting you to listen, feel and dance.María Brazo – Gesang. Laurie Rothwell – Klarinette. Tomer Eshed – Gitarre. Urs Johnen – Kontrabass. David Millán – Schlagzeug.Genre: Sephardic World Jazz ",
-   "endDate": "2026-12-05T22:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/885c1b52334e43e5b31b73b6f91c15e5_cover-2.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10829",
-     "streetAddress": "Naumannstraße 3"
-    },
-    "name": "Silent Jazz Bar"
-   },
-   "name": "Galana -Echoes of Sefarad-",
-   "offers": {
-    "@type": "Offer",
-    "price": "10.00",
-    "priceCurrency": "EUR",
-    "validFrom": "2026-12-05T20:00+0100"
-   },
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "Galana -Sephardic World Jazz-"
-   },
-   "startDate": "2026-12-05T20:00+0100"
-  }
- },
  "https://rausgegangen.de/events/house-of-pride-hop-berlin-the-main-party-of-berlin-pride-0/": {
   "fetched": "2026-12-01T19:28:59+01:00",
   "ld": {
@@ -976,16 +1082,16 @@
   "tickets": "jung-fesch-das-drag-fruhschoppen-im-wirtshaus-fesch-1",
   "tickets_ok": true
  },
- "https://rausgegangen.de/events/naia-night-frauen-lernen-ki-in-kleiner-gruppe-ohne-fachchine-2/": {
-  "fetched": "2026-12-01T19:28:59+01:00",
+ "https://rausgegangen.de/events/kulk-live-4/": {
+  "fetched": "2026-12-01T20:03:41+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Du nutzt KI noch gar nicht oder nur sehr selten? Dann ist das dein Abend.Bei der NaiA Night probierst du KI selbst aus, in einer kleinen Gruppe und in lockerer Atmosphäre. Mit echten Aufgaben aus deinem Alltag, ohne Vorkenntnisse und ohne Fachchinesisch. Kein Vortrag, kein Kurs, kein Frontalunterricht. Du gehst nach Hause mit dem Gefühl: Ich kann das.Für wen: Frauen, die KI zum ersten Mal selbst in die Hand nehmen wollen. Was du mitbringst: Neugier und dein Handy. Kosten: aktuell kostenlos Plätze: begrenzt, bitte vorher anmeldenMehr unter: www.naia.rocks",
-   "endDate": "2026-12-02T20:30+0100",
+   "description": "Zwei Leute, Gitarre, Schlagzeug, und dazwischen eine Band, die auch ihre Beziehung mit auf die Bühne bringt. KULK kommen als Duo aus Thom und Jade, und live soll das eher Chaos als Zurückhaltung sein ⚡",
+   "endDate": "2027-02-04T23:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/30e48ade77634389bde3f6f4f6c715a3_naia-night_wie-schwer-kann-es-sein_16x9_2560x1440.png"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/jh8aaKrXQZicj0tzVdiM_copy-of-kulklogo.png"
    ],
    "location": {
     "@type": "Place",
@@ -993,32 +1099,41 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10435",
-     "streetAddress": "Kollwitzstraße 83"
+     "postalCode": "10115",
+     "streetAddress": "Ackerstraße 169, 10115 Berlin"
     },
-    "name": "Anna Blume Cafe"
+    "name": "Schokoladen"
    },
-   "name": "NaiA Night: Frauen lernen KI in kleiner Gruppe, ohne Fachchinesisch und ohne Vorkenntnisse.",
+   "name": "KULK Live",
    "offers": {
     "@type": "Offer",
-    "price": "0.00",
+    "price": 0,
     "priceCurrency": "EUR",
-    "url": "https://luma.com/s97qc5j5",
-    "validFrom": "2026-12-02T18:00+0100"
+    "url": "https://schokoladen.tickettoaster.de/produkte/102791-tickets-kulk-uk-schokoladen-berlin-am-04-02-2027",
+    "validFrom": "2027-02-04T19:00+0100"
    },
-   "startDate": "2026-12-02T18:00+0100"
+   "organizer": {
+    "@type": "Organization",
+    "name": "killmebooking",
+    "url": "https://rausgegangen.de/organizations/page-for-team-killmebooking/"
+   },
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "KULK"
+   },
+   "startDate": "2027-02-04T19:00+0100"
   }
  },
- "https://rausgegangen.de/events/paul-van-dyk-7/": {
-  "fetched": "2026-12-01T19:32:03+01:00",
+ "https://rausgegangen.de/events/love-at-first-slide-berlin-power-point-dating-by-rausgegange-14/": {
+  "fetched": "2026-12-01T20:03:41+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Paul van Dyk kommt am 23. Januar 2027 in die Uber Eats Music Hall und verwandelt die Berliner Halle in einen riesigen Club.Der DJ und Produzent verbindet euphorische Melodien mit treibenden Beats. Mit Tracks wie „For An Angel“ hat er die elektronische Tanzmusik geprägt und eine der bekanntesten Trance-Hymnen geschaffen.🎫 Tickets gibt’s ab sofort bei axs.com/de.",
-   "endDate": "2027-01-24T05:00+0100",
+   "description": "Wir bringen mit LOVE AT FIRST SLIDE Dating auf die Bühne: Freund:innen stellen in kurzen Power Point Präsentationen ihre Lieblingssingle vor – charmant, humorvoll und ganz ohne Swipe. Nach den witzigen Pitches kannst du bei Speed-Dating und Barabend neue Begegnungen entdecken. 💘🎤💫",
+   "endDate": "2026-12-02T23:30+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/83e5251d6d004fe6a316cba10ec14b8d_rausgegangen-3.png"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/G4DW5S6EQHOrXfM562GP_lafsbannerappstraight-2-5.png"
    ],
    "location": {
     "@type": "Place",
@@ -1026,88 +1141,79 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10243",
-     "streetAddress": "Uber-Platz"
+     "postalCode": "10625",
+     "streetAddress": "Kantstraße 127"
     },
-    "name": "Uber Eats Music Hall"
+    "name": "Dufte Berlin"
    },
-   "name": "Paul van Dyk",
-   "offers": {
-    "@type": "Offer",
-    "price": "52.15",
-    "priceCurrency": "EUR",
-    "url": "https://www.axs.com/de/events/1479524/paul-van-dyk-tickets?cpch=Affiliate_Rausgegangen&cpcn=AXSDE_20261125_Affiliate_Rausgegangen_Paul-van-Dyk_BER_2027&cpdn=AXSDE_20261125_Affiliate_Rausgegangen_Paul-van-Dyk_BER_2027",
-    "validFrom": "2027-01-23T21:00+0100"
-   },
-   "startDate": "2027-01-23T21:00+0100"
-  }
- },
- "https://rausgegangen.de/events/rock-for-cure-2026/": {
-  "fetched": "2026-12-01T19:32:03+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Zwischen Lametta und schiefen Tönen wird Weihnachten kurz ziemlich laut. Erst singst Du mit SingSisySing die großen Festtagssongs, danach geht es in die Kitschmas Disco und das Ticket unterstützt Menschen mit und nach Brustkrebs 🤝",
-   "endDate": "2026-12-12T22:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/riIhsZEZQfOZMLMjBICT_rfcticketshopheader.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "12435",
-     "streetAddress": "Alt-Treptow 6"
-    },
-    "name": "Insel Berlin"
-   },
-   "name": "ROCK FOR CURE 2026 – Open-Air Weihnachtssingen.",
+   "name": "LOVE AT FIRST SLIDE Berlin | Power Point Dating by Rausgegangen 💖",
    "offers": {
     "@type": "AggregateOffer",
-    "highPrice": "16.50",
-    "lowPrice": "8.55",
-    "offerCount": 4,
+    "highPrice": "19.50",
+    "lowPrice": "10.00",
+    "offerCount": 5,
     "offers": [
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
-      "name": "HOLLY JOLLY BUUSENFREUND*IN - Stehplatz Erwachsene",
-      "price": "16.50",
+      "name": "Presenterticket",
+      "price": "10.00",
       "priceCurrency": "EUR"
      },
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
-      "name": "SILENT NIGHT ROCKER*IN - Sitzplatz Erwachsene",
-      "price": "16.50",
+      "name": "Publikum Ticket | Ich bin eine hetero Frau",
+      "price": "19.50",
       "priceCurrency": "EUR"
      },
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
-      "name": "JINGLE BELL JUMPER - Stehplatz Kids 3-18 Jahre",
-      "price": "8.55",
+      "name": "Publikum Ticket | Ich bin ein hetero Mann",
+      "price": "19.50",
       "priceCurrency": "EUR"
      },
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
-      "name": "LITTLE DRUMMER KID - Sitzplatz Kids 3-18 Jahre",
-      "price": "8.55",
+      "name": "Publikum Ticket | Ich bin queer",
+      "price": "19.50",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Mitgegangen",
+      "price": "3.80",
       "priceCurrency": "EUR"
      }
     ],
     "priceCurrency": "EUR"
    },
-   "organizer": {
-    "@type": "Organization",
-    "name": "dasBUUSENKOLLEKTIV e. V.",
-    "url": "https://rausgegangen.de/organizations/dasbuusenkollektiv/"
-   },
-   "startDate": "2026-12-12T17:00+0100"
+   "organizer": [
+    {
+     "@type": "Organization",
+     "name": "LOVE AT FIRST SLIDE BERLIN by Rausgegangen",
+     "url": "https://rausgegangen.de/organizations/love-at-first-slide-berlin-by-rausgegangen/"
+    },
+    {
+     "@type": "Organization",
+     "name": "Love at first Slide by Rausgegangen",
+     "url": "https://rausgegangen.de/organizations/page-for-team-love-at-first-slide-by-rausgegangen/"
+    },
+    {
+     "@type": "Organization",
+     "name": "LOVE AT FIRST SLIDE by Rausgegangen",
+     "url": "https://rausgegangen.de/organizations/love-at-first-slide-by-rausgegangen/"
+    },
+    {
+     "@type": "Organization",
+     "name": "Team Rausgegangen",
+     "url": "https://rausgegangen.de/organizations/team-rausgegangen/"
+    }
+   ],
+   "startDate": "2026-12-02T19:00+0100"
   }
  },
  "https://rausgegangen.de/events/sleigh-queens-a-very-christmas-drag-show-0/": {
@@ -1149,16 +1255,16 @@
   },
   "seen": "2026-11-15T18:52:24+01:00"
  },
- "https://rausgegangen.de/events/ubin-eoh-honey-blondie-lesung-2027-0/": {
-  "fetched": "2026-12-01T19:32:03+01:00",
+ "https://rausgegangen.de/events/sly5thave-1/": {
+  "fetched": "2026-12-01T20:03:41+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Ein Berlin der 90er, erzählt über eine Freundschaft, die lange nachwirkt. Ubin Eoh liest aus ihrem Debütroman Honey & Blondie und bringt genau diesen persönlichen Ton mit, den man aus ihrem Podcast kennt 💌",
-   "endDate": "2027-02-04T05:00+0100",
+   "description": "Bei Sly5thAve hängen Hip Hop Produktionen neben Jazz Improvisation und Orchester ziemlich mühelos aneinander. Auf Liberation hat er zum ersten Mal alle Arrangements selbst geschrieben, das sagt schon viel über den Anspruch 👀",
+   "endDate": "2026-12-14T05:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/vwFM8GdSDidLXCZmOCKA_eohubincnevenallgeier.png"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/MCS7Jy2nQCaYWDXSJOTg_dmz6349loresonline.jpg"
    ],
    "location": {
     "@type": "Place",
@@ -1166,25 +1272,67 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10119",
-     "streetAddress": "Schönhauser Allee 176"
+     "postalCode": "10963",
+     "streetAddress": "Obentrautstr. 19-21"
     },
-    "name": "Pfefferberg Theater"
+    "name": "Gretchen"
    },
-   "name": "Ubin Eoh /// Honey & Blondie - Lesung 2027",
+   "name": "Sly5thAve",
    "offers": {
     "@type": "Offer",
-    "price": "24.80",
+    "availability": "https://schema.org/InStock",
+    "price": "27.90",
     "priceCurrency": "EUR",
-    "url": "https://www.eventim.de/noapp/event/ubin-eoh-lesung-honey-blondie-literatur-live-pfefferberg-theater-22383841/?affiliate=AAG&utm_campaign=allartistsagency&utm_source=AAG&utm_medium=dp",
-    "validFrom": "2027-02-03T20:00+0100"
+    "url": "https://t.rausgegangen.de/tickets/sly5thave-1",
+    "validFrom": "2025-12-05T11:00+0100"
+   },
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "Sly5thAve"
+   },
+   "startDate": "2026-12-13T19:30+0100"
+  }
+ },
+ "https://rausgegangen.de/events/soffie-how-to-be-a-millionaire-tour-2027-2/": {
+  "fetched": "2026-12-01T20:03:41+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Reich sein heißt bei SOFFIE offenbar nicht Konto, sondern ein voller Raum und Songs, die Leute zusammenziehen. Nach „Für immer Frühling“ kommt sie jetzt mit mehr politischer Kante zurück 🙂",
+   "endDate": "2027-11-06T23:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/LnmT5KSSTaWurfaZu09v_dsc08631chiaranoemii.jpeg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10965",
+     "streetAddress": "Columbiadamm 9-11"
+    },
+    "name": "Columbia Theater"
+   },
+   "name": "SOFFIE - \"How to be a Millionaire\" Tour 2027",
+   "offers": {
+    "@type": "Offer",
+    "price": "32.00",
+    "priceCurrency": "EUR",
+    "url": "https://tickets.eskapaden.net/produkte",
+    "validFrom": "2027-11-06T20:00+0100"
    },
    "organizer": {
     "@type": "Organization",
-    "name": "All Artists Agency",
-    "url": "https://rausgegangen.de/organizations/all-artists-agency-1/"
+    "name": "eskapaden booking",
+    "url": "https://rausgegangen.de/organizations/page-for-team-eskapaden-booking-1/"
    },
-   "startDate": "2027-02-03T20:00+0100"
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "Soffie"
+   },
+   "startDate": "2027-11-06T20:00+0100"
   }
  }
 }

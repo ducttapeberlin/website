@@ -297,8 +297,33 @@ if (reels) {
 const nlForm = document.getElementById('nl-form');
 if (nlForm) {
   const msg = document.getElementById('nl-msg');
+  // Captcha gegen Bot-Anmeldungen (seit 2026-12-01). Brevo prüft es serverseitig.
+  // Google-Skript lädt erst, wenn jemand ins E-Mail-Feld klickt (nicht schon beim Seitenaufruf).
+  const NL_SITEKEY = '6Le_5DouAAAAAKIt2DifanJX9GGrA6KLRf4Qsq55';
+  const capBox = document.createElement('div');
+  capBox.className = 'nl-captcha';
+  capBox.hidden = true;
+  nlForm.appendChild(capBox);
+  let capId = null, capLoading = false;
+  const loadCaptcha = () => {
+    if (capLoading) return;
+    capLoading = true;
+    capBox.hidden = false;
+    window.nlCaptchaReady = () => { capId = grecaptcha.render(capBox, { sitekey: NL_SITEKEY }); };
+    const s = document.createElement('script');
+    s.src = 'https://www.google.com/recaptcha/api.js?onload=nlCaptchaReady&render=explicit&hl=' + (EN ? 'en' : 'de');
+    s.async = true;
+    document.head.appendChild(s);
+  };
+  nlForm.querySelector('input[name="EMAIL"]').addEventListener('focus', loadCaptcha);
   nlForm.addEventListener('submit', async e => {
     e.preventDefault();
+    loadCaptcha();
+    if (capId === null || !grecaptcha.getResponse(capId)) {
+      msg.textContent = t('Bitte bestätige noch kurz, dass du kein Roboter bist.', 'Please confirm that you are not a robot.');
+      msg.hidden = false;
+      return;
+    }
     const btn = nlForm.querySelector('button');
     btn.disabled = true;
     try {

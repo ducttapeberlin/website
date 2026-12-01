@@ -1,6 +1,6 @@
 {
  "https://rausgegangen.de/events/a-berlin-drag-queens-christmas-show-0/": {
-  "fetched": "2026-11-30T12:55:10+01:00",
+  "fetched": "2026-12-01T03:42:08+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -111,7 +111,7 @@
   "tickets_ok": true
  },
  "https://rausgegangen.de/events/a-berlin-drag-queens-christmas-show-1/": {
-  "fetched": "2026-11-30T12:55:10+01:00",
+  "fetched": "2026-12-01T03:42:08+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -142,15 +142,22 @@
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
-      "name": "Parkett - FINAL",
-      "price": "34.52",
+      "name": "Balkon - FINAL",
+      "price": "29.22",
       "priceCurrency": "EUR"
      },
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
-      "name": "Balkon - FINAL",
-      "price": "29.22",
+      "name": "LOGE für 5 Personen ✨",
+      "price": "186.10",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Parkett - FINAL",
+      "price": "34.52",
       "priceCurrency": "EUR"
      },
      {
@@ -179,13 +186,6 @@
       "availabilty": "https://schema.org/InStock",
       "name": "Balkon - Regulär",
       "price": "26.04",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "LOGE für 5 Personen ✨",
-      "price": "186.10",
       "priceCurrency": "EUR"
      },
      {
@@ -228,16 +228,16 @@
   "tickets": "a-berlin-drag-queens-christmas-show-1",
   "tickets_ok": true
  },
- "https://rausgegangen.de/events/bike-routes-2/": {
-  "fetched": "2026-11-30T12:55:10+01:00",
+ "https://rausgegangen.de/events/cheiland-der-christmas-planner-1/": {
+  "fetched": "2026-12-01T03:42:08+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Gerade noch im Vorprogramm von Bleachers, jetzt steht Bike Routes mit eigener Show da. Der Songwriter aus New Jersey mischt Indie Rock mit Emo und Pop Punk, nah dran an Angst und Herzschmerz 🎟️",
-   "endDate": "2027-02-24T23:45+0100",
+   "description": "Und schon wieder steht Weihnachten vor der Tür. Und schon wieder lauern uns die gefürchteten Weihnachtsfeiern auf. Ja, da sollten wir aufpassen, denn so manch einer hat beim Schrottwichteln seinen Ehepartner gewonnen.Wie viele Punkte würden Sie Ihren Weihnachtsfeiern auf einer Skala von 1-10 geben und warum sind es nur 3?Schade eigentlich. Aber geht es nicht besser? Lustiger? Origineller? Doch, es geht. Er ist gekommen, um uns die Freude an der Verwandtschaft zurückzubringen: C.Heiland.Er gibt sich uns ganz und gar hin. Mit Haut, Haaren und Omnichord. Diesem seltsamen japanischen Kult-Instrument ohne Saiten und Tasten. Der Heiland kommt, spricht, singt und überschüttet uns mit Liebe und Humor. Und ja, manchmal tanzt er sogar.Der Weg zu Ihrer persönlichen Heiland-Erscheinung ist nah. Banal oder besinnlich – lassen Sie sich vom ganzen Weihnachtswahnsinn erlösen und haben einfach einen richtig guten Abend! Der vielfach mit Preisen ausgezeichnete C.Heiland wird auf die Bühne hinabsteigen, um auch Ihr Fest mit frecher Comedy und anarchischem Musikkabarett zu retten.Ein Abend, scharf wie Pfefferkuchen und süß wie Zimtsternchen. So macht Weihnachten wieder Spaß. Und wenn Sie ganz lieb waren, gibt’s zuhause vielleicht sogar Geschenke und mindestens 8 Punkte.",
+   "endDate": "2026-12-09T05:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/frMb7uYjShSogHPSPejh_brfb-cover.png"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/nvsFTuCSnKjiXnnZsDpP_c-ceiland-christmas-foto-olli-haas-original.jpg"
    ],
    "location": {
     "@type": "Place",
@@ -245,67 +245,24 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10777",
-     "streetAddress": "Nollendorfplatz 5"
+     "postalCode": "10961",
+     "streetAddress": "Mehringdamm 34"
     },
-    "name": "Mikropol"
+    "name": "BKA Theater"
    },
-   "name": "Bike Routes",
+   "name": "C.Heiland: Der C.Hristmas Planner",
    "offers": {
     "@type": "Offer",
-    "price": "30.00",
+    "price": "25.00",
     "priceCurrency": "EUR",
-    "url": "https://link.dice.fm/A5ed36a9c3b2",
-    "validFrom": "2027-02-24T20:00+0100"
+    "url": "https://bka-theater-webshop.comfortticket.de/de/veranstaltung/0d60aa6d-479d-4320-8251-af131be95f9c/4782",
+    "validFrom": "2026-12-08T20:00+0100"
    },
-   "organizer": {
-    "@type": "Organization",
-    "name": "Z|ART Agency",
-    "url": "https://rausgegangen.de/organizations/zart-agency-gmbh/"
-   },
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "Bike Routes"
-   },
-   "startDate": "2027-02-24T20:00+0100"
-  }
- },
- "https://rausgegangen.de/events/call-of-cthulhu-1/": {
-  "fetched": "2026-11-30T12:55:10+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Was passt besser zur Weihnachtszeit als ein schauerliches Theatererlebnis?Der mega Erfolg \"Call of Cthulhu\" vom Miskatonic Theater (Regie & Buch: Lars Henriks, Korridore, SWR, Dämonenjäger Ewald Heine, WDR, Der römische Traum - Eine ANNO Story, SWR/Ubisoft) macht den Sprung von der Open Air Bühne in die große Halle. Seid dabei, wenn das Kreuzfahrtschiff MS Alert ablegt und Mord, dunkle Rituale und monströse Gottheiten auf euch, die Passagiere, warten. Erlebt das Original Ensemble aus Nisan Arikan (Korridore, SWR, Merz gegen Merz, Netflix), Sascha Weingarten (Honey, BBC, Tatort, ARD), Chiara Lüssow (Nord Nord Mord, ARD), Vincent Ellmers (Korridore, SWR) und Yasmine Gutierrez Volgmann (My Best Friend's Exorcism) in dieser weihnachtlichen Ausgabe des heiteren Abenteuers basierend auf der klassischen Gruselgeschichte von H.P. Lovecraft. Bringt die ganze Familie mit. Dieses Weihnachten hat Tentakel!",
-   "endDate": "2026-12-19T22:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/zKhGRM6ZQ6qekSiIMjJq_rausgegangencthulhubeforechristmasvb.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Hamburg",
-     "postalCode": "21073",
-     "streetAddress": "Rieckhoffstraße 14"
-    },
-    "name": "Kulturpalast Harburg"
-   },
-   "name": "Call of Cthulhu",
-   "offers": {
-    "@type": "Offer",
-    "availability": "https://schema.org/InStock",
-    "price": "15.00",
-    "priceCurrency": "EUR",
-    "url": "https://t.rausgegangen.de/tickets/call-of-cthulhu-1",
-    "validFrom": "2026-10-11T21:36+0200"
-   },
-   "startDate": "2026-12-19T20:00+0100"
+   "startDate": "2026-12-08T20:00+0100"
   }
  },
  "https://rausgegangen.de/events/drag-bingo-bademeister-bar-by-duct-tape-3/": {
-  "fetched": "2026-11-30T12:55:10+01:00",
+  "fetched": "2026-12-01T03:42:08+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -352,7 +309,7 @@
   "seen": "2026-10-27T20:46:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-23/": {
-  "fetched": "2026-11-30T12:55:10+01:00",
+  "fetched": "2026-12-01T03:42:08+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -397,7 +354,7 @@
   "seen": "2026-10-20T15:24:41+02:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-24/": {
-  "fetched": "2026-11-30T12:55:10+01:00",
+  "fetched": "2026-12-01T03:42:08+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -444,7 +401,7 @@
   "seen": "2026-11-15T18:52:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-0/": {
-  "fetched": "2026-11-30T12:55:10+01:00",
+  "fetched": "2026-12-01T03:42:08+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -482,7 +439,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-1/": {
-  "fetched": "2026-11-30T12:55:10+01:00",
+  "fetched": "2026-12-01T03:42:08+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -520,7 +477,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-2/": {
-  "fetched": "2026-11-30T12:55:10+01:00",
+  "fetched": "2026-12-01T03:42:08+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -558,7 +515,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-3/": {
-  "fetched": "2026-11-30T12:55:10+01:00",
+  "fetched": "2026-12-01T03:42:08+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -596,7 +553,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-4/": {
-  "fetched": "2026-11-30T12:55:10+01:00",
+  "fetched": "2026-12-01T03:42:08+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -634,7 +591,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-5/": {
-  "fetched": "2026-11-30T12:55:10+01:00",
+  "fetched": "2026-12-01T03:42:08+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -672,7 +629,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-brunch-christmas-edition-sponsored-by-fritz-kola-0/": {
-  "fetched": "2026-11-30T12:55:10+01:00",
+  "fetched": "2026-12-01T03:42:08+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -723,7 +680,7 @@
   "seen": "2026-10-27T20:46:24+01:00"
  },
  "https://rausgegangen.de/events/duct-tape-11/": {
-  "fetched": "2026-11-30T12:55:10+01:00",
+  "fetched": "2026-12-01T03:42:08+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -758,7 +715,7 @@
   "tickets_ok": false
  },
  "https://rausgegangen.de/events/house-of-pride-hop-berlin-the-main-party-of-berlin-pride-0/": {
-  "fetched": "2026-11-30T12:55:10+01:00",
+  "fetched": "2026-12-01T03:42:08+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -796,8 +753,8 @@
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
-      "name": "EARLY BIRD | Regular (Access all night long)",
-      "price": "27.10",
+      "name": "REGULAR | Phase 1 (Access all Night long)",
+      "price": "32.40",
       "priceCurrency": "EUR"
      },
      {
@@ -847,16 +804,16 @@
   "tickets": "house-of-pride-hop-berlin-the-main-party-of-berlin-pride",
   "tickets_ok": true
  },
- "https://rausgegangen.de/events/jacob-fortyhands-munster-barking-up-the-tree-of-life-tour-20-4/": {
-  "fetched": "2026-11-30T12:55:10+01:00",
+ "https://rausgegangen.de/events/insomnia-silvester-party-0/": {
+  "fetched": "2026-12-01T03:42:08+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Sie kommen aus einem Familienprojekt und stehen live oft zu siebt auf der Bühne, mitten in einer Zeit, in der sonst eher alles klein gehalten wird. Jacob Fortyhands drehen diesen Kontrast einfach um 👀",
-   "endDate": "2027-09-14T06:00+0200",
+   "description": "Die grosse INSOMNIA-Silvesterparty Open Club for hedonistic People Trance, Techno & Electro by DJs Monty, Epicx, Francee, DonDilone Midnight Surprise Show & Countdown BDSM-Katakomben - Whirlpool - Paar-Ebene NextGen Ticket (18-28 J.) & Sozial Ticket 20€ Bitte Tickets an der Abendkasse kaufen.  Wir Berliner feiern zwar das ganze Jahr über, aber der Jahreswechsel ist dann doch was ganz besonderes. Und besonders wild geht es natürlich zu, wenn die Hedonisten der Hauptstadt die Korken im INSOMNIA knallen lassen.  Wenn die Konfetti-Kanonen sprühen, der Champagner in Strömen fließt und Ihr kinky ins neue Jahr startet, dann wisst Ihr dass Ihr richtig seid auf der besten Silversterparty der Stadt.  Lasst Euch von uns verwöhnen und feiert mit uns und allen Freunden des INSOMNIA vom Silvesterabend bis tief in den Neujahrs- Morgen im bunten Laserlicht zu den Beats von den INSOMNIA-Resident-DJ's und einer einmaligen Show.  Aber auch für erotisch-sinnliche Momente wird Zeit sein - auf der Empore oder in einem der zahlreichen Spielräume, denn Euch werden natürlich auch heute die neuen Räumlichkeiten im Basement zur Verfügung stehen.  Damit die Party um Mitternacht so richtig in Fahrt ist, starten wir schon ab 20 Uhr!",
+   "endDate": "2027-01-01T05:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/FLfZP0SOuyspxBqiKHFA_image00004-kopie-komprimiert.jpg"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/sCxNTKeTtQuFsmgkGog5_insomniasilvesterrausgegangen1920x1080final.jpg"
    ],
    "location": {
     "@type": "Place",
@@ -864,39 +821,24 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10777",
-     "streetAddress": "Nollendorfplatz 5"
+     "postalCode": "12099",
+     "streetAddress": "Alt-Tempelhof 17-19"
     },
-    "name": "Mikropol"
+    "name": "Insomnia Club Berlin"
    },
-   "name": "Jacob Fortyhands - Barking up the tree of life Tour 2027",
+   "name": "INSOMNIA Silvester Party",
    "offers": {
     "@type": "Offer",
-    "price": 0,
+    "price": "30.00",
     "priceCurrency": "EUR",
-    "url": "https://www.eventim.de/artist/jacob-fortyhands/",
-    "validFrom": "2027-09-13T20:00+0200"
+    "url": "https://www.insomnia-berlin.de/partys_party-detail.html?id=5125",
+    "validFrom": "2026-12-31T20:00+0100"
    },
-   "organizer": {
-    "@type": "Organization",
-    "name": "PRK Dreamhaus",
-    "url": "https://rausgegangen.de/organizations/dreamhaus/"
-   },
-   "performer": [
-    {
-     "@type": "PerformingGroup",
-     "name": "Jacob Fortyhands"
-    },
-    {
-     "@type": "PerformingGroup",
-     "name": "Jacob Fortyhands"
-    }
-   ],
-   "startDate": "2027-09-13T20:00+0200"
+   "startDate": "2026-12-31T20:00+0100"
   }
  },
  "https://rausgegangen.de/events/jung-fesch-das-drag-fruhschoppen-im-wirtshaus-fesch-1/": {
-  "fetched": "2026-11-30T12:55:10+01:00",
+  "fetched": "2026-12-01T03:42:08+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -952,16 +894,16 @@
   "tickets": "jung-fesch-das-drag-fruhschoppen-im-wirtshaus-fesch-1",
   "tickets_ok": true
  },
- "https://rausgegangen.de/events/open-air-in-berlin-0/": {
-  "fetched": "2026-11-30T12:55:10+01:00",
+ "https://rausgegangen.de/events/kulk-live-4/": {
+  "fetched": "2026-12-01T03:42:08+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Kopfhörer auf, und plötzlich ist ein Konzert auch das, was zwischen Dir und den Songs passiert. LIN spielt das Open Air als Silent Show über kabellose Hörer, mit Soli und ermäßigten Tickets statt starrer Preisschilder 🎟️",
-   "endDate": "2027-05-29T23:00+0200",
+   "description": "Zwei Leute, Gitarre, Schlagzeug, und dazwischen eine Band, die auch ihre Beziehung mit auf die Bühne bringt. KULK kommen als Duo aus Thom und Jade, und live soll das eher Chaos als Zurückhaltung sein ⚡",
+   "endDate": "2027-02-04T23:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/BdY1OERbSV9fsSqiuPid_creditstimovogt.jpeg"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/jh8aaKrXQZicj0tzVdiM_copy-of-kulklogo.png"
    ],
    "location": {
     "@type": "Place",
@@ -969,56 +911,125 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10245",
-     "streetAddress": "Markgrafendamm"
+     "postalCode": "10115",
+     "streetAddress": "Ackerstraße 169, 10115 Berlin"
     },
-    "name": "Lebendige Stadtgärtnerei"
+    "name": "Schokoladen"
    },
-   "name": "LIN Open-Air in Berlin",
+   "name": "KULK Live",
+   "offers": {
+    "@type": "Offer",
+    "price": 0,
+    "priceCurrency": "EUR",
+    "url": "https://schokoladen.tickettoaster.de/produkte/102791-tickets-kulk-uk-schokoladen-berlin-am-04-02-2027",
+    "validFrom": "2027-02-04T19:00+0100"
+   },
+   "organizer": {
+    "@type": "Organization",
+    "name": "killmebooking",
+    "url": "https://rausgegangen.de/organizations/page-for-team-killmebooking/"
+   },
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "KULK"
+   },
+   "startDate": "2027-02-04T19:00+0100"
+  }
+ },
+ "https://rausgegangen.de/events/love-at-first-slide-berlin-power-point-dating-by-rausgegange-14/": {
+  "fetched": "2026-12-01T03:42:08+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Wir bringen mit LOVE AT FIRST SLIDE Dating auf die Bühne: Freund:innen stellen in kurzen Power Point Präsentationen ihre Lieblingssingle vor – charmant, humorvoll und ganz ohne Swipe. Nach den witzigen Pitches kannst du bei Speed-Dating und Barabend neue Begegnungen entdecken. 💘🎤💫",
+   "endDate": "2026-12-02T23:30+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/G4DW5S6EQHOrXfM562GP_lafsbannerappstraight-2-5.png"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10625",
+     "streetAddress": "Kantstraße 127"
+    },
+    "name": "Dufte Berlin"
+   },
+   "name": "LOVE AT FIRST SLIDE Berlin | Power Point Dating by Rausgegangen 💖",
    "offers": {
     "@type": "AggregateOffer",
-    "highPrice": "34.52",
-    "lowPrice": "19.68",
-    "offerCount": 3,
+    "highPrice": "19.50",
+    "lowPrice": "10.00",
+    "offerCount": 5,
     "offers": [
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
-      "name": "Normalpreis",
-      "price": "27.10",
+      "name": "Presenterticket",
+      "price": "10.00",
       "priceCurrency": "EUR"
      },
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
-      "name": "Soli-Preis",
-      "price": "34.52",
+      "name": "Publikum Ticket | Ich bin eine hetero Frau",
+      "price": "19.50",
       "priceCurrency": "EUR"
      },
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
-      "name": "Ermäßigt",
-      "price": "19.68",
+      "name": "Publikum Ticket | Ich bin ein hetero Mann",
+      "price": "19.50",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Publikum Ticket | Ich bin queer",
+      "price": "19.50",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Mitgegangen",
+      "price": "3.80",
       "priceCurrency": "EUR"
      }
     ],
     "priceCurrency": "EUR"
    },
-   "organizer": {
-    "@type": "Organization",
-    "name": "Listenrecords",
-    "url": "https://rausgegangen.de/organizations/listenrecords-1/"
-   },
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "LIN"
-   },
-   "startDate": "2027-05-29T19:00+0200"
+   "organizer": [
+    {
+     "@type": "Organization",
+     "name": "LOVE AT FIRST SLIDE BERLIN by Rausgegangen",
+     "url": "https://rausgegangen.de/organizations/love-at-first-slide-berlin-by-rausgegangen/"
+    },
+    {
+     "@type": "Organization",
+     "name": "Love at first Slide by Rausgegangen",
+     "url": "https://rausgegangen.de/organizations/page-for-team-love-at-first-slide-by-rausgegangen/"
+    },
+    {
+     "@type": "Organization",
+     "name": "LOVE AT FIRST SLIDE by Rausgegangen",
+     "url": "https://rausgegangen.de/organizations/love-at-first-slide-by-rausgegangen/"
+    },
+    {
+     "@type": "Organization",
+     "name": "Team Rausgegangen",
+     "url": "https://rausgegangen.de/organizations/team-rausgegangen/"
+    }
+   ],
+   "startDate": "2026-12-02T19:00+0100"
   }
  },
  "https://rausgegangen.de/events/sleigh-queens-a-very-christmas-drag-show-0/": {
-  "fetched": "2026-11-30T12:55:10+01:00",
+  "fetched": "2026-12-01T03:42:08+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -1056,16 +1067,16 @@
   },
   "seen": "2026-11-15T18:52:24+01:00"
  },
- "https://rausgegangen.de/events/speed-dating-berlin-30-45-jahre-0/": {
-  "fetched": "2026-11-30T12:55:10+01:00",
+ "https://rausgegangen.de/events/system-olympia-live-0/": {
+  "fetched": "2026-12-01T03:42:08+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Swipen fällt aus, stattdessen sitzt Du alle paar Minuten schon dem nächsten Menschen gegenüber. Für die Gespräche gibt es kleine Anstöße, danach bleibt noch Zeit fürs Weiterreden 🙂",
-   "endDate": "2026-12-08T23:00+0100",
+   "description": "Zwischen nächtlicher Autofahrt und Dancefloor Romanze baut Francesca Macri als System Olympia ihren ganz eigenen Kosmos. Vorher legt Paty Vapor auf, dann wird es eher schimmernd als geschniegelt 🌈",
+   "endDate": "2026-12-07T05:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/YHsOcABSsCHTKph7xjgw_speeddating260806templatebannerapp-1-1.png"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/T6hD7XmZQMGrGpaDBruN_261206system-olympiat4gheader-kopie.jpg"
    ],
    "location": {
     "@type": "Place",
@@ -1073,48 +1084,25 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10625",
-     "streetAddress": "Kantstraße 127"
+     "postalCode": "10963",
+     "streetAddress": "Obentrautstr. 19-21"
     },
-    "name": "Dufte Berlin"
+    "name": "Gretchen"
    },
-   "name": "SPEED DATING Berlin | 30 - 45 Jahre | by Rausgegangen",
+   "name": "System Olympia *live",
    "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": null,
-    "lowPrice": null,
-    "offerCount": 2,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Ticket | Ich bin ein Mann",
-      "price": "24.90",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Ticket | Ich bin eine Frau",
-      "price": "24.90",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
+    "@type": "Offer",
+    "availability": "https://schema.org/InStock",
+    "price": "27.90",
+    "priceCurrency": "EUR",
+    "url": "https://t.rausgegangen.de/tickets/system-olympia-live",
+    "validFrom": "2026-07-03T16:51+0200"
    },
-   "organizer": [
-    {
-     "@type": "Organization",
-     "name": "Rausgegangen Events",
-     "url": "https://rausgegangen.de/organizations/rausgegangen-events/"
-    },
-    {
-     "@type": "Organization",
-     "name": "Speed Dating by Rausgegangen",
-     "url": "https://rausgegangen.de/organizations/speed-dating-by-rausgegangen/"
-    }
-   ],
-   "startDate": "2026-12-08T19:30+0100"
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "System Olympia"
+   },
+   "startDate": "2026-12-06T19:30+0100"
   }
  }
 }

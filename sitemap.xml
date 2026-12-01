@@ -50,15 +50,27 @@
   </url>
   <url>
     <loc>https://ducttape.berlin/presse</loc>
-    <lastmod>2026-10-15</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://ducttape.berlin/presse"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ducttape.berlin/en/press"/>
   </url>
   <url>
     <loc>https://ducttape.berlin/en/press</loc>
-    <lastmod>2026-10-15</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://ducttape.berlin/presse"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ducttape.berlin/en/press"/>
+  </url>
+  <url>
+    <loc>https://ducttape.berlin/vestige</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ducttape.berlin/vestige"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ducttape.berlin/en/vestige"/>
+  </url>
+  <url>
+    <loc>https://ducttape.berlin/en/vestige</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ducttape.berlin/vestige"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ducttape.berlin/en/vestige"/>
   </url>
   <url>
     <loc>https://ducttape.berlin/kollektiv</loc>

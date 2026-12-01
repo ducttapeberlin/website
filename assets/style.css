@@ -1218,3 +1218,21 @@ h2 { line-height: 1.16; }
 .kv-queen-grid h3 a:hover { text-decoration: underline; }
 .kv-queen-grid p { margin: 0; }
 @media (max-width: 760px) { .kv-queen-grid { grid-template-columns: 1fr; } }
+
+/* Magazin-Seite (VESTIGE) */
+.mag-layout { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(28px, 5vw, 72px); align-items: center; }
+.mag-cover { margin: 0; }
+.mag-cover img { width: 100%; height: auto; display: block; box-shadow: 0 18px 50px rgba(0,0,0,.5); }
+.mag-text h1 { margin-bottom: 6px; }
+.mag-sub { font-weight: 800; letter-spacing: .08em; text-transform: uppercase; font-size: 14px; color: var(--white); margin: 0 0 22px; }
+.mag-actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 0 0 20px; }
+.mag-meta { font-size: 14px; color: #A8A8A2; margin: 0 0 18px; }
+.mag-back a { color: var(--yellow); font-weight: 700; text-decoration: none; }
+@media (max-width: 760px) { .mag-layout { grid-template-columns: 1fr; } .mag-cover { max-width: 360px; } }
+/* Magazin-Hinweis auf dem Profil */
+.q-mag .wrap { display: grid; grid-template-columns: 160px minmax(0, 1fr); gap: clamp(20px, 3vw, 40px); align-items: center; }
+.q-mag { padding: clamp(36px, 5vw, 64px) 0; border-top: 1px solid var(--line); }
+.q-mag img { width: 100%; height: auto; display: block; }
+.q-mag .wrap h2 { font-size: clamp(28px, 3.4vw, 40px) !important; margin: 0 0 10px; }
+.q-mag p { color: #D8D8D2; margin: 0 0 18px; max-width: 62ch; }
+@media (max-width: 560px) { .q-mag .wrap { grid-template-columns: 110px minmax(0, 1fr); } }

@@ -1,6 +1,6 @@
 {
  "https://rausgegangen.de/events/a-berlin-drag-queens-christmas-show-0/": {
-  "fetched": "2026-12-01T19:28:59+01:00",
+  "fetched": "2026-12-02T18:38:28+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -111,7 +111,7 @@
   "tickets_ok": true
  },
  "https://rausgegangen.de/events/a-berlin-drag-queens-christmas-show-1/": {
-  "fetched": "2026-12-01T19:28:59+01:00",
+  "fetched": "2026-12-02T18:38:28+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -228,8 +228,40 @@
   "tickets": "a-berlin-drag-queens-christmas-show-1",
   "tickets_ok": true
  },
+ "https://rausgegangen.de/events/dein-moment-dein-wein-die-mosel-zu-gast-in-berlin-0/": {
+  "fetched": "2026-12-02T18:38:28+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Schieferboden und steile Hänge sind weit weg, im Glas landet trotzdem Mosel. In Berliner Weinläden und Restaurants kannst Du Rieslinge der Region probieren und Dich einmal quer durch diese Weingegend kosten 👩🏻‍🍳",
+   "endDate": "2026-12-20T00:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/leL5ZuVfRYiO3x90gloF_2.png"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": null,
+     "streetAddress": null
+    },
+    "name": "Berlin"
+   },
+   "name": "Dein Moment. Dein Wein: Die Mosel zu Gast in Berlin",
+   "offers": {
+    "@type": "Offer",
+    "price": "0.00",
+    "priceCurrency": "EUR",
+    "validFrom": "2026-12-07T00:00+0100"
+   },
+   "startDate": "2026-12-07T00:00+0100"
+  }
+ },
  "https://rausgegangen.de/events/drag-bingo-bademeister-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-01T19:28:59+01:00",
+  "fetched": "2026-12-02T18:38:28+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -276,7 +308,7 @@
   "seen": "2026-10-27T20:46:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-0/": {
-  "fetched": "2026-12-01T20:03:41+01:00",
+  "fetched": "2026-12-02T18:38:28+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -314,7 +346,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-01T20:03:41+01:00",
+  "fetched": "2026-12-02T18:38:28+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -352,7 +384,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-01T20:03:41+01:00",
+  "fetched": "2026-12-02T18:38:28+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -390,7 +422,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-01T20:03:41+01:00",
+  "fetched": "2026-12-02T18:38:28+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -428,7 +460,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-23/": {
-  "fetched": "2026-12-01T19:28:59+01:00",
+  "fetched": "2026-12-02T18:38:28+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -473,7 +505,7 @@
   "seen": "2026-10-20T15:24:41+02:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-24/": {
-  "fetched": "2026-12-01T19:28:59+01:00",
+  "fetched": "2026-12-02T18:38:28+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -520,7 +552,7 @@
   "seen": "2026-11-15T18:52:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-0/": {
-  "fetched": "2026-12-01T19:28:59+01:00",
+  "fetched": "2026-12-02T18:38:28+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -558,7 +590,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-01T19:28:59+01:00",
+  "fetched": "2026-12-02T18:38:28+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -596,7 +628,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-01T19:28:59+01:00",
+  "fetched": "2026-12-02T18:38:28+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -634,7 +666,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-01T19:28:59+01:00",
+  "fetched": "2026-12-02T18:38:28+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -672,7 +704,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-4/": {
-  "fetched": "2026-12-01T19:28:59+01:00",
+  "fetched": "2026-12-02T18:38:28+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -710,7 +742,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-5/": {
-  "fetched": "2026-12-01T19:28:59+01:00",
+  "fetched": "2026-12-02T18:38:28+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -748,7 +780,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-brunch-christmas-edition-sponsored-by-fritz-kola-0/": {
-  "fetched": "2026-12-01T19:28:59+01:00",
+  "fetched": "2026-12-02T18:38:28+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -799,7 +831,7 @@
   "seen": "2026-10-27T20:46:24+01:00"
  },
  "https://rausgegangen.de/events/duct-tape-11/": {
-  "fetched": "2026-12-01T19:28:59+01:00",
+  "fetched": "2026-12-02T18:38:28+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -827,6 +859,11 @@
     "priceCurrency": "EUR",
     "validFrom": "2026-12-17T19:00+0100"
    },
+   "organizer": {
+    "@type": "Organization",
+    "name": "DUCT TAPE",
+    "url": "https://rausgegangen.de/organizations/duct-tape/"
+   },
    "startDate": "2026-12-17T19:00+0100"
   },
   "seen": "2026-11-24T22:00:41+01:00",
@@ -834,7 +871,7 @@
   "tickets_ok": false
  },
  "https://rausgegangen.de/events/house-of-pride-hop-berlin-the-main-party-of-berlin-pride-0/": {
-  "fetched": "2026-12-01T19:28:59+01:00",
+  "fetched": "2026-12-02T18:38:28+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -924,7 +961,7 @@
   "tickets_ok": true
  },
  "https://rausgegangen.de/events/jung-fesch-das-drag-fruhschoppen-im-wirtshaus-fesch-1/": {
-  "fetched": "2026-12-01T19:28:59+01:00",
+  "fetched": "2026-12-02T18:38:28+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -980,16 +1017,16 @@
   "tickets": "jung-fesch-das-drag-fruhschoppen-im-wirtshaus-fesch-1",
   "tickets_ok": true
  },
- "https://rausgegangen.de/events/konferenz-zur-internationalen-meerespolitik-0/": {
-  "fetched": "2026-12-01T22:37:07+01:00",
+ "https://rausgegangen.de/events/millennial-mixtape-1/": {
+  "fetched": "2026-12-02T18:38:28+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Die internationale Meerespolitik ist derzeit von zwei sehr gegensätzlichen Dynamiken geprägt. Auf der einen Seite haben sich in den letzten Jahren die Anstrengungen intensiviert den Meeresschutz im Rahmen multilateraler Prozesse auf UN-Ebene auszuweiten. In desem Kontext hat auch die entwicklungspolitische Dimension der Meerespolitik an  Bedeutung gewonnen. Dies kann mit Blick auf das UN-Hochseeabkommen, die Weltmeereskonferenzen oder die Programme der Welternährungsorganisation zum Schutz der Kleinfischerei nachvollzogen werden. Schritte, die auf den vorangegangen Konferenzen immer wieder thematisiert worden sind.  Andererseits schwächen inzwischen eine ganze Reihe von sehr unterschiedlich gelagerten maritimen Konflikten diese multilateralen Ansätze. Dies reicht von den militärischen Auseinandersetzungen in der Straße von Hormus, über die Kontroversen um die Vergabe von Lizenzen zum Tiefseebergbau auf der Hohen See durch die US-Regierung bis hin zur Aufkündigung von Kooperationsprojekten in der Meeresforschung oder den anhaltenden Grenzstreitigkeiten im Südchinesischen Meer und der Arktis. Von verschiedener Seite wird inzwischen das internationale Seerecht selbst in Frage gestellt oder zumindest doch in seiner Durchsetzungsfähigkeit geschwächt.Dieses global präsente Spannungsverhältnis wird die diesjährige Konferenz betrachten und mögliche Zukunftsperspektiven der Meerespolitik erörtern. Dabei möchten wir die Auswirkungen dieser Dynamiken auf die Entwicklungszusammenarbeit und das Verhältnis von Umwelt von Entwicklung näher betrachten. Aus unserer Sicht sind es nach wie vor die Küstengemeinschaften im globalen Süden, die am stärksten abhängig sind von intakten Ozeanen und vom Fortbestand und einem Ausbau einer kooperativen, grenzüberschreitenden Meeresgovernance. In den Fokus soll deshalb gerückt werden, welche politischen Spielräume und Chancen für eine nachhaltige und gerechte Meerespolitik momentan bestehen, ohne dass in den letzten Jahren gemachte Fortschritte und sinnvolle Ansprüche aufgegeben werden müssen.  So stehen die Fragen im Raum: Welche zukunftsfähigen Ansätze sind gangbar in Zeiten einer Meerespolitk, die zunehmend von geostrategischen Konflikten, Ressourcenkonkurrenz und ökologischer Destabiliserung geprägt ist? Wie gelingt es die positiven Tendenzen der letzten Jahren trotz des aktuell spürbaren Gegenwinds in der internationalen Meerespolitik fortzuschreiben? Programm10:00 Uhr Einlass10:30 Uhr Begrüßung10:45 Uhr Keynotes und Panel 1: Die Herausforderungen für eine nachhaltige Meerespolitik in Zeiten geopolitischer Spannungen12:15 Uhr Mittagspause13:15 Uhr Panel 1:  Über die ökologische Destabilisierung der Ozeane und ihre Konsequenzen14:45 Uhr Kaffeepause15:15 Uhr Panel 3: Maritime Konflikte und ihre globalen Auswirkungen16:30 Uhr Abschluss der Konferenz Eine gemeinsame Veranstaltung von fair oceans, Forum Umwelt und Entwicklung, Brot für die Welt und der Deutschen Gesellschaft für die Vereinten Nationen.  Die Veranstaltung wird gefördert durch ENGAGEMENT GLOBAL mit Mitteln des BMZ  ",
-   "endDate": "2026-12-11T16:30+0100",
+   "description": "Das Revival der Nullerjahre auf 3 Floors! Mainfloor: Danny D (Millennial Pop-Mix)Loungefloor: DJ Danetic (00er R'n'B HipHop)  Salon: Sony Straight  (2000s TECHNO CLASSICS) Wir bringen SexyBack! Am Samstag, den 12. Dezember, verwandelt sich unser kleiner Wohlfühlclub in das Epizentrum für pure Nullerjahre-Nostalgie. Mit dem „Millennial Mixtape“ feiern wir den Sound und das Lebensgefühl eines unvergesslich unbeschwerten Jahrzehnts.Drei Floors – Drei Welten Egal, welche Musikrichtung eure Jugend geprägt hat – auf dem „Millennial Mixtape“ finden alle ihre ganz persönlichen absoluten 00er Banger:• Mainflloor: Die Pop-Explosion mit 'diefeder'! – Hier regieren die Königinnen und Könige der Nullerjahre. Tanzt zu Britney Spears, den No Angels, Justin Timberlake, Shakira und der besten Kylie ever.• Radaufloor: \"LDJ Danetic\" und sein Hip-Hop & R&B Mix – Hey Ya, willkommen In da Club! Fette Bässe und smoother Groove. Freut euch auf die Tracks von Eminem, 50 Cent, Beyoncé, Nelly und Usher.• Salon: Hier knallt s heute richtig mit 2000s TECHNO CLASSICSDie unvergesslichen 2000der Techno Hits sorgen mit der Songauswahl von Sony Straight für fette Bässe gepaart mit purer Eskalation auf dem Mainfloor! Zurück in das Techno Jahrzehnt was in Berlin Geschichte geschrieben hat.WE DON’T STOP. WE RAVE Die Hardfacts:• Event: Millennial Mixtape – Das Revival der Nullerjahre auf 3 Floors!• Wann: Samstag, 12. Dezember 2026, ab 21:00 Uhr• Wo: Frannz Club (in der Kulturbrauerei), Schönhauser Allee 36, 10435 Berlin• Eintritt: Early Bird für 8,00 Euro (nur von 21:00 bis 22:00 Uhr und nur an der Abendkasse), danach regulär 12,00 Euro an der Abendkasse. Sichert euch euren Platz auf der Tanzfläche und spult mit uns das Mixtape eurer Jugend zurück!",
+   "endDate": "2026-12-13T05:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/2bcc2567502044559cb44f2abb24b60c_die-zukunft-der-ozeane-und-meere-11-dezember-2026-10_00-16_30.png"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/2a6ad22c17e04925ae1957077738f3c8_millennial-mixtape-im-dez.jpg"
    ],
    "location": {
     "@type": "Place",
@@ -997,32 +1034,32 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10115",
-     "streetAddress": "Hannoversche Straße 5B"
+     "postalCode": "10435",
+     "streetAddress": "Schönhauser Allee 36"
     },
-    "name": "Hotel Aquino"
+    "name": "frannz club berlin"
    },
-   "name": "Konferenz zur Internationalen Meerespolitik",
+   "name": "Millennial Mixtape",
    "offers": {
     "@type": "Offer",
-    "price": "0.00",
+    "price": "10.00",
     "priceCurrency": "EUR",
-    "url": "https://fair-oceans.info/anmeldung/",
-    "validFrom": "2026-12-11T10:00+0100"
+    "url": "https://shop.copilot.events/frannz/events/7b46d993-62fd-4c98-8fab-041d149dc71a",
+    "validFrom": "2026-12-12T21:00+0100"
    },
-   "startDate": "2026-12-11T10:00+0100"
+   "startDate": "2026-12-12T21:00+0100"
   }
  },
- "https://rausgegangen.de/events/love-at-first-slide-berlin-power-point-dating-by-rausgegange-14/": {
-  "fetched": "2026-12-01T20:03:41+01:00",
+ "https://rausgegangen.de/events/mwita-mataro-austrodrama-tour-2/": {
+  "fetched": "2026-12-02T18:38:28+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Wir bringen mit LOVE AT FIRST SLIDE Dating auf die Bühne: Freund:innen stellen in kurzen Power Point Präsentationen ihre Lieblingssingle vor – charmant, humorvoll und ganz ohne Swipe. Nach den witzigen Pitches kannst du bei Speed-Dating und Barabend neue Begegnungen entdecken. 💘🎤💫",
-   "endDate": "2026-12-02T23:30+0100",
+   "description": "Da steht einer auf der Bühne, der nach Jahren bei At Pavillon seine Solostimme ziemlich klar gefunden hat. Auf Austrodrama steckt zwischen poppigen Refrains und Rockdruck eine sehr persönliche Suche nach Identität 👀",
+   "endDate": "2027-03-11T23:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/G4DW5S6EQHOrXfM562GP_lafsbannerappstraight-2-5.png"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/G3qH2PYQtaTF54sd2kSQ_mwitamataroimg4187byatilavadoc.jpg"
    ],
    "location": {
     "@type": "Place",
@@ -1030,133 +1067,41 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10625",
-     "streetAddress": "Kantstraße 127"
+     "postalCode": "10179",
+     "streetAddress": "Holzmarktstraße 15-18"
     },
-    "name": "Dufte Berlin"
+    "name": "LARK"
    },
-   "name": "LOVE AT FIRST SLIDE Berlin | Power Point Dating by Rausgegangen 💖",
-   "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": "19.50",
-    "lowPrice": "10.00",
-    "offerCount": 5,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Presenterticket",
-      "price": "10.00",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Publikum Ticket | Ich bin eine hetero Frau",
-      "price": "19.50",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Publikum Ticket | Ich bin ein hetero Mann",
-      "price": "19.50",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Publikum Ticket | Ich bin queer",
-      "price": "19.50",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Mitgegangen",
-      "price": "3.80",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
-   },
-   "organizer": [
-    {
-     "@type": "Organization",
-     "name": "LOVE AT FIRST SLIDE BERLIN by Rausgegangen",
-     "url": "https://rausgegangen.de/organizations/love-at-first-slide-berlin-by-rausgegangen/"
-    },
-    {
-     "@type": "Organization",
-     "name": "Love at first Slide by Rausgegangen",
-     "url": "https://rausgegangen.de/organizations/page-for-team-love-at-first-slide-by-rausgegangen/"
-    },
-    {
-     "@type": "Organization",
-     "name": "LOVE AT FIRST SLIDE by Rausgegangen",
-     "url": "https://rausgegangen.de/organizations/love-at-first-slide-by-rausgegangen/"
-    },
-    {
-     "@type": "Organization",
-     "name": "Team Rausgegangen",
-     "url": "https://rausgegangen.de/organizations/team-rausgegangen/"
-    }
-   ],
-   "startDate": "2026-12-02T19:00+0100"
-  }
- },
- "https://rausgegangen.de/events/nnavy-1/": {
-  "fetched": "2026-12-01T22:37:07+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Zwischen Soul, R&B und Jazz steht bei NNAVY vor allem diese Stimme im Raum, die man schon von COLORSxSTUDIOS kennt. Gerade startet sie mit ihrem Debütalbum I’ll Wait For You in ein neues Kapitel 🎟️",
-   "endDate": "2027-04-28T22:00+0200",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/040868a2185c491397fa4742df7c6edf_nnavy_spring2027_1920x1080_de.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10997",
-     "streetAddress": "Skalitzer Strasse 85-86"
-    },
-    "name": "Privatclub Berlin"
-   },
-   "name": "NNAVY // SUPPORT: AKA KELZZ",
+   "name": "Mwita Mataro - Austrodrama Tour",
    "offers": {
     "@type": "Offer",
-    "price": "29.50",
+    "price": 0,
     "priceCurrency": "EUR",
-    "url": "https://www.reservix.de/tickets-nnavy-ill-wait-for-you-spring-tour-2027-in-berlin-privatclub-berlin-am-28-4-2027/e2635191",
-    "validFrom": "2027-04-28T19:00+0200"
+    "url": "https://tickets.loft.de/event/mwita-mataro-bazoo7",
+    "validFrom": "2027-03-11T19:00+0100"
    },
    "organizer": {
     "@type": "Organization",
-    "name": "RBK Fusion",
-    "url": "https://rausgegangen.de/organizations/rbk-fusion/"
+    "name": "killmebooking",
+    "url": "https://rausgegangen.de/organizations/page-for-team-killmebooking/"
    },
    "performer": {
     "@type": "PerformingGroup",
-    "name": "NNAVY"
+    "name": "Mwita Mataro"
    },
-   "startDate": "2027-04-28T19:00+0200"
+   "startDate": "2027-03-11T19:00+0100"
   }
  },
- "https://rausgegangen.de/events/open-air-in-berlin-0/": {
-  "fetched": "2026-12-01T22:37:07+01:00",
+ "https://rausgegangen.de/events/off-the-rails-av-freya-vega-vi-0/": {
+  "fetched": "2026-12-02T18:38:28+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Kopfhörer auf, und plötzlich ist ein Konzert auch das, was zwischen Dir und den Songs passiert. LIN spielt das Open Air als Silent Show über kabellose Hörer, mit Soli und ermäßigten Tickets statt starrer Preisschilder 🎟️",
-   "endDate": "2027-05-29T23:00+0200",
+   "description": "Zwei Berliner Künstler:innen und Produzentinnen teilen sich den Abend und zeigen, wie nah Pop und elektronische Brüche beieinanderliegen. AV Freya und Vega Vi bauen daraus Songs, die zwischen Melancholie und Bewegung kippen 👀",
+   "endDate": "2027-01-29T05:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/BdY1OERbSV9fsSqiuPid_creditstimovogt.jpeg"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/d0750455f81d4747b8c0662057d64059_otr_vegavi-avfreya_horiz_fb-1.png"
    ],
    "location": {
     "@type": "Place",
@@ -1165,36 +1110,81 @@
      "addressCountry": "DE",
      "addressLocality": "Berlin",
      "postalCode": "10245",
-     "streetAddress": "Markgrafendamm"
+     "streetAddress": "Revaler Strasse 99"
     },
-    "name": "Lebendige Stadtgärtnerei"
+    "name": "Badehaus Berlin"
    },
-   "name": "LIN Open-Air in Berlin",
+   "name": "Off the Rails: Av Freya & Vega Vi",
+   "offers": {
+    "@type": "Offer",
+    "availability": "https://schema.org/InStock",
+    "price": "10.14",
+    "priceCurrency": "EUR",
+    "url": "https://t.rausgegangen.de/tickets/off-the-rails-av-freya-vega-vi",
+    "validFrom": "2026-11-06T13:45+0100"
+   },
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "VEGA VI"
+   },
+   "startDate": "2027-01-28T19:00+0100"
+  }
+ },
+ "https://rausgegangen.de/events/rock-for-cure-2026/": {
+  "fetched": "2026-12-02T18:38:28+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Zwischen Lametta und schiefen Tönen wird Weihnachten kurz ziemlich laut. Erst singst Du mit SingSisySing die großen Festtagssongs, danach geht es in die Kitschmas Disco und das Ticket unterstützt Menschen mit und nach Brustkrebs 🤝",
+   "endDate": "2026-12-12T22:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/riIhsZEZQfOZMLMjBICT_rfcticketshopheader.png"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "12435",
+     "streetAddress": "Alt-Treptow 6"
+    },
+    "name": "Insel Berlin"
+   },
+   "name": "ROCK FOR CURE 2026 – Open-Air Weihnachtssingen.",
    "offers": {
     "@type": "AggregateOffer",
-    "highPrice": "34.52",
-    "lowPrice": "19.68",
-    "offerCount": 3,
+    "highPrice": "16.50",
+    "lowPrice": "8.55",
+    "offerCount": 4,
     "offers": [
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
-      "name": "Normalpreis",
-      "price": "27.10",
+      "name": "HOLLY JOLLY BUUSENFREUND*IN - Stehplatz Erwachsene",
+      "price": "16.50",
       "priceCurrency": "EUR"
      },
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
-      "name": "Soli-Preis",
-      "price": "34.52",
+      "name": "SILENT NIGHT ROCKER*IN - Sitzplatz Erwachsene",
+      "price": "16.50",
       "priceCurrency": "EUR"
      },
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
-      "name": "Ermäßigt",
-      "price": "19.68",
+      "name": "JINGLE BELL JUMPER - Stehplatz Kids 3-18 Jahre",
+      "price": "8.55",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "LITTLE DRUMMER KID - Sitzplatz Kids 3-18 Jahre",
+      "price": "8.55",
       "priceCurrency": "EUR"
      }
     ],
@@ -1202,18 +1192,14 @@
    },
    "organizer": {
     "@type": "Organization",
-    "name": "Listenrecords",
-    "url": "https://rausgegangen.de/organizations/listenrecords-1/"
+    "name": "dasBUUSENKOLLEKTIV e. V.",
+    "url": "https://rausgegangen.de/organizations/dasbuusenkollektiv/"
    },
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "LIN"
-   },
-   "startDate": "2027-05-29T19:00+0200"
+   "startDate": "2026-12-12T17:00+0100"
   }
  },
  "https://rausgegangen.de/events/sleigh-queens-a-very-christmas-drag-show-0/": {
-  "fetched": "2026-12-01T19:28:59+01:00",
+  "fetched": "2026-12-02T18:38:28+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -1251,16 +1237,16 @@
   },
   "seen": "2026-11-15T18:52:24+01:00"
  },
- "https://rausgegangen.de/events/ubin-eoh-honey-blondie-lesung-2027-0/": {
-  "fetched": "2026-12-01T22:37:07+01:00",
+ "https://rausgegangen.de/events/wellnest-opening-event-berlin-mitte-0/": {
+  "fetched": "2026-12-02T18:38:28+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Ein Berlin der 90er, erzählt über eine Freundschaft, die lange nachwirkt. Ubin Eoh liest aus ihrem Debütroman Honey & Blondie und bringt genau diesen persönlichen Ton mit, den man aus ihrem Podcast kennt 💌",
-   "endDate": "2027-02-04T05:00+0100",
+   "description": "Erst legt DJ Filar auf, dann gehen die Türen auf für einen Blick in den neuen Private Spa Standort. Ein Opening, das Feiern und Abschalten ziemlich direkt nebeneinanderstellt 😌",
+   "endDate": "2026-12-12T17:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/vwFM8GdSDidLXCZmOCKA_eohubincnevenallgeier.png"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/78b5b70bce8b42c3aacb24f451e86055_3_2023_wellnest_interior_3869_master-1.jpg"
    ],
    "location": {
     "@type": "Place",
@@ -1268,25 +1254,25 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10119",
-     "streetAddress": "Schönhauser Allee 176"
+     "postalCode": "13359",
+     "streetAddress": "Drontheimer Straße 36"
     },
-    "name": "Pfefferberg Theater"
+    "name": "wellnest Berlin Mitte"
    },
-   "name": "Ubin Eoh /// Honey & Blondie - Lesung 2027",
+   "name": "wellnest Opening Event Berlin-Mitte",
    "offers": {
     "@type": "Offer",
-    "price": "24.80",
+    "price": "0.00",
     "priceCurrency": "EUR",
-    "url": "https://www.eventim.de/noapp/event/ubin-eoh-lesung-honey-blondie-literatur-live-pfefferberg-theater-22383841/?affiliate=AAG&utm_campaign=allartistsagency&utm_source=AAG&utm_medium=dp",
-    "validFrom": "2027-02-03T20:00+0100"
+    "url": "https://wellnest.me/de/berlinmitte-coming",
+    "validFrom": "2026-12-12T12:00+0100"
    },
    "organizer": {
     "@type": "Organization",
-    "name": "All Artists Agency",
-    "url": "https://rausgegangen.de/organizations/all-artists-agency-1/"
+    "name": "wellnest - your own spa",
+    "url": "https://rausgegangen.de/organizations/wellnest/"
    },
-   "startDate": "2027-02-03T20:00+0100"
+   "startDate": "2026-12-12T12:00+0100"
   }
  }
 }

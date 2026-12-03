@@ -266,7 +266,6 @@ section { padding: clamp(56px, 8vw, 104px) 0; border-bottom: 1px solid var(--lin
 .service-wide .service-body > p.service-list { margin-left: -30px !important; clip-path: inset(0 0 0 30px); }
 .service-wide .booking-note { text-align: left; text-shadow: 0 1px 8px rgba(0,0,0,.9), 0 0 2px rgba(0,0,0,.8); }
 @media (max-width: 560px) { .service-wide .booking-note { width: auto; text-align: left; } }
-.service-wide .hero-actions .btn-ghost { background: rgba(11,11,11,.85); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
 .service-wide .hero-actions .btn-ghost:hover { background: var(--yellow); }
 .service-wide .service-foot { margin-top: auto; padding-top: 40px; }
 .service-wide .service-body p.booking-note { font-size: 15px; margin: 14px 0 0; color: #CFCFCA; }
@@ -856,7 +855,7 @@ a.event-tag { text-decoration: none; } a.event-tag:hover { opacity: .85; }
 .xs-date { flex: 1; padding: 9px 10px; border-radius: 0; border: 1px solid var(--line); background: transparent; color: var(--white); font: 700 15px var(--body); cursor: pointer; }
 .xs-date.is-active { background: var(--yellow); border-color: var(--yellow); color: var(--black); }
 .xs-soldout { display: block; font: 600 11px var(--body); text-transform: uppercase; letter-spacing: .06em; opacity: .7; }
-.xs-buy.is-soldout, .btn-soldout { background: transparent !important; border-color: var(--line) !important; color: var(--white) !important; opacity: .6; cursor: default; pointer-events: none; }
+.xs-buy.is-soldout, .btn-soldout { --tape-c: var(--white); color: var(--white) !important; opacity: .6; cursor: default; pointer-events: none; }
 .xs-facts { list-style: none; margin: 0 0 20px; padding: 0; }
 .xs-facts li { display: flex; gap: 12px; padding: 12px 0; border-top: 1px solid var(--line); line-height: 1.5; }
 .xs-facts li:first-child { border-top: 0; padding-top: 0; }
@@ -948,6 +947,8 @@ footer, .small, .gal-credit, .q-credit, .q-pcredit, .q-vid figcaption, .q-fig fi
 :root { --tape-strip: url(img/tape/t6.png); --tape-piece: url(img/tape/t1.png); --tape-narrow: url(img/tape/t4.png); }
 
 /* Buttons: Tape-Form statt Pille. Gefüllt = Tape-Stück, umrandet = Tape-Rand, der sich beim Hover füllt */
+/* kein grauer Tipp-Rahmen um die Tape-Buttons auf iPhone/Safari */
+a, button, .btn { -webkit-tap-highlight-color: transparent; }
 .btn, .btn:hover, .btn:focus-visible { background: none !important; border-color: transparent !important; border-radius: 0 !important; }
 .btn { --tape-c: var(--yellow); position: relative; isolation: isolate; padding: 16px 30px; }
 .btn::before { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--tape-c);

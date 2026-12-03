@@ -194,7 +194,7 @@ def button(row):
     page = (row.get("Eventseite") or "").strip()
     if (row.get("Ausverkauft") or "").strip():
         # Ausverkauft (per Config gesetzt, rausgegangen meldet das nicht zuverlässig): Hinweis statt Ticket-Button
-        return f'<span class="btn btn-soldout" aria-disabled="true">{L["soldout"]}</span>'
+        return f'<span class="btn btn-ghost btn-soldout" aria-disabled="true">{L["soldout"]}</span>'
     if slug:
         label = f"{(row.get('Titel') or '').strip()} · {L['weekdays'][date.weekday()]} {date:%d.%m.}"
         return f'<button class="btn btn-primary" type="button" data-tickets="{esc(slug)}" data-label="{esc(label)}">Tickets</button>'

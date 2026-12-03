@@ -1,65 +1,4 @@
 {
- "https://rausgegangen.de/events/1-day-chor-berlin-0/": {
-  "fetched": "2026-12-03T15:09:11+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Ein Chor für einen Tag, ohne langes Commitment. Unter Leitung von Constantin Gold entsteht mit anderen ein Medley aus 5 bis 7 Songs, und am Ende wird das gemeinsam Erarbeitete professionell aufgenommen 🎤",
-   "endDate": "2026-12-13T16:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/4JYsZ4KKQ46DQVPPL7v9_design2026eventsonedaychorentwurf01.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "13088",
-     "streetAddress": "Berliner Allee 125"
-    },
-    "name": "PETER EDEL"
-   },
-   "name": "1 DAY CHOR Berlin",
-   "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": null,
-    "lowPrice": null,
-    "offerCount": 2,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "1 DAY CHOR | Ticket",
-      "price": "60.00",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "1 DAY CHOR | GL",
-      "price": "0.00",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
-   },
-   "organizer": [
-    {
-     "@type": "Organization",
-     "name": "1 DAY CHOR",
-     "url": "https://rausgegangen.de/organizations/1-day-chor/"
-    },
-    {
-     "@type": "Organization",
-     "name": "Rausgegangen Events",
-     "url": "https://rausgegangen.de/organizations/rausgegangen-events/"
-    }
-   ],
-   "startDate": "2026-12-13T10:30+0100"
-  }
- },
  "https://rausgegangen.de/events/a-berlin-drag-queens-christmas-show-0/": {
   "fetched": "2026-12-03T15:09:11+01:00",
   "ld": {
@@ -854,6 +793,60 @@
   "tickets": "duct-tape-11",
   "tickets_ok": false
  },
+ "https://rausgegangen.de/events/house-of-namus-gazino-night-berlin-winter-edition-0/": {
+  "fetched": "2026-12-03T20:43:41+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "HOUSE OF NAMUS – GAZINO NIGHT BERLIN WINTER EDITION/ Yeni Yila Merhaba 12.12.2026 · 20:00 · Jockel EventhalleBerlin, yeniden aynı sofrada buluşuyoruz!60’lardan 90’lara uzanan gazino kültürü; müzik, sahne şovları, eglence, sosyalleşme ve birlikte güzel anılar biriktirme geleneğiydi. House of Namus ailesi olarak bu kültürü kendi imzamızla bugüne taşıyor; rengârenk, marjinal ve gösterişli performanslarla yeniden yorumluyoruz.Canlı solist ve assolist performansları, drag şovları, oryantal, Zenne ve dans gösterileriyle dolu, extravagant bir kış gecesi sizi bekliyor.Sezen Aksu, Yıldız Tilbe, Tarkan, Gülşen, Sibel Can, Bülent Ersoy ve daha nice yıldızın şarkılarına hep birlikte eşlik edeceğiz. Aynı sofralarda sohbet edip kadehler kaldıracak, bol kahkaha atacak ve saatler ilerledikçe birlikte piste çıkıp bol bol göbek atacağız!Yıl sona ererken, yeni yıla yaklaşırken bu gece de birlikte biriktirdiğimiz güzel hatıralardan biri olsun.Bir düğüne, bir festivale ya da özel bir kutlamaya gelir gibi; kendinizi en şık, en güzel ve en rahat hissettiğiniz hâlinizle gelin. Arkadaşlarınızla, ailenizle, seçilmiş ailenizle veya tek başınıza... Farklı yaşların, kuşakların, kültürlerin ve kimliklerin buluştuğu sıcak House of Namus aile atmosferinde yeriniz var.Sanatçı kadromuz ve gecenin sürprizleri yakında açıklanacak.12 Aralık 2026 Cumartesi · Saat 20:00 Jockel Eventhalle · Ratiborstraße 14C, 10999 BerlinMezeler, yiyecekler ve içecekler mekânda ayrıca sipariş edilebilir; bilet fiyatına dahil değildir. Yiyecek ve içecek seçenekleri hakkında bilgi için Jockel ile iletişime geçebilirsiniz: +49 176 10381575 ────────────────────HOUSE OF NAMUS – GAZINO NIGHT BERLIN WINTER EDITIONBerlin, wir kommen wieder an einem Tisch zusammen!Die Gazino-Kultur der 60er, 70er, 80er und 90er Jahre stand für Musik, große Bühnenmomente und geselliges Zusammensein. Als House of Namus tragen wir diese Tradition mit unserer eigenen Handschrift weiter: queer, bunt, extravagant und voller überraschender Shows.Freut euch auf Live-Gesang mit Solistinnen und Assolistinnen, Drag-Shows, Bauchtanz, Zenne und ausdrucksstarke Tanzperformances.Gemeinsam singen wir die Lieder von Sezen Aksu, Yıldız Tilbe, Tarkan, Gülşen, Sibel Can, Bülent Ersoy und vielen weiteren Stars. Wir plaudern an unseren Tischen, stoßen an, lachen aus vollem Herzen und tanzen später gemeinsam – mit reichlich Hüftschwung!Zum Jahresausklang schaffen wir Erinnerungen, die uns ins neue Jahr begleiten.Kleidet euch wie für eine schöne Hochzeit, ein Festival oder euren ganz persönlichen besonderen Abend – so elegant, außergewöhnlich und bequem, wie ihr euch wohlfühlt. Kommt mit Freund*innen, Familie, Wahlfamilie oder allein. Bei uns begegnen sich Generationen, Kulturen und Identitäten in einer herzlichen, familiären Atmosphäre.Das Line-up und weitere Überraschungen werden bald bekannt gegeben.Samstag, 12. Dezember 2026 · ab 20:00 Uhr Jockel Eventhalle · Ratiborstraße 14C, 10999 BerlinMeze, Speisen und Getränke können vor Ort separat bestellt werden und sind nicht im Ticketpreis enthalten. Bei Fragen zum gastronomischen Angebot wendet euch bitte direkt an Jockel: +49 176 10381575 ",
+   "endDate": "2026-12-13T02:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/3m69bluMT7GkbZmtkg0V_347e7789-1c69-4c7d-892c-7bfcdcc7c50e.PNG"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10999",
+     "streetAddress": "Ratiborstraße 14c, 10999 Berlin"
+    },
+    "name": "Jockel Biergarten"
+   },
+   "name": "House Of Namus- Gazino Night Berlin- Winter Edition",
+   "offers": {
+    "@type": "AggregateOffer",
+    "highPrice": "34.52",
+    "lowPrice": "29.22",
+    "offerCount": 2,
+    "offers": [
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Early Bird ( Erkenci biletler )",
+      "price": "29.22",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Regulär tickets",
+      "price": "34.52",
+      "priceCurrency": "EUR"
+     }
+    ],
+    "priceCurrency": "EUR"
+   },
+   "organizer": {
+    "@type": "Organization",
+    "name": "House Of Namus",
+    "url": "https://rausgegangen.de/organizations/house-of-namus-1/"
+   },
+   "startDate": "2026-12-12T20:00+0100"
+  }
+ },
  "https://rausgegangen.de/events/house-of-pride-hop-berlin-the-main-party-of-berlin-pride-0/": {
   "fetched": "2026-12-03T15:09:11+01:00",
   "ld": {
@@ -944,6 +937,39 @@
   "tickets": "house-of-pride-hop-berlin-the-main-party-of-berlin-pride",
   "tickets_ok": true
  },
+ "https://rausgegangen.de/events/insomnia-silvester-party-0/": {
+  "fetched": "2026-12-03T20:43:41+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Die grosse INSOMNIA-Silvesterparty Open Club for hedonistic People Trance, Techno & Electro by DJs Monty, Epicx, Francee, DonDilone Midnight Surprise Show & Countdown BDSM-Katakomben - Whirlpool - Paar-Ebene NextGen Ticket (18-28 J.) & Sozial Ticket 20€ Bitte Tickets an der Abendkasse kaufen.  Wir Berliner feiern zwar das ganze Jahr über, aber der Jahreswechsel ist dann doch was ganz besonderes. Und besonders wild geht es natürlich zu, wenn die Hedonisten der Hauptstadt die Korken im INSOMNIA knallen lassen.  Wenn die Konfetti-Kanonen sprühen, der Champagner in Strömen fließt und Ihr kinky ins neue Jahr startet, dann wisst Ihr dass Ihr richtig seid auf der besten Silversterparty der Stadt.  Lasst Euch von uns verwöhnen und feiert mit uns und allen Freunden des INSOMNIA vom Silvesterabend bis tief in den Neujahrs- Morgen im bunten Laserlicht zu den Beats von den INSOMNIA-Resident-DJ's und einer einmaligen Show.  Aber auch für erotisch-sinnliche Momente wird Zeit sein - auf der Empore oder in einem der zahlreichen Spielräume, denn Euch werden natürlich auch heute die neuen Räumlichkeiten im Basement zur Verfügung stehen.  Damit die Party um Mitternacht so richtig in Fahrt ist, starten wir schon ab 20 Uhr!",
+   "endDate": "2027-01-01T05:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/sCxNTKeTtQuFsmgkGog5_insomniasilvesterrausgegangen1920x1080final.jpg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "12099",
+     "streetAddress": "Alt-Tempelhof 17-19"
+    },
+    "name": "Insomnia Club Berlin"
+   },
+   "name": "INSOMNIA Silvester Party",
+   "offers": {
+    "@type": "Offer",
+    "price": "30.00",
+    "priceCurrency": "EUR",
+    "url": "https://www.insomnia-berlin.de/partys_party-detail.html?id=5125",
+    "validFrom": "2026-12-31T20:00+0100"
+   },
+   "startDate": "2026-12-31T20:00+0100"
+  }
+ },
  "https://rausgegangen.de/events/jung-fesch-das-drag-fruhschoppen-im-wirtshaus-fesch-1/": {
   "fetched": "2026-12-03T15:09:11+01:00",
   "ld": {
@@ -1001,16 +1027,16 @@
   "tickets": "jung-fesch-das-drag-fruhschoppen-im-wirtshaus-fesch-1",
   "tickets_ok": true
  },
- "https://rausgegangen.de/events/millennial-mixtape-1/": {
-  "fetched": "2026-12-03T15:09:11+01:00",
+ "https://rausgegangen.de/events/liyos-first-headliner-show-1/": {
+  "fetched": "2026-12-03T20:43:41+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Das Revival der Nullerjahre auf 3 Floors! Mainfloor: Danny D (Millennial Pop-Mix)Loungefloor: DJ Danetic (00er R'n'B HipHop)  Salon: Sony Straight  (2000s TECHNO CLASSICS) Wir bringen SexyBack! Am Samstag, den 12. Dezember, verwandelt sich unser kleiner Wohlfühlclub in das Epizentrum für pure Nullerjahre-Nostalgie. Mit dem „Millennial Mixtape“ feiern wir den Sound und das Lebensgefühl eines unvergesslich unbeschwerten Jahrzehnts.Drei Floors – Drei Welten Egal, welche Musikrichtung eure Jugend geprägt hat – auf dem „Millennial Mixtape“ finden alle ihre ganz persönlichen absoluten 00er Banger:• Mainflloor: Die Pop-Explosion mit 'diefeder'! – Hier regieren die Königinnen und Könige der Nullerjahre. Tanzt zu Britney Spears, den No Angels, Justin Timberlake, Shakira und der besten Kylie ever.• Radaufloor: \"LDJ Danetic\" und sein Hip-Hop & R&B Mix – Hey Ya, willkommen In da Club! Fette Bässe und smoother Groove. Freut euch auf die Tracks von Eminem, 50 Cent, Beyoncé, Nelly und Usher.• Salon: Hier knallt s heute richtig mit 2000s TECHNO CLASSICSDie unvergesslichen 2000der Techno Hits sorgen mit der Songauswahl von Sony Straight für fette Bässe gepaart mit purer Eskalation auf dem Mainfloor! Zurück in das Techno Jahrzehnt was in Berlin Geschichte geschrieben hat.WE DON’T STOP. WE RAVE Die Hardfacts:• Event: Millennial Mixtape – Das Revival der Nullerjahre auf 3 Floors!• Wann: Samstag, 12. Dezember 2026, ab 21:00 Uhr• Wo: Frannz Club (in der Kulturbrauerei), Schönhauser Allee 36, 10435 Berlin• Eintritt: Early Bird für 8,00 Euro (nur von 21:00 bis 22:00 Uhr und nur an der Abendkasse), danach regulär 12,00 Euro an der Abendkasse. Sichert euch euren Platz auf der Tanzfläche und spult mit uns das Mixtape eurer Jugend zurück!",
-   "endDate": "2026-12-13T05:00+0100",
+   "description": "Erste eigene Headliner Show, und LIYO bringt sie genau zum EP Release auf die Bühne. Zwischen Ex Ärger und Systemkritik dürfte das eher ein Abend zum Mitschreien als zum höflichen Nicken werden ⚡",
+   "endDate": "2027-02-20T05:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/2a6ad22c17e04925ae1957077738f3c8_millennial-mixtape-im-dez.jpg"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/2a1078d0064a48a09f243860f828f319_liyo-quer_jola-wittekopf.jpg"
    ],
    "location": {
     "@type": "Place",
@@ -1018,20 +1044,42 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10435",
-     "streetAddress": "Schönhauser Allee 36"
+     "postalCode": "10999",
+     "streetAddress": "Skalitzer Str. 134"
     },
-    "name": "frannz club berlin"
+    "name": "Monarch"
    },
-   "name": "Millennial Mixtape",
+   "name": "LIYO’S FIRST HEADLINER SHOW?????",
    "offers": {
     "@type": "Offer",
-    "price": "10.00",
+    "availability": "https://schema.org/InStock",
+    "price": "26.04",
     "priceCurrency": "EUR",
-    "url": "https://shop.copilot.events/frannz/events/7b46d993-62fd-4c98-8fab-041d149dc71a",
-    "validFrom": "2026-12-12T21:00+0100"
+    "url": "https://t.rausgegangen.de/tickets/liyos-first-headliner-show",
+    "validFrom": "2026-11-24T10:50+0100"
    },
-   "startDate": "2026-12-12T21:00+0100"
+   "organizer": [
+    {
+     "@type": "Organization",
+     "name": "eskapaden booking",
+     "url": "https://rausgegangen.de/organizations/page-for-team-eskapaden-booking-1/"
+    },
+    {
+     "@type": "Organization",
+     "name": "Marc Feldmann",
+     "url": "https://rausgegangen.de/organizations/marc-feldmann/"
+    },
+    {
+     "@type": "Organization",
+     "name": "Nur2 Productions GmbH",
+     "url": "https://rausgegangen.de/organizations/nur2-productions-gmbh/"
+    }
+   ],
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "LIYO"
+   },
+   "startDate": "2027-02-19T19:30+0100"
   }
  },
  "https://rausgegangen.de/events/sleigh-queens-a-very-christmas-drag-show-0/": {
@@ -1072,38 +1120,5 @@
    "startDate": "2026-12-19T19:30+0100"
   },
   "seen": "2026-11-15T18:52:24+01:00"
- },
- "https://rausgegangen.de/events/vinyl-pop-up-xmas-market-die-brotfrau-x-klunkerkranich-vol-i-0/": {
-  "fetched": "2026-12-03T15:09:11+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Neuzugänge aus Plattensammlungen bringen Techno und Trance aus den Neunzigern in die Kisten. Beim vorweihnachtlichen Vinylmarkt kannst Du nach einer Platte für Dich oder zum Verschenken suchen 👀",
-   "endDate": "2026-12-05T17:30+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/260df3f0aaf047bbaf2d85d14f0be91d_dbfxkk2_banner_1920x1080.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "12043",
-     "streetAddress": "Karl-Marx-Straße 66"
-    },
-    "name": "KLUNKERKRANICH"
-   },
-   "name": "diebrotfrau x Klunkerkranich VINYL POP-UP MARKET / xmas edition",
-   "offers": {
-    "@type": "Offer",
-    "price": "0.00",
-    "priceCurrency": "EUR",
-    "url": "https://t.rausgegangen.de/tickets/diebrotfrau-x-klunkerkranich-vinyl-pop-up-market-xmas-editio",
-    "validFrom": "2026-12-05T13:00+0100"
-   },
-   "startDate": "2026-12-05T13:00+0100"
-  }
  }
 }

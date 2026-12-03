@@ -1,6 +1,67 @@
 {
+ "https://rausgegangen.de/events/1-day-chor-berlin-0/": {
+  "fetched": "2026-12-03T15:09:11+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Ein Chor für einen Tag, ohne langes Commitment. Unter Leitung von Constantin Gold entsteht mit anderen ein Medley aus 5 bis 7 Songs, und am Ende wird das gemeinsam Erarbeitete professionell aufgenommen 🎤",
+   "endDate": "2026-12-13T16:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/4JYsZ4KKQ46DQVPPL7v9_design2026eventsonedaychorentwurf01.png"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "13088",
+     "streetAddress": "Berliner Allee 125"
+    },
+    "name": "PETER EDEL"
+   },
+   "name": "1 DAY CHOR Berlin",
+   "offers": {
+    "@type": "AggregateOffer",
+    "highPrice": null,
+    "lowPrice": null,
+    "offerCount": 2,
+    "offers": [
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "1 DAY CHOR | Ticket",
+      "price": "60.00",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "1 DAY CHOR | GL",
+      "price": "0.00",
+      "priceCurrency": "EUR"
+     }
+    ],
+    "priceCurrency": "EUR"
+   },
+   "organizer": [
+    {
+     "@type": "Organization",
+     "name": "1 DAY CHOR",
+     "url": "https://rausgegangen.de/organizations/1-day-chor/"
+    },
+    {
+     "@type": "Organization",
+     "name": "Rausgegangen Events",
+     "url": "https://rausgegangen.de/organizations/rausgegangen-events/"
+    }
+   ],
+   "startDate": "2026-12-13T10:30+0100"
+  }
+ },
  "https://rausgegangen.de/events/a-berlin-drag-queens-christmas-show-0/": {
-  "fetched": "2026-12-02T18:38:28+01:00",
+  "fetched": "2026-12-03T15:09:11+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -111,7 +172,7 @@
   "tickets_ok": true
  },
  "https://rausgegangen.de/events/a-berlin-drag-queens-christmas-show-1/": {
-  "fetched": "2026-12-02T18:38:28+01:00",
+  "fetched": "2026-12-03T15:09:11+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -228,40 +289,8 @@
   "tickets": "a-berlin-drag-queens-christmas-show-1",
   "tickets_ok": true
  },
- "https://rausgegangen.de/events/dein-moment-dein-wein-die-mosel-zu-gast-in-berlin-0/": {
-  "fetched": "2026-12-02T18:38:28+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Schieferboden und steile Hänge sind weit weg, im Glas landet trotzdem Mosel. In Berliner Weinläden und Restaurants kannst Du Rieslinge der Region probieren und Dich einmal quer durch diese Weingegend kosten 👩🏻‍🍳",
-   "endDate": "2026-12-20T00:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/leL5ZuVfRYiO3x90gloF_2.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": null,
-     "streetAddress": null
-    },
-    "name": "Berlin"
-   },
-   "name": "Dein Moment. Dein Wein: Die Mosel zu Gast in Berlin",
-   "offers": {
-    "@type": "Offer",
-    "price": "0.00",
-    "priceCurrency": "EUR",
-    "validFrom": "2026-12-07T00:00+0100"
-   },
-   "startDate": "2026-12-07T00:00+0100"
-  }
- },
  "https://rausgegangen.de/events/drag-bingo-bademeister-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-02T18:38:28+01:00",
+  "fetched": "2026-12-03T15:09:11+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -308,7 +337,7 @@
   "seen": "2026-10-27T20:46:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-0/": {
-  "fetched": "2026-12-02T18:38:28+01:00",
+  "fetched": "2026-12-03T15:09:11+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -346,7 +375,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-02T18:38:28+01:00",
+  "fetched": "2026-12-03T15:09:11+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -384,7 +413,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-02T18:38:28+01:00",
+  "fetched": "2026-12-03T15:09:11+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -422,7 +451,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-02T18:38:28+01:00",
+  "fetched": "2026-12-03T15:09:11+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -459,53 +488,8 @@
   },
   "seen": "2026-12-01T20:03:41+01:00"
  },
- "https://rausgegangen.de/events/drag-bingo-night-torte-bar-23/": {
-  "fetched": "2026-12-02T18:38:28+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Alle zwei Wochen wird Bingo durch wechselnde Drag-Hosts aus dem DUCT TAPE Universum mit viel Charme, Humor und spannenden Performances aufgemischt. Drei Runden, coole Gewinne und jede Menge Überraschungen garantieren einen Abend, der mehr als nur Glücksspiel ist 🎟️",
-   "endDate": "2026-12-02T22:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/dsOpfIJYSWKxCWfqUnU1_28be860b-ff2c-43a3-a934-bdea454b9030.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "12055",
-     "streetAddress": "Brusendorfer Straße 12"
-    },
-    "name": "TORTE BAR"
-   },
-   "name": "Drag Bingo Night @ Torte Bar by DUCT TAPE",
-   "offers": {
-    "@type": "Offer",
-    "price": 0,
-    "priceCurrency": "EUR",
-    "validFrom": "2026-12-02T20:00+0100"
-   },
-   "organizer": [
-    {
-     "@type": "Organization",
-     "name": "CURA Berlin",
-     "url": "https://rausgegangen.de/organizations/cura-berlin/"
-    },
-    {
-     "@type": "Organization",
-     "name": "DUCT TAPE",
-     "url": "https://rausgegangen.de/organizations/duct-tape/"
-    }
-   ],
-   "startDate": "2026-12-02T20:00+0100"
-  },
-  "seen": "2026-10-20T15:24:41+02:00"
- },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-24/": {
-  "fetched": "2026-12-02T18:38:28+01:00",
+  "fetched": "2026-12-03T15:09:11+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -552,7 +536,7 @@
   "seen": "2026-11-15T18:52:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-0/": {
-  "fetched": "2026-12-02T18:38:28+01:00",
+  "fetched": "2026-12-03T15:09:11+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -590,7 +574,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-02T18:38:28+01:00",
+  "fetched": "2026-12-03T15:09:11+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -628,7 +612,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-02T18:38:28+01:00",
+  "fetched": "2026-12-03T15:09:11+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -666,7 +650,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-02T18:38:28+01:00",
+  "fetched": "2026-12-03T15:09:11+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -704,7 +688,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-4/": {
-  "fetched": "2026-12-02T18:38:28+01:00",
+  "fetched": "2026-12-03T15:09:11+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -742,7 +726,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-5/": {
-  "fetched": "2026-12-02T18:38:28+01:00",
+  "fetched": "2026-12-03T15:09:11+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -780,7 +764,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-brunch-christmas-edition-sponsored-by-fritz-kola-0/": {
-  "fetched": "2026-12-02T18:38:28+01:00",
+  "fetched": "2026-12-03T15:09:11+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -831,7 +815,7 @@
   "seen": "2026-10-27T20:46:24+01:00"
  },
  "https://rausgegangen.de/events/duct-tape-11/": {
-  "fetched": "2026-12-02T18:38:28+01:00",
+  "fetched": "2026-12-03T15:09:11+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -871,7 +855,7 @@
   "tickets_ok": false
  },
  "https://rausgegangen.de/events/house-of-pride-hop-berlin-the-main-party-of-berlin-pride-0/": {
-  "fetched": "2026-12-02T18:38:28+01:00",
+  "fetched": "2026-12-03T15:09:11+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -961,7 +945,7 @@
   "tickets_ok": true
  },
  "https://rausgegangen.de/events/jung-fesch-das-drag-fruhschoppen-im-wirtshaus-fesch-1/": {
-  "fetched": "2026-12-02T18:38:28+01:00",
+  "fetched": "2026-12-03T15:09:11+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -1018,7 +1002,7 @@
   "tickets_ok": true
  },
  "https://rausgegangen.de/events/millennial-mixtape-1/": {
-  "fetched": "2026-12-02T18:38:28+01:00",
+  "fetched": "2026-12-03T15:09:11+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -1050,156 +1034,8 @@
    "startDate": "2026-12-12T21:00+0100"
   }
  },
- "https://rausgegangen.de/events/mwita-mataro-austrodrama-tour-2/": {
-  "fetched": "2026-12-02T18:38:28+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Da steht einer auf der Bühne, der nach Jahren bei At Pavillon seine Solostimme ziemlich klar gefunden hat. Auf Austrodrama steckt zwischen poppigen Refrains und Rockdruck eine sehr persönliche Suche nach Identität 👀",
-   "endDate": "2027-03-11T23:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/G3qH2PYQtaTF54sd2kSQ_mwitamataroimg4187byatilavadoc.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10179",
-     "streetAddress": "Holzmarktstraße 15-18"
-    },
-    "name": "LARK"
-   },
-   "name": "Mwita Mataro - Austrodrama Tour",
-   "offers": {
-    "@type": "Offer",
-    "price": 0,
-    "priceCurrency": "EUR",
-    "url": "https://tickets.loft.de/event/mwita-mataro-bazoo7",
-    "validFrom": "2027-03-11T19:00+0100"
-   },
-   "organizer": {
-    "@type": "Organization",
-    "name": "killmebooking",
-    "url": "https://rausgegangen.de/organizations/page-for-team-killmebooking/"
-   },
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "Mwita Mataro"
-   },
-   "startDate": "2027-03-11T19:00+0100"
-  }
- },
- "https://rausgegangen.de/events/off-the-rails-av-freya-vega-vi-0/": {
-  "fetched": "2026-12-02T18:38:28+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Zwei Berliner Künstler:innen und Produzentinnen teilen sich den Abend und zeigen, wie nah Pop und elektronische Brüche beieinanderliegen. AV Freya und Vega Vi bauen daraus Songs, die zwischen Melancholie und Bewegung kippen 👀",
-   "endDate": "2027-01-29T05:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/d0750455f81d4747b8c0662057d64059_otr_vegavi-avfreya_horiz_fb-1.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10245",
-     "streetAddress": "Revaler Strasse 99"
-    },
-    "name": "Badehaus Berlin"
-   },
-   "name": "Off the Rails: Av Freya & Vega Vi",
-   "offers": {
-    "@type": "Offer",
-    "availability": "https://schema.org/InStock",
-    "price": "10.14",
-    "priceCurrency": "EUR",
-    "url": "https://t.rausgegangen.de/tickets/off-the-rails-av-freya-vega-vi",
-    "validFrom": "2026-11-06T13:45+0100"
-   },
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "VEGA VI"
-   },
-   "startDate": "2027-01-28T19:00+0100"
-  }
- },
- "https://rausgegangen.de/events/rock-for-cure-2026/": {
-  "fetched": "2026-12-02T18:38:28+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Zwischen Lametta und schiefen Tönen wird Weihnachten kurz ziemlich laut. Erst singst Du mit SingSisySing die großen Festtagssongs, danach geht es in die Kitschmas Disco und das Ticket unterstützt Menschen mit und nach Brustkrebs 🤝",
-   "endDate": "2026-12-12T22:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/riIhsZEZQfOZMLMjBICT_rfcticketshopheader.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "12435",
-     "streetAddress": "Alt-Treptow 6"
-    },
-    "name": "Insel Berlin"
-   },
-   "name": "ROCK FOR CURE 2026 – Open-Air Weihnachtssingen.",
-   "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": "16.50",
-    "lowPrice": "8.55",
-    "offerCount": 4,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "HOLLY JOLLY BUUSENFREUND*IN - Stehplatz Erwachsene",
-      "price": "16.50",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "SILENT NIGHT ROCKER*IN - Sitzplatz Erwachsene",
-      "price": "16.50",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "JINGLE BELL JUMPER - Stehplatz Kids 3-18 Jahre",
-      "price": "8.55",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "LITTLE DRUMMER KID - Sitzplatz Kids 3-18 Jahre",
-      "price": "8.55",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
-   },
-   "organizer": {
-    "@type": "Organization",
-    "name": "dasBUUSENKOLLEKTIV e. V.",
-    "url": "https://rausgegangen.de/organizations/dasbuusenkollektiv/"
-   },
-   "startDate": "2026-12-12T17:00+0100"
-  }
- },
  "https://rausgegangen.de/events/sleigh-queens-a-very-christmas-drag-show-0/": {
-  "fetched": "2026-12-02T18:38:28+01:00",
+  "fetched": "2026-12-03T15:09:11+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -1237,16 +1073,16 @@
   },
   "seen": "2026-11-15T18:52:24+01:00"
  },
- "https://rausgegangen.de/events/wellnest-opening-event-berlin-mitte-0/": {
-  "fetched": "2026-12-02T18:38:28+01:00",
+ "https://rausgegangen.de/events/vinyl-pop-up-xmas-market-die-brotfrau-x-klunkerkranich-vol-i-0/": {
+  "fetched": "2026-12-03T15:09:11+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Erst legt DJ Filar auf, dann gehen die Türen auf für einen Blick in den neuen Private Spa Standort. Ein Opening, das Feiern und Abschalten ziemlich direkt nebeneinanderstellt 😌",
-   "endDate": "2026-12-12T17:00+0100",
+   "description": "Neuzugänge aus Plattensammlungen bringen Techno und Trance aus den Neunzigern in die Kisten. Beim vorweihnachtlichen Vinylmarkt kannst Du nach einer Platte für Dich oder zum Verschenken suchen 👀",
+   "endDate": "2026-12-05T17:30+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/78b5b70bce8b42c3aacb24f451e86055_3_2023_wellnest_interior_3869_master-1.jpg"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/260df3f0aaf047bbaf2d85d14f0be91d_dbfxkk2_banner_1920x1080.png"
    ],
    "location": {
     "@type": "Place",
@@ -1254,25 +1090,20 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "13359",
-     "streetAddress": "Drontheimer Straße 36"
+     "postalCode": "12043",
+     "streetAddress": "Karl-Marx-Straße 66"
     },
-    "name": "wellnest Berlin Mitte"
+    "name": "KLUNKERKRANICH"
    },
-   "name": "wellnest Opening Event Berlin-Mitte",
+   "name": "diebrotfrau x Klunkerkranich VINYL POP-UP MARKET / xmas edition",
    "offers": {
     "@type": "Offer",
     "price": "0.00",
     "priceCurrency": "EUR",
-    "url": "https://wellnest.me/de/berlinmitte-coming",
-    "validFrom": "2026-12-12T12:00+0100"
+    "url": "https://t.rausgegangen.de/tickets/diebrotfrau-x-klunkerkranich-vinyl-pop-up-market-xmas-editio",
+    "validFrom": "2026-12-05T13:00+0100"
    },
-   "organizer": {
-    "@type": "Organization",
-    "name": "wellnest - your own spa",
-    "url": "https://rausgegangen.de/organizations/wellnest/"
-   },
-   "startDate": "2026-12-12T12:00+0100"
+   "startDate": "2026-12-05T13:00+0100"
   }
  }
 }

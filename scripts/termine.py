@@ -58,12 +58,12 @@ OPENTABLE = "https://www.opentable.de/booking/restref/availability?lang={lang}&r
 # Texte je Sprache; L ist die gerade erzeugte Sprache (main() schaltet um)
 DE = {"weekdays": WEEKDAYS, "wd_short": 2, "months": MONTH_NAMES,
       "with": "mit", "and": "und", "doors": "Einlass", "table": "Tisch reservieren", "event_page": "Eventseite",
-      "more": "Weiterlesen", "empty": "Neue Termine folgen in Kürze.", "opentable": "de-DE", "prefix": ""}
+      "more": "Weiterlesen", "soldout": "Ausverkauft", "empty": "Neue Termine folgen in Kürze.", "opentable": "de-DE", "prefix": ""}
 EN = {"weekdays": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "wd_short": 3,
       "months": ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
                  "November", "December"],
       "with": "with", "and": "and", "doors": "Doors",
-      "table": "Book a table", "event_page": "Event page", "more": "Read more", "empty": "New dates coming soon.",
+      "table": "Book a table", "event_page": "Event page", "more": "Read more", "soldout": "Sold out", "empty": "New dates coming soon.",
       "opentable": "en-GB", "prefix": "../"}
 L = DE
 
@@ -192,6 +192,9 @@ def button(row):
     slug = ticket_slug(row.get("Tickets"))
     booking = (row.get("Reservierung") or "").strip()
     page = (row.get("Eventseite") or "").strip()
+    if (row.get("Ausverkauft") or "").strip():
+        # Ausverkauft (per Config gesetzt, rausgegangen meldet das nicht zuverlässig): Hinweis statt Ticket-Button
+        return f'<span class="btn btn-soldout" aria-disabled="true">{L["soldout"]}</span>'
     if slug:
         label = f"{(row.get('Titel') or '').strip()} · {L['weekdays'][date.weekday()]} {date:%d.%m.}"
         return f'<button class="btn btn-primary" type="button" data-tickets="{esc(slug)}" data-label="{esc(label)}">Tickets</button>'
@@ -544,7 +547,8 @@ def events_ld(events):
         if price is None and not tickets:
             price = 0
         if price is not None:
-            offer = {"@type": "Offer", "priceCurrency": "EUR", "availability": "https://schema.org/InStock",
+            stock = "SoldOut" if (r.get("Ausverkauft") or "").strip() else "InStock"
+            offer = {"@type": "Offer", "priceCurrency": "EUR", "availability": f"https://schema.org/{stock}",
                      "url": tickets if tickets.startswith("http") else page or SITE, "price": price}
             valid = r.get("_validFrom") or r.get("_seen")
             if valid:

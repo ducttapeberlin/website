@@ -244,6 +244,12 @@ document.querySelectorAll('.xs-card').forEach(card => {
     buy.dataset.tickets = b.dataset.slug;
     buy.href = shopUrl(b.dataset.slug);
     buy.dataset.label = b.dataset.label;
+    // ausverkaufter Tag: Button zeigt nur den Hinweis und führt nirgends hin
+    const sold = b.hasAttribute('data-soldout');
+    buy.dataset.text ??= buy.textContent;
+    buy.textContent = sold ? (document.documentElement.lang === 'en' ? 'Sold out' : 'Ausverkauft') : buy.dataset.text;
+    buy.classList.toggle('is-soldout', sold);
+    if (sold) { buy.removeAttribute('href'); buy.setAttribute('aria-disabled', 'true'); } else buy.removeAttribute('aria-disabled');
   };
   card.querySelectorAll('.xs-date').forEach(b => b.addEventListener('click', () => pick(b)));
   const tag = new URLSearchParams(location.search).get('tag');

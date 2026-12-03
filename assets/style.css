@@ -855,6 +855,8 @@ a.event-tag { text-decoration: none; } a.event-tag:hover { opacity: .85; }
 .xs-dates { display: flex; gap: 8px; margin-bottom: 18px; }
 .xs-date { flex: 1; padding: 9px 10px; border-radius: 0; border: 1px solid var(--line); background: transparent; color: var(--white); font: 700 15px var(--body); cursor: pointer; }
 .xs-date.is-active { background: var(--yellow); border-color: var(--yellow); color: var(--black); }
+.xs-soldout { display: block; font: 600 11px var(--body); text-transform: uppercase; letter-spacing: .06em; opacity: .7; }
+.xs-buy.is-soldout, .btn-soldout { background: transparent !important; border-color: var(--line) !important; color: var(--white) !important; opacity: .6; cursor: default; pointer-events: none; }
 .xs-facts { list-style: none; margin: 0 0 20px; padding: 0; }
 .xs-facts li { display: flex; gap: 12px; padding: 12px 0; border-top: 1px solid var(--line); line-height: 1.5; }
 .xs-facts li:first-child { border-top: 0; padding-top: 0; }

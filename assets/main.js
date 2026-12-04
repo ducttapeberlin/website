@@ -253,7 +253,7 @@ document.querySelectorAll('.xs-card').forEach(card => {
   };
   card.querySelectorAll('.xs-date').forEach(b => b.addEventListener('click', () => pick(b)));
   const tag = new URLSearchParams(location.search).get('tag');
-  const pre = tag && card.querySelector(`.xs-date[data-date="${CSS.escape(tag)}"]`);
+  const pre = (tag && card.querySelector(`.xs-date[data-date="${CSS.escape(tag)}"]`)) || card.querySelector('.xs-date.is-active');
   if (pre) pick(pre);
 });
 

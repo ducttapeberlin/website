@@ -1,6 +1,6 @@
 {
  "https://rausgegangen.de/events/a-berlin-drag-queens-christmas-show-0/": {
-  "fetched": "2026-12-04T11:22:21+01:00",
+  "fetched": "2026-12-04T20:18:56+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -23,69 +23,12 @@
    },
    "name": "A Berlin Drag Queens CHRISTMAS SHOW by DUCT TAPE",
    "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": "186.10",
-    "lowPrice": "16.50",
-    "offerCount": 8,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Parkett - FINAL",
-      "price": "34.52",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Balkon - FINAL",
-      "price": "29.22",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Parkett - Early Bird",
-      "price": "27.10",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Balkon - Early Bird",
-      "price": "21.80",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Parkett - Regulär",
-      "price": "31.34",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Balkon - Regulär",
-      "price": "26.04",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Parkett  - ermäßigt (Schüler*innen, Student*innen, Arbeitslose und Rentner*innen, Schwerbehinderte)",
-      "price": "21.80",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Balkon  - ermäßigt (Schüler*innen, Student*innen, Arbeitslose und Rentner*innen, Schwerbehinderte)",
-      "price": "16.50",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
+    "@type": "Offer",
+    "availability": "https://schema.org/InStock",
+    "price": "21.80",
+    "priceCurrency": "EUR",
+    "url": "https://rausgegangen.de/events/a-berlin-drag-queens-christmas-show-0/",
+    "validFrom": "2026-09-19T01:29+0200"
    },
    "organizer": [
     {
@@ -111,7 +54,7 @@
   "tickets_ok": true
  },
  "https://rausgegangen.de/events/a-berlin-drag-queens-christmas-show-1/": {
-  "fetched": "2026-12-04T11:22:21+01:00",
+  "fetched": "2026-12-04T20:18:56+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -137,7 +80,7 @@
     "@type": "AggregateOffer",
     "highPrice": "31.34",
     "lowPrice": "16.50",
-    "offerCount": 10,
+    "offerCount": 9,
     "offers": [
      {
       "@type": "Offer",
@@ -151,13 +94,6 @@
       "availabilty": "https://schema.org/InStock",
       "name": "Balkon - FINAL",
       "price": "29.22",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Parkett - FINAL",
-      "price": "34.52",
       "priceCurrency": "EUR"
      },
      {
@@ -236,7 +172,7 @@
   "tickets_ok": true
  },
  "https://rausgegangen.de/events/drag-bingo-bademeister-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-04T11:22:21+01:00",
+  "fetched": "2026-12-04T20:18:56+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -283,7 +219,7 @@
   "seen": "2026-10-27T20:46:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-0/": {
-  "fetched": "2026-12-04T11:22:21+01:00",
+  "fetched": "2026-12-04T20:18:56+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -321,7 +257,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-04T11:22:21+01:00",
+  "fetched": "2026-12-04T20:18:56+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -359,7 +295,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-04T11:22:21+01:00",
+  "fetched": "2026-12-04T20:18:56+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -397,7 +333,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-04T11:22:21+01:00",
+  "fetched": "2026-12-04T20:18:56+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -435,7 +371,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-24/": {
-  "fetched": "2026-12-04T11:22:21+01:00",
+  "fetched": "2026-12-04T20:18:56+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -482,7 +418,7 @@
   "seen": "2026-11-15T18:52:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-0/": {
-  "fetched": "2026-12-04T11:22:21+01:00",
+  "fetched": "2026-12-04T20:18:56+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -520,7 +456,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-04T11:22:21+01:00",
+  "fetched": "2026-12-04T20:18:56+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -558,7 +494,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-04T11:22:21+01:00",
+  "fetched": "2026-12-04T20:18:56+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -596,7 +532,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-04T11:22:21+01:00",
+  "fetched": "2026-12-04T20:18:56+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -634,7 +570,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-4/": {
-  "fetched": "2026-12-04T11:22:21+01:00",
+  "fetched": "2026-12-04T20:18:56+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -672,7 +608,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-5/": {
-  "fetched": "2026-12-04T11:22:21+01:00",
+  "fetched": "2026-12-04T20:18:56+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -710,7 +646,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-brunch-christmas-edition-sponsored-by-fritz-kola-0/": {
-  "fetched": "2026-12-04T11:22:21+01:00",
+  "fetched": "2026-12-04T20:18:56+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -761,7 +697,7 @@
   "seen": "2026-10-27T20:46:24+01:00"
  },
  "https://rausgegangen.de/events/duct-tape-11/": {
-  "fetched": "2026-12-04T11:22:21+01:00",
+  "fetched": "2026-12-04T20:18:56+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -800,68 +736,8 @@
   "tickets": "duct-tape-11",
   "tickets_ok": false
  },
- "https://rausgegangen.de/events/fritzsessions-vol-30-mit-edo-saiya-alice-stark-hank-234-lott-0/": {
-  "fetched": "2026-12-04T12:01:47+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Zwischen Hyperpop, Rap und Pop steht bei den FritzSessions ein Line up, das eher nach offenem Tab Chaos als nach sauberem Genre klingt. Und mittendrin EDO SAIYA so nah zu hören, obwohl er sonst längst größere Räume füllt 👀",
-   "endDate": "2026-12-15T05:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/d087df08f6ed4b1fad006de9a423abe6_16x9_fritz_sessions_30_141226-abnahme-neu.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10997",
-     "streetAddress": "Im U-Bhf. Schlesisches Tor"
-    },
-    "name": "Bi Nuu"
-   },
-   "name": "FritzSessions, Vol. 30 mit EDO SAIYA, ALICE STARK, HANK, 234, LOTTA & TOSHA",
-   "offers": {
-    "@type": "Offer",
-    "availability": "https://schema.org/InStock",
-    "price": "14.00",
-    "priceCurrency": "EUR",
-    "url": "https://t.rausgegangen.de/tickets/fritzsessions-vol-30-mit-edo-saiya-alice-stark-hank-234-lott",
-    "validFrom": "2026-11-16T16:30+0100"
-   },
-   "organizer": [
-    {
-     "@type": "Organization",
-     "name": "Bi Nuu",
-     "url": "https://rausgegangen.de/organizations/httpswwwfestsaalshopprodukte474-tickets-muito-kaballa-bi-nuu/"
-    },
-    {
-     "@type": "Organization",
-     "name": "Fritz vom rbb",
-     "url": "https://rausgegangen.de/organizations/fritz-vom-rbb/"
-    }
-   ],
-   "performer": [
-    {
-     "@type": "PerformingGroup",
-     "name": "234"
-    },
-    {
-     "@type": "PerformingGroup",
-     "name": "Alice Stark"
-    },
-    {
-     "@type": "PerformingGroup",
-     "name": "Edo Saiya"
-    }
-   ],
-   "startDate": "2026-12-14T18:00+0100"
-  }
- },
  "https://rausgegangen.de/events/house-of-pride-hop-berlin-the-main-party-of-berlin-pride-0/": {
-  "fetched": "2026-12-04T11:22:21+01:00",
+  "fetched": "2026-12-04T20:18:56+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -950,8 +826,56 @@
   "tickets": "house-of-pride-hop-berlin-the-main-party-of-berlin-pride",
   "tickets_ok": true
  },
+ "https://rausgegangen.de/events/jacob-fortyhands-munster-barking-up-the-tree-of-life-tour-20-4/": {
+  "fetched": "2026-12-04T20:18:56+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Sie kommen aus einem Familienprojekt und stehen live oft zu siebt auf der Bühne, mitten in einer Zeit, in der sonst eher alles klein gehalten wird. Jacob Fortyhands drehen diesen Kontrast einfach um 👀",
+   "endDate": "2027-09-14T06:00+0200",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/FLfZP0SOuyspxBqiKHFA_image00004-kopie-komprimiert.jpg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10777",
+     "streetAddress": "Nollendorfplatz 5"
+    },
+    "name": "Mikropol"
+   },
+   "name": "Jacob Fortyhands - Barking up the tree of life Tour 2027",
+   "offers": {
+    "@type": "Offer",
+    "price": 0,
+    "priceCurrency": "EUR",
+    "url": "https://www.eventim.de/artist/jacob-fortyhands/",
+    "validFrom": "2027-09-13T20:00+0200"
+   },
+   "organizer": {
+    "@type": "Organization",
+    "name": "PRK Dreamhaus",
+    "url": "https://rausgegangen.de/organizations/dreamhaus/"
+   },
+   "performer": [
+    {
+     "@type": "PerformingGroup",
+     "name": "Jacob Fortyhands"
+    },
+    {
+     "@type": "PerformingGroup",
+     "name": "Jacob Fortyhands"
+    }
+   ],
+   "startDate": "2027-09-13T20:00+0200"
+  }
+ },
  "https://rausgegangen.de/events/jung-fesch-das-drag-fruhschoppen-im-wirtshaus-fesch-1/": {
-  "fetched": "2026-12-04T11:22:21+01:00",
+  "fetched": "2026-12-04T20:18:56+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -1007,16 +931,16 @@
   "tickets": "jung-fesch-das-drag-fruhschoppen-im-wirtshaus-fesch-1",
   "tickets_ok": true
  },
- "https://rausgegangen.de/events/skyline-bling-silvester-auf-dem-klunkerkranich-2026-0/": {
-  "fetched": "2026-12-04T12:01:47+01:00",
+ "https://rausgegangen.de/events/off-the-rails-dahin-batzoo-0/": {
+  "fetched": "2026-12-04T20:18:56+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "895 Stufen vor Mitternacht, dann stehst Du zwischen drei Floors und einmal komplett Feuerwerk rundherum. Tickets gibt es nur im Vorverkauf, also kein spontanes Hochlaufen in Glitzer 🪩",
-   "endDate": "2027-01-01T07:30+0100",
+   "description": "D.$ahin wuchs mit traditioneller türkischer Musik auf, BAT ZOO prägte die Plattensammlung seines Vaters. Bei Off the Rails hörst Du beide mit ihren eigenen Songs live 🎟️",
+   "endDate": "2027-02-12T05:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/X003uvlQSUpFrX70kn6f_kk-nye26-rausgegangen.jpg"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/9f70ab42e7e4485f969027789f06fe0e_otr_dsahin-batzoo_horiz_fb.png"
    ],
    "location": {
     "@type": "Place",
@@ -1024,40 +948,34 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "12043",
-     "streetAddress": "Karl-Marx-Straße 66"
+     "postalCode": "10245",
+     "streetAddress": "Revaler Strasse 99"
     },
-    "name": "KLUNKERKRANICH"
+    "name": "Badehaus Berlin"
    },
-   "name": "SKYLINE BLING  * Silvester auf dem  Klunkerkranich 2026",
+   "name": "Off the Rails: D.$ahin & Bat Zoo",
    "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": null,
-    "lowPrice": null,
-    "offerCount": 2,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Phase 1",
-      "price": "48.30",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Phase 2",
-      "price": "53.60",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
+    "@type": "Offer",
+    "availability": "https://schema.org/InStock",
+    "price": "10.14",
+    "priceCurrency": "EUR",
+    "url": "https://t.rausgegangen.de/tickets/off-the-rails-dahin-batzoo",
+    "validFrom": "2026-11-09T11:01+0100"
    },
-   "startDate": "2026-12-31T19:00+0100"
+   "organizer": {
+    "@type": "Organization",
+    "name": "Off the Rails",
+    "url": "https://rausgegangen.de/organizations/off-the-rails/"
+   },
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "D.$ahin"
+   },
+   "startDate": "2027-02-11T19:00+0100"
   }
  },
  "https://rausgegangen.de/events/sleigh-queens-a-very-christmas-drag-show-0/": {
-  "fetched": "2026-12-04T11:22:21+01:00",
+  "fetched": "2026-12-04T20:18:56+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -1094,47 +1012,5 @@
    "startDate": "2026-12-19T19:30+0100"
   },
   "seen": "2026-11-15T18:52:24+01:00"
- },
- "https://rausgegangen.de/events/soffie-how-to-be-a-millionaire-tour-2027-2/": {
-  "fetched": "2026-12-04T12:01:47+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Reich sein heißt bei SOFFIE offenbar nicht Konto, sondern ein voller Raum und Songs, die Leute zusammenziehen. Nach „Für immer Frühling“ kommt sie jetzt mit mehr politischer Kante zurück 🙂",
-   "endDate": "2027-11-06T23:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/LnmT5KSSTaWurfaZu09v_dsc08631chiaranoemii.jpeg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10965",
-     "streetAddress": "Columbiadamm 9-11"
-    },
-    "name": "Columbia Theater"
-   },
-   "name": "SOFFIE - \"How to be a Millionaire\" Tour 2027",
-   "offers": {
-    "@type": "Offer",
-    "price": "32.00",
-    "priceCurrency": "EUR",
-    "url": "https://tickets.eskapaden.net/produkte",
-    "validFrom": "2027-11-06T20:00+0100"
-   },
-   "organizer": {
-    "@type": "Organization",
-    "name": "eskapaden booking",
-    "url": "https://rausgegangen.de/organizations/page-for-team-eskapaden-booking-1/"
-   },
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "Soffie"
-   },
-   "startDate": "2027-11-06T20:00+0100"
-  }
  }
 }

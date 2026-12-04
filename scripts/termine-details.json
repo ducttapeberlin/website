@@ -1,6 +1,6 @@
 {
  "https://rausgegangen.de/events/a-berlin-drag-queens-christmas-show-0/": {
-  "fetched": "2026-12-03T15:09:11+01:00",
+  "fetched": "2026-12-04T11:22:21+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -111,7 +111,7 @@
   "tickets_ok": true
  },
  "https://rausgegangen.de/events/a-berlin-drag-queens-christmas-show-1/": {
-  "fetched": "2026-12-03T15:09:11+01:00",
+  "fetched": "2026-12-04T11:22:21+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -137,20 +137,20 @@
     "@type": "AggregateOffer",
     "highPrice": "31.34",
     "lowPrice": "16.50",
-    "offerCount": 9,
+    "offerCount": 10,
     "offers": [
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
-      "name": "Balkon - FINAL",
-      "price": "29.22",
+      "name": "🔥 LAST MINUTE 4er LOGE",
+      "price": "157.48",
       "priceCurrency": "EUR"
      },
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
-      "name": "LOGE für 5 Personen ✨",
-      "price": "186.10",
+      "name": "Balkon - FINAL",
+      "price": "29.22",
       "priceCurrency": "EUR"
      },
      {
@@ -163,6 +163,13 @@
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
+      "name": "LOGE für 5 Personen",
+      "price": "186.10",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
       "name": "Early Bird - Parkett",
       "price": "27.10",
       "priceCurrency": "EUR"
@@ -170,15 +177,15 @@
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
-      "name": "Early Bird - Balkon",
-      "price": "21.80",
+      "name": "Parkett - Regulär",
+      "price": "31.34",
       "priceCurrency": "EUR"
      },
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
-      "name": "Parkett - Regulär",
-      "price": "31.34",
+      "name": "Early Bird - Balkon",
+      "price": "21.80",
       "priceCurrency": "EUR"
      },
      {
@@ -228,8 +235,88 @@
   "tickets": "a-berlin-drag-queens-christmas-show-1",
   "tickets_ok": true
  },
+ "https://rausgegangen.de/events/clarchens-chocolate-slam-0/": {
+  "fetched": "2026-12-04T11:22:21+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Der \"Willy Wonka vom Prenzlauer Berg\" (Zitat: Tagesspiegel), Ronald Kellner von With Choc and Charme, trifft auf Poetry Slam – zwei der besten Ideen, die Berlin je hatte. Bei dieser süßen Spezialausgabe verbinden sich exquisite Schokoladenverkostung und live vorgetragene Texte zu einem Abend für alle Sinne. Feine Aromen treffen auf feine Pointen, zartschmelzende Pralinen auf wortgewaltige Performances. Und wenn am Ende die Glückshormone Purzelbäume schlagen, wisst ihr vielleicht selbst nicht mehr: Lag's an der Schokolade oder an den Texten?Die Slam-Reihe im Clärchens Ballhaus versammelt regelmäßig die außergewöhnlichsten Spezialformate der Berliner Poetry-Slam-Szene. Von Crime-Season bis Erotik Slam, von Weinverkostung bis Wortgewitter – hier wird Poetry Slam immer wieder neu erfunden.Und wo könnte das besser funktionieren als im legendären Clärchens Ballhaus? Zwischen Spiegelsaal, Kronleuchtern und Berliner Geschichte wird jeder Abend zum Erlebnis. Ein Ort, an dem Eleganz und Ekstase seit über hundert Jahren Hand in Hand tanzen – und an diesem Abend eben auch Schokolade und Poesie.",
+   "endDate": "2026-12-13T22:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/uWgu6Z6BQrGnYua7uWKw_schokoladenslam-fotologo-cjonassamsonfotos-3.jpg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10117",
+     "streetAddress": "Auguststraße 24"
+    },
+    "name": "Spiegelsaal | Clärchens Ballhaus"
+   },
+   "name": "Clärchens Chocolate Slam",
+   "offers": {
+    "@type": "AggregateOffer",
+    "highPrice": "15.90",
+    "lowPrice": "3.50",
+    "offerCount": 4,
+    "offers": [
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Eintritt & Tasting",
+      "price": "25.90",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Begleiterticket Schwerbehinderte",
+      "price": "0.00",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Schwerbehindertenausweis B-Ticket (inkl. 1 Begleiter-Ticket)",
+      "price": "25.90",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Bestplatz Sitzreservierung",
+      "price": "3.50",
+      "priceCurrency": "EUR"
+     }
+    ],
+    "priceCurrency": "EUR"
+   },
+   "organizer": [
+    {
+     "@type": "Organization",
+     "name": "Clärchens Ballhaus",
+     "url": "https://rausgegangen.de/organizations/page-for-team-clarchens-ballhaus/"
+    },
+    {
+     "@type": "Organization",
+     "name": "Kiezpoeten",
+     "url": "https://rausgegangen.de/organizations/kiezpoeten-3/"
+    },
+    {
+     "@type": "Organization",
+     "name": "Test",
+     "url": "https://rausgegangen.de/organizations/test-254/"
+    }
+   ],
+   "startDate": "2026-12-13T20:00+0100"
+  }
+ },
  "https://rausgegangen.de/events/drag-bingo-bademeister-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-03T15:09:11+01:00",
+  "fetched": "2026-12-04T11:22:21+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -276,7 +363,7 @@
   "seen": "2026-10-27T20:46:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-0/": {
-  "fetched": "2026-12-03T15:09:11+01:00",
+  "fetched": "2026-12-04T11:22:21+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -314,7 +401,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-03T15:09:11+01:00",
+  "fetched": "2026-12-04T11:22:21+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -352,7 +439,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-03T15:09:11+01:00",
+  "fetched": "2026-12-04T11:22:21+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -390,7 +477,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-03T15:09:11+01:00",
+  "fetched": "2026-12-04T11:22:21+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -428,7 +515,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-24/": {
-  "fetched": "2026-12-03T15:09:11+01:00",
+  "fetched": "2026-12-04T11:22:21+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -475,7 +562,7 @@
   "seen": "2026-11-15T18:52:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-0/": {
-  "fetched": "2026-12-03T15:09:11+01:00",
+  "fetched": "2026-12-04T11:22:21+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -513,7 +600,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-03T15:09:11+01:00",
+  "fetched": "2026-12-04T11:22:21+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -551,7 +638,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-03T15:09:11+01:00",
+  "fetched": "2026-12-04T11:22:21+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -589,7 +676,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-03T15:09:11+01:00",
+  "fetched": "2026-12-04T11:22:21+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -627,7 +714,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-4/": {
-  "fetched": "2026-12-03T15:09:11+01:00",
+  "fetched": "2026-12-04T11:22:21+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -665,7 +752,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-5/": {
-  "fetched": "2026-12-03T15:09:11+01:00",
+  "fetched": "2026-12-04T11:22:21+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -703,7 +790,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-brunch-christmas-edition-sponsored-by-fritz-kola-0/": {
-  "fetched": "2026-12-03T15:09:11+01:00",
+  "fetched": "2026-12-04T11:22:21+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -754,7 +841,7 @@
   "seen": "2026-10-27T20:46:24+01:00"
  },
  "https://rausgegangen.de/events/duct-tape-11/": {
-  "fetched": "2026-12-03T15:09:11+01:00",
+  "fetched": "2026-12-04T11:22:21+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -793,62 +880,8 @@
   "tickets": "duct-tape-11",
   "tickets_ok": false
  },
- "https://rausgegangen.de/events/house-of-namus-gazino-night-berlin-winter-edition-0/": {
-  "fetched": "2026-12-03T20:43:41+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "HOUSE OF NAMUS – GAZINO NIGHT BERLIN WINTER EDITION/ Yeni Yila Merhaba 12.12.2026 · 20:00 · Jockel EventhalleBerlin, yeniden aynı sofrada buluşuyoruz!60’lardan 90’lara uzanan gazino kültürü; müzik, sahne şovları, eglence, sosyalleşme ve birlikte güzel anılar biriktirme geleneğiydi. House of Namus ailesi olarak bu kültürü kendi imzamızla bugüne taşıyor; rengârenk, marjinal ve gösterişli performanslarla yeniden yorumluyoruz.Canlı solist ve assolist performansları, drag şovları, oryantal, Zenne ve dans gösterileriyle dolu, extravagant bir kış gecesi sizi bekliyor.Sezen Aksu, Yıldız Tilbe, Tarkan, Gülşen, Sibel Can, Bülent Ersoy ve daha nice yıldızın şarkılarına hep birlikte eşlik edeceğiz. Aynı sofralarda sohbet edip kadehler kaldıracak, bol kahkaha atacak ve saatler ilerledikçe birlikte piste çıkıp bol bol göbek atacağız!Yıl sona ererken, yeni yıla yaklaşırken bu gece de birlikte biriktirdiğimiz güzel hatıralardan biri olsun.Bir düğüne, bir festivale ya da özel bir kutlamaya gelir gibi; kendinizi en şık, en güzel ve en rahat hissettiğiniz hâlinizle gelin. Arkadaşlarınızla, ailenizle, seçilmiş ailenizle veya tek başınıza... Farklı yaşların, kuşakların, kültürlerin ve kimliklerin buluştuğu sıcak House of Namus aile atmosferinde yeriniz var.Sanatçı kadromuz ve gecenin sürprizleri yakında açıklanacak.12 Aralık 2026 Cumartesi · Saat 20:00 Jockel Eventhalle · Ratiborstraße 14C, 10999 BerlinMezeler, yiyecekler ve içecekler mekânda ayrıca sipariş edilebilir; bilet fiyatına dahil değildir. Yiyecek ve içecek seçenekleri hakkında bilgi için Jockel ile iletişime geçebilirsiniz: +49 176 10381575 ────────────────────HOUSE OF NAMUS – GAZINO NIGHT BERLIN WINTER EDITIONBerlin, wir kommen wieder an einem Tisch zusammen!Die Gazino-Kultur der 60er, 70er, 80er und 90er Jahre stand für Musik, große Bühnenmomente und geselliges Zusammensein. Als House of Namus tragen wir diese Tradition mit unserer eigenen Handschrift weiter: queer, bunt, extravagant und voller überraschender Shows.Freut euch auf Live-Gesang mit Solistinnen und Assolistinnen, Drag-Shows, Bauchtanz, Zenne und ausdrucksstarke Tanzperformances.Gemeinsam singen wir die Lieder von Sezen Aksu, Yıldız Tilbe, Tarkan, Gülşen, Sibel Can, Bülent Ersoy und vielen weiteren Stars. Wir plaudern an unseren Tischen, stoßen an, lachen aus vollem Herzen und tanzen später gemeinsam – mit reichlich Hüftschwung!Zum Jahresausklang schaffen wir Erinnerungen, die uns ins neue Jahr begleiten.Kleidet euch wie für eine schöne Hochzeit, ein Festival oder euren ganz persönlichen besonderen Abend – so elegant, außergewöhnlich und bequem, wie ihr euch wohlfühlt. Kommt mit Freund*innen, Familie, Wahlfamilie oder allein. Bei uns begegnen sich Generationen, Kulturen und Identitäten in einer herzlichen, familiären Atmosphäre.Das Line-up und weitere Überraschungen werden bald bekannt gegeben.Samstag, 12. Dezember 2026 · ab 20:00 Uhr Jockel Eventhalle · Ratiborstraße 14C, 10999 BerlinMeze, Speisen und Getränke können vor Ort separat bestellt werden und sind nicht im Ticketpreis enthalten. Bei Fragen zum gastronomischen Angebot wendet euch bitte direkt an Jockel: +49 176 10381575 ",
-   "endDate": "2026-12-13T02:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/3m69bluMT7GkbZmtkg0V_347e7789-1c69-4c7d-892c-7bfcdcc7c50e.PNG"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10999",
-     "streetAddress": "Ratiborstraße 14c, 10999 Berlin"
-    },
-    "name": "Jockel Biergarten"
-   },
-   "name": "House Of Namus- Gazino Night Berlin- Winter Edition",
-   "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": "34.52",
-    "lowPrice": "29.22",
-    "offerCount": 2,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Early Bird ( Erkenci biletler )",
-      "price": "29.22",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Regulär tickets",
-      "price": "34.52",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
-   },
-   "organizer": {
-    "@type": "Organization",
-    "name": "House Of Namus",
-    "url": "https://rausgegangen.de/organizations/house-of-namus-1/"
-   },
-   "startDate": "2026-12-12T20:00+0100"
-  }
- },
  "https://rausgegangen.de/events/house-of-pride-hop-berlin-the-main-party-of-berlin-pride-0/": {
-  "fetched": "2026-12-03T15:09:11+01:00",
+  "fetched": "2026-12-04T11:22:21+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -937,41 +970,8 @@
   "tickets": "house-of-pride-hop-berlin-the-main-party-of-berlin-pride",
   "tickets_ok": true
  },
- "https://rausgegangen.de/events/insomnia-silvester-party-0/": {
-  "fetched": "2026-12-03T20:43:41+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Die grosse INSOMNIA-Silvesterparty Open Club for hedonistic People Trance, Techno & Electro by DJs Monty, Epicx, Francee, DonDilone Midnight Surprise Show & Countdown BDSM-Katakomben - Whirlpool - Paar-Ebene NextGen Ticket (18-28 J.) & Sozial Ticket 20€ Bitte Tickets an der Abendkasse kaufen.  Wir Berliner feiern zwar das ganze Jahr über, aber der Jahreswechsel ist dann doch was ganz besonderes. Und besonders wild geht es natürlich zu, wenn die Hedonisten der Hauptstadt die Korken im INSOMNIA knallen lassen.  Wenn die Konfetti-Kanonen sprühen, der Champagner in Strömen fließt und Ihr kinky ins neue Jahr startet, dann wisst Ihr dass Ihr richtig seid auf der besten Silversterparty der Stadt.  Lasst Euch von uns verwöhnen und feiert mit uns und allen Freunden des INSOMNIA vom Silvesterabend bis tief in den Neujahrs- Morgen im bunten Laserlicht zu den Beats von den INSOMNIA-Resident-DJ's und einer einmaligen Show.  Aber auch für erotisch-sinnliche Momente wird Zeit sein - auf der Empore oder in einem der zahlreichen Spielräume, denn Euch werden natürlich auch heute die neuen Räumlichkeiten im Basement zur Verfügung stehen.  Damit die Party um Mitternacht so richtig in Fahrt ist, starten wir schon ab 20 Uhr!",
-   "endDate": "2027-01-01T05:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/sCxNTKeTtQuFsmgkGog5_insomniasilvesterrausgegangen1920x1080final.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "12099",
-     "streetAddress": "Alt-Tempelhof 17-19"
-    },
-    "name": "Insomnia Club Berlin"
-   },
-   "name": "INSOMNIA Silvester Party",
-   "offers": {
-    "@type": "Offer",
-    "price": "30.00",
-    "priceCurrency": "EUR",
-    "url": "https://www.insomnia-berlin.de/partys_party-detail.html?id=5125",
-    "validFrom": "2026-12-31T20:00+0100"
-   },
-   "startDate": "2026-12-31T20:00+0100"
-  }
- },
  "https://rausgegangen.de/events/jung-fesch-das-drag-fruhschoppen-im-wirtshaus-fesch-1/": {
-  "fetched": "2026-12-03T15:09:11+01:00",
+  "fetched": "2026-12-04T11:22:21+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -1027,16 +1027,16 @@
   "tickets": "jung-fesch-das-drag-fruhschoppen-im-wirtshaus-fesch-1",
   "tickets_ok": true
  },
- "https://rausgegangen.de/events/liyos-first-headliner-show-1/": {
-  "fetched": "2026-12-03T20:43:41+01:00",
+ "https://rausgegangen.de/events/kafvka-widerstand-tour-202728-0/": {
+  "fetched": "2026-12-04T11:22:21+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Erste eigene Headliner Show, und LIYO bringt sie genau zum EP Release auf die Bühne. Zwischen Ex Ärger und Systemkritik dürfte das eher ein Abend zum Mitschreien als zum höflichen Nicken werden ⚡",
-   "endDate": "2027-02-20T05:00+0100",
+   "description": "Wut vorne, Hoffnung dahinter: KAFVKA gehen mit ihrem neuen Album Widerstand auf Tour und sagen ziemlich klar, worum es ihnen geht. Zwischen verzerrten Gitarren und Haltung wird das eher ein gemeinsamer Aufschlag als bloß ein Konzert ✊",
+   "endDate": "2027-05-06T22:00+0200",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/2a1078d0064a48a09f243860f828f319_liyo-quer_jola-wittekopf.jpg"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/d41f3e91959141d2b9a0d19cb4cd464d_kafvka_hh_27326_d_credit_janishinz2026-03-27-154.jpg"
    ],
    "location": {
     "@type": "Place",
@@ -1044,46 +1044,108 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10999",
-     "streetAddress": "Skalitzer Str. 134"
+     "postalCode": "10243",
+     "streetAddress": "Am Wriezener Bahnhof"
     },
-    "name": "Monarch"
+    "name": "Kantine am Berghain Berlin"
    },
-   "name": "LIYO’S FIRST HEADLINER SHOW?????",
+   "name": "KAFVKA - WIDERSTAND TOUR 2027/28",
    "offers": {
     "@type": "Offer",
-    "availability": "https://schema.org/InStock",
-    "price": "26.04",
+    "price": "34.50",
     "priceCurrency": "EUR",
-    "url": "https://t.rausgegangen.de/tickets/liyos-first-headliner-show",
-    "validFrom": "2026-11-24T10:50+0100"
+    "url": "https://shop.kafvka.de/tickets",
+    "validFrom": "2027-05-06T19:00+0200"
    },
-   "organizer": [
-    {
-     "@type": "Organization",
-     "name": "eskapaden booking",
-     "url": "https://rausgegangen.de/organizations/page-for-team-eskapaden-booking-1/"
-    },
-    {
-     "@type": "Organization",
-     "name": "Marc Feldmann",
-     "url": "https://rausgegangen.de/organizations/marc-feldmann/"
-    },
-    {
-     "@type": "Organization",
-     "name": "Nur2 Productions GmbH",
-     "url": "https://rausgegangen.de/organizations/nur2-productions-gmbh/"
-    }
-   ],
+   "organizer": {
+    "@type": "Organization",
+    "name": "Kiki's kleiner Tourneeservice",
+    "url": "https://rausgegangen.de/organizations/kikis-kleiner-tourneeservice/"
+   },
    "performer": {
     "@type": "PerformingGroup",
-    "name": "LIYO"
+    "name": "KAFVKA"
    },
-   "startDate": "2027-02-19T19:30+0100"
+   "startDate": "2027-05-06T19:00+0200"
+  }
+ },
+ "https://rausgegangen.de/events/konferenz-zur-internationalen-meerespolitik-0/": {
+  "fetched": "2026-12-04T11:22:21+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Die internationale Meerespolitik ist derzeit von zwei sehr gegensätzlichen Dynamiken geprägt. Auf der einen Seite haben sich in den letzten Jahren die Anstrengungen intensiviert den Meeresschutz im Rahmen multilateraler Prozesse auf UN-Ebene auszuweiten. In desem Kontext hat auch die entwicklungspolitische Dimension der Meerespolitik an  Bedeutung gewonnen. Dies kann mit Blick auf das UN-Hochseeabkommen, die Weltmeereskonferenzen oder die Programme der Welternährungsorganisation zum Schutz der Kleinfischerei nachvollzogen werden. Schritte, die auf den vorangegangen Konferenzen immer wieder thematisiert worden sind.  Andererseits schwächen inzwischen eine ganze Reihe von sehr unterschiedlich gelagerten maritimen Konflikten diese multilateralen Ansätze. Dies reicht von den militärischen Auseinandersetzungen in der Straße von Hormus, über die Kontroversen um die Vergabe von Lizenzen zum Tiefseebergbau auf der Hohen See durch die US-Regierung bis hin zur Aufkündigung von Kooperationsprojekten in der Meeresforschung oder den anhaltenden Grenzstreitigkeiten im Südchinesischen Meer und der Arktis. Von verschiedener Seite wird inzwischen das internationale Seerecht selbst in Frage gestellt oder zumindest doch in seiner Durchsetzungsfähigkeit geschwächt.Dieses global präsente Spannungsverhältnis wird die diesjährige Konferenz betrachten und mögliche Zukunftsperspektiven der Meerespolitik erörtern. Dabei möchten wir die Auswirkungen dieser Dynamiken auf die Entwicklungszusammenarbeit und das Verhältnis von Umwelt von Entwicklung näher betrachten. Aus unserer Sicht sind es nach wie vor die Küstengemeinschaften im globalen Süden, die am stärksten abhängig sind von intakten Ozeanen und vom Fortbestand und einem Ausbau einer kooperativen, grenzüberschreitenden Meeresgovernance. In den Fokus soll deshalb gerückt werden, welche politischen Spielräume und Chancen für eine nachhaltige und gerechte Meerespolitik momentan bestehen, ohne dass in den letzten Jahren gemachte Fortschritte und sinnvolle Ansprüche aufgegeben werden müssen.  So stehen die Fragen im Raum: Welche zukunftsfähigen Ansätze sind gangbar in Zeiten einer Meerespolitk, die zunehmend von geostrategischen Konflikten, Ressourcenkonkurrenz und ökologischer Destabiliserung geprägt ist? Wie gelingt es die positiven Tendenzen der letzten Jahren trotz des aktuell spürbaren Gegenwinds in der internationalen Meerespolitik fortzuschreiben? Programm10:00 Uhr Einlass10:30 Uhr Begrüßung10:45 Uhr Keynotes und Panel 1: Die Herausforderungen für eine nachhaltige Meerespolitik in Zeiten geopolitischer Spannungen12:15 Uhr Mittagspause13:15 Uhr Panel 1:  Über die ökologische Destabilisierung der Ozeane und ihre Konsequenzen14:45 Uhr Kaffeepause15:15 Uhr Panel 3: Maritime Konflikte und ihre globalen Auswirkungen16:30 Uhr Abschluss der Konferenz Eine gemeinsame Veranstaltung von fair oceans, Forum Umwelt und Entwicklung, Brot für die Welt und der Deutschen Gesellschaft für die Vereinten Nationen.  Die Veranstaltung wird gefördert durch ENGAGEMENT GLOBAL mit Mitteln des BMZ  ",
+   "endDate": "2026-12-11T16:30+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/2bcc2567502044559cb44f2abb24b60c_die-zukunft-der-ozeane-und-meere-11-dezember-2026-10_00-16_30.png"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10115",
+     "streetAddress": "Hannoversche Straße 5B"
+    },
+    "name": "Hotel Aquino"
+   },
+   "name": "Konferenz zur Internationalen Meerespolitik",
+   "offers": {
+    "@type": "Offer",
+    "price": "0.00",
+    "priceCurrency": "EUR",
+    "url": "https://fair-oceans.info/anmeldung/",
+    "validFrom": "2026-12-11T10:00+0100"
+   },
+   "startDate": "2026-12-11T10:00+0100"
+  }
+ },
+ "https://rausgegangen.de/events/og-lu-19/": {
+  "fetched": "2026-12-04T11:22:21+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Ein Gedicht nach Hanau war ihr Anfang, jetzt steht OG LU für Rap mit feministischer Haltung und scharfer Kante. Zwischen Protest und Punchline nimmt sie sich den Platz einfach selbst 💅🏼",
+   "endDate": "2027-02-06T05:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/13612LCwQbKgghdSQiQm_oglupressefotojanislueders02.jpg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10967",
+     "streetAddress": "Hasenheide 107"
+    },
+    "name": "Huxleys Neue Welt"
+   },
+   "name": "OG LU",
+   "offers": {
+    "@type": "Offer",
+    "price": "36.90",
+    "priceCurrency": "EUR",
+    "url": "https://www.ticketmaster.de/event/og-lu-alle-chayas-alle-bitches-tour-2027-tickets/1035217700",
+    "validFrom": "2027-02-05T20:00+0100"
+   },
+   "organizer": {
+    "@type": "Organization",
+    "name": "Trinity Music",
+    "url": "https://rausgegangen.de/organizations/trinity-music-ah-4tam/"
+   },
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "OG LU"
+   },
+   "startDate": "2027-02-05T20:00+0100"
   }
  },
  "https://rausgegangen.de/events/sleigh-queens-a-very-christmas-drag-show-0/": {
-  "fetched": "2026-12-03T15:09:11+01:00",
+  "fetched": "2026-12-04T11:22:21+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -1120,5 +1182,107 @@
    "startDate": "2026-12-19T19:30+0100"
   },
   "seen": "2026-11-15T18:52:24+01:00"
+ },
+ "https://rausgegangen.de/events/social-reading-club-x-buchklub-fur-alle-ilona-hartmann-0/": {
+  "fetched": "2026-12-04T11:22:21+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Wir laden zu einem besonderen Social Reading Club ein. Zusammen mit dem Buchklub für alle. Ab 10:00 kann man kommen, um 17:30 lesen wir gemeinsam eine Stunde, ab 18:30 liest Ilona Hartmann aus ihrem Roman „Junk“ und nimmt Dich mit in diese Woche.",
+   "endDate": "2026-12-14T21:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/17add07e3c404f65b69abccbff528c5c_social-reading-club.png"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10961",
+     "streetAddress": "Eva-Mamlok-Platz 1"
+    },
+    "name": "Amerika-Gedenkbibliothek"
+   },
+   "name": "Social Reading Club x Buchklub für alle | Ilona Hartmann",
+   "offers": {
+    "@type": "Offer",
+    "price": "0.00",
+    "priceCurrency": "EUR",
+    "validFrom": "2026-12-14T10:00+0100"
+   },
+   "organizer": {
+    "@type": "Organization",
+    "name": "Social Reading Club",
+    "url": "https://rausgegangen.de/organizations/social-reading-club/"
+   },
+   "startDate": "2026-12-14T10:00+0100"
+  }
+ },
+ "https://rausgegangen.de/events/tannz-im-frannz-auf-2-floors-5/": {
+  "fetched": "2026-12-04T11:22:21+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "An den Decks: DJ Reaf (Main // Pop-Explosion) & RadioRadau (Lounge: 80s Best 90s Finest)✨Zwei Floors, doppelt gute Vibes: Tannz im Frannz ist zurück! ✨Willkommen beim Tannz im Frannz, willkommen zur Pop Explosion auf dem Mainfloor! DJ Reaf schmettert euch die legendärsten Pop-Hymnen direkt auf den Dancefloor und feiert mit euch eine Nacht voller Nostalgie, Ohrwürmern, Liebe und purer Eskalation.In der Lounge zieht RadioRadau durch die vielleicht relevantesten Jahrzehnter der Musikgeschichte und zelebriert 80 Best & 90s Finest! ",
+   "endDate": "2026-12-12T05:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/f0db14c19331432aa57af584cf18b0b9_rn_image_picker_lib_temp_2173e6c0-ae44-472d-b23c-077dd9dd35e8.png"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10435",
+     "streetAddress": "Schönhauser Allee 36"
+    },
+    "name": "frannz club berlin"
+   },
+   "name": "Tannz im Frannz -auf 2 Floors!-",
+   "offers": {
+    "@type": "Offer",
+    "price": "10.00",
+    "priceCurrency": "EUR",
+    "validFrom": "2026-12-11T22:00+0100"
+   },
+   "startDate": "2026-12-11T22:00+0100"
+  }
+ },
+ "https://rausgegangen.de/events/vinyl-pop-up-xmas-market-die-brotfrau-x-klunkerkranich-vol-i-0/": {
+  "fetched": "2026-12-04T11:22:21+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Neuzugänge aus Plattensammlungen bringen Techno und Trance aus den Neunzigern in die Kisten. Beim vorweihnachtlichen Vinylmarkt kannst Du nach einer Platte für Dich oder zum Verschenken suchen 👀",
+   "endDate": "2026-12-05T17:30+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/260df3f0aaf047bbaf2d85d14f0be91d_dbfxkk2_banner_1920x1080.png"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "12043",
+     "streetAddress": "Karl-Marx-Straße 66"
+    },
+    "name": "KLUNKERKRANICH"
+   },
+   "name": "diebrotfrau x Klunkerkranich VINYL POP-UP MARKET / xmas edition",
+   "offers": {
+    "@type": "Offer",
+    "price": "0.00",
+    "priceCurrency": "EUR",
+    "url": "https://t.rausgegangen.de/tickets/diebrotfrau-x-klunkerkranich-vinyl-pop-up-market-xmas-editio",
+    "validFrom": "2026-12-05T13:00+0100"
+   },
+   "startDate": "2026-12-05T13:00+0100"
+  }
  }
 }

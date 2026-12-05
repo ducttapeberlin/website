@@ -1,14 +1,14 @@
 {
- "https://rausgegangen.de/events/a-berlin-drag-queens-christmas-show-0/": {
-  "fetched": "2026-12-04T20:18:56+01:00",
+ "https://rausgegangen.de/events/1-day-chor-berlin-0/": {
+  "fetched": "2026-12-05T02:57:04+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Weihnachten mit Berliner Drag heißt in diesem Fall nicht still sitzen, sondern zwei Abende mit komplett unterschiedlicher Besetzung. DUCT TAPE holt dafür nur Artists aus der Stadt auf die Bühne 🌈",
-   "endDate": "2026-12-04T21:30+0100",
+   "description": "Ein Chor für einen Tag, ohne langes Commitment. Unter Leitung von Constantin Gold entsteht mit anderen ein Medley aus 5 bis 7 Songs, und am Ende wird das gemeinsam Erarbeitete professionell aufgenommen 🎤",
+   "endDate": "2026-12-13T16:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/9kornxavQEOUAZdo40a0_banner.png"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/4JYsZ4KKQ46DQVPPL7v9_design2026eventsonedaychorentwurf01.png"
    ],
    "location": {
     "@type": "Place",
@@ -16,45 +16,52 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "13086",
-     "streetAddress": "Gustav-Adolf-Straße 2"
+     "postalCode": "13088",
+     "streetAddress": "Berliner Allee 125"
     },
-    "name": "Theater im Delphi"
+    "name": "PETER EDEL"
    },
-   "name": "A Berlin Drag Queens CHRISTMAS SHOW by DUCT TAPE",
+   "name": "1 DAY CHOR Berlin",
    "offers": {
-    "@type": "Offer",
-    "availability": "https://schema.org/InStock",
-    "price": "21.80",
-    "priceCurrency": "EUR",
-    "url": "https://rausgegangen.de/events/a-berlin-drag-queens-christmas-show-0/",
-    "validFrom": "2026-09-19T01:29+0200"
+    "@type": "AggregateOffer",
+    "highPrice": null,
+    "lowPrice": null,
+    "offerCount": 2,
+    "offers": [
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "1 DAY CHOR | Ticket",
+      "price": "60.00",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "1 DAY CHOR | GL",
+      "price": "0.00",
+      "priceCurrency": "EUR"
+     }
+    ],
+    "priceCurrency": "EUR"
    },
    "organizer": [
     {
      "@type": "Organization",
-     "name": "Anytime Studios - Creative Production Company",
-     "url": "https://rausgegangen.de/organizations/anytime-studios-creative-production-company/"
+     "name": "1 DAY CHOR",
+     "url": "https://rausgegangen.de/organizations/1-day-chor/"
     },
     {
      "@type": "Organization",
-     "name": "CURA Berlin",
-     "url": "https://rausgegangen.de/organizations/cura-berlin/"
-    },
-    {
-     "@type": "Organization",
-     "name": "DUCT TAPE",
-     "url": "https://rausgegangen.de/organizations/duct-tape/"
+     "name": "Rausgegangen Events",
+     "url": "https://rausgegangen.de/organizations/rausgegangen-events/"
     }
    ],
-   "startDate": "2026-12-04T19:00+0100"
-  },
-  "seen": "2026-10-20T15:24:41+02:00",
-  "tickets": "a-berlin-drag-queens-christmas-show",
-  "tickets_ok": true
+   "startDate": "2026-12-13T10:30+0100"
+  }
  },
  "https://rausgegangen.de/events/a-berlin-drag-queens-christmas-show-1/": {
-  "fetched": "2026-12-04T20:18:56+01:00",
+  "fetched": "2026-12-05T02:57:04+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -99,6 +106,13 @@
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
+      "name": "Parkett - FINAL",
+      "price": "34.52",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
       "name": "LOGE für 5 Personen",
       "price": "186.10",
       "priceCurrency": "EUR"
@@ -115,13 +129,6 @@
       "availabilty": "https://schema.org/InStock",
       "name": "Parkett - Regulär",
       "price": "31.34",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Early Bird - Balkon",
-      "price": "21.80",
       "priceCurrency": "EUR"
      },
      {
@@ -171,8 +178,79 @@
   "tickets": "a-berlin-drag-queens-christmas-show-1",
   "tickets_ok": true
  },
+ "https://rausgegangen.de/events/berlinale-spotlight-forum-chronos-fluss-der-zeit-0/": {
+  "fetched": "2026-12-05T02:57:04+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "„Sarmatische Zeit“ heißt der Gedichtband von Johannes Bobrowski, der für Volker Koepp zum poetischen wie persönlichen Leitmotiv für diese bildstarke wie weitläufige Sondierung einer Region zwischen Ostsee und Schwarzem Meer, entlang der Ströme Memel, Dnister und Pruth wird. Herkunfts-, Sehnsuchts- und Tatort zugleich: Sammelbecken unterschiedlicher Kulturen und Zugehörigkeiten, über ein halbes Jahrhundert Bezugs- und Fluchtpunkt im Schaffen des großen Chronisten sowie Schauplatz wiederkehrender Grausamkeit und Vernichtung. Die Rückkehr zum eigenen Werk mit neuen und alten Weggefährtinnen und Weggefährten wird zur gleichzeitigen Rückschau und Reaktualisierung.Wie durch Delta-Arme entstehen Verbindungen zur deutschen Geschichte und zum gesamteuropäischen Kontext, zwischen Vergangenheit und Gegenwart. Und für einen langen Augenblick scheint in diesem Fluss die Zeit erschreckend stillzustehen, denn spätestens seit Beginn des russischen Angriffskriegs auf die Ukraine 2022 ist das Echo der dieser Region eingeschriebenen Gewalterfahrung nicht mehr zu überhören. Was seinen Ursprung in Gedichten über das Memelland nimmt, entwickelt sich zu einer epochalen Kontemplation über den Menschen in Zeit und Raum.  Volker KoeppGeboren 1944 in Stettin, aufgewachsen in Berlin. Nach einer Ausbildung zum Maschinenschlosser studierte Volker Koepp an der TU Dresden, anschließend an der Deutschen Hochschule für Filmkunst in Babelsberg. Von 1970 bis 1991 war er als Regisseur am DEFA-Studio für Dokumentarfilm beschäftigt. Seither ist er als freier Regisseur, Autor, Produzent sowie in der Lehre tätig. Volker Koepp war mehrfach im Berlinale Forum zu Gast. Neben diversen Auszeichnungen für sein filmisches Werk erhielt er 2014 das Bundesverdienstkreuz 1. Klasse und wurde 2021 Ehrenmitglied der Deutschen Filmakademie.PROGRAMM Begrüßung Dr. Roland Borchers, Direktor, Dokumentationszentrum Flucht, Vertreibung, Versöhnung (Berlin)FilmvorführungChronos – Fluss der ZeitVon: Volker Koepp, Regie, BuchLand: Deutschland 2026Sprache: Deutsch, Ukrainisch, Litauisch, Belarussisch, Russisch, Rumänisch (mit deutschen Untertiteln)Dauer: 200 MinutenFilmgesprächVolker Koepp, RegisseurModeration: Barbara Wurm, Leiterin Berlinale Forum (Berlin) WEITERE HINWEISEEinlass: 17.30 UhrSprache: DeutschEINTRITT FREI MIT ANMELDUNG Das Berlinale Spotlight: Panorama Dokumente, Forum & Generation ist eine Kooperation zwischen dem Dokumentationszentrum Flucht, Vertreibung, Versöhnung und dem European Film Market (EFM) der Internationalen Filmfestspiele Berlin.",
+   "endDate": "2026-12-09T22:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/wDCbAMuThyJFRzPkNbAz_chronospresse01.jpg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10963",
+     "streetAddress": "Stresemannstraße 90"
+    },
+    "name": "Dokumentationszentrum Flucht, Vertreibung, Versöhnung"
+   },
+   "name": "Berlinale Spotlight – Forum: Chronos – Fluss der Zeit",
+   "offers": {
+    "@type": "Offer",
+    "price": "0.00",
+    "priceCurrency": "EUR",
+    "url": "https://buchungen.flucht-vertreibung-versoehnung.de/de/tickets/112",
+    "validFrom": "2026-12-09T18:00+0100"
+   },
+   "organizer": {
+    "@type": "Organization",
+    "name": "Dokumentationszentrum Flucht, Vertreibung, Versöhnung",
+    "url": "https://rausgegangen.de/organizations/dokumentationszentrum-flucht-vertreibung-versohnung/"
+   },
+   "startDate": "2026-12-09T18:00+0100"
+  }
+ },
+ "https://rausgegangen.de/events/cheiland-der-christmas-planner-1/": {
+  "fetched": "2026-12-05T02:57:04+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Und schon wieder steht Weihnachten vor der Tür. Und schon wieder lauern uns die gefürchteten Weihnachtsfeiern auf. Ja, da sollten wir aufpassen, denn so manch einer hat beim Schrottwichteln seinen Ehepartner gewonnen.Wie viele Punkte würden Sie Ihren Weihnachtsfeiern auf einer Skala von 1-10 geben und warum sind es nur 3?Schade eigentlich. Aber geht es nicht besser? Lustiger? Origineller? Doch, es geht. Er ist gekommen, um uns die Freude an der Verwandtschaft zurückzubringen: C.Heiland.Er gibt sich uns ganz und gar hin. Mit Haut, Haaren und Omnichord. Diesem seltsamen japanischen Kult-Instrument ohne Saiten und Tasten. Der Heiland kommt, spricht, singt und überschüttet uns mit Liebe und Humor. Und ja, manchmal tanzt er sogar.Der Weg zu Ihrer persönlichen Heiland-Erscheinung ist nah. Banal oder besinnlich – lassen Sie sich vom ganzen Weihnachtswahnsinn erlösen und haben einfach einen richtig guten Abend! Der vielfach mit Preisen ausgezeichnete C.Heiland wird auf die Bühne hinabsteigen, um auch Ihr Fest mit frecher Comedy und anarchischem Musikkabarett zu retten.Ein Abend, scharf wie Pfefferkuchen und süß wie Zimtsternchen. So macht Weihnachten wieder Spaß. Und wenn Sie ganz lieb waren, gibt’s zuhause vielleicht sogar Geschenke und mindestens 8 Punkte.",
+   "endDate": "2026-12-09T05:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/nvsFTuCSnKjiXnnZsDpP_c-ceiland-christmas-foto-olli-haas-original.jpg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10961",
+     "streetAddress": "Mehringdamm 34"
+    },
+    "name": "BKA Theater"
+   },
+   "name": "C.Heiland: Der C.Hristmas Planner",
+   "offers": {
+    "@type": "Offer",
+    "price": "25.00",
+    "priceCurrency": "EUR",
+    "url": "https://bka-theater-webshop.comfortticket.de/de/veranstaltung/0d60aa6d-479d-4320-8251-af131be95f9c/4782",
+    "validFrom": "2026-12-08T20:00+0100"
+   },
+   "startDate": "2026-12-08T20:00+0100"
+  }
+ },
  "https://rausgegangen.de/events/drag-bingo-bademeister-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-04T20:18:56+01:00",
+  "fetched": "2026-12-05T02:57:04+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -219,7 +297,7 @@
   "seen": "2026-10-27T20:46:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-0/": {
-  "fetched": "2026-12-04T20:18:56+01:00",
+  "fetched": "2026-12-05T02:57:04+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -257,7 +335,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-04T20:18:56+01:00",
+  "fetched": "2026-12-05T02:57:04+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -295,7 +373,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-04T20:18:56+01:00",
+  "fetched": "2026-12-05T02:57:04+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -333,7 +411,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-04T20:18:56+01:00",
+  "fetched": "2026-12-05T02:57:04+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -371,7 +449,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-24/": {
-  "fetched": "2026-12-04T20:18:56+01:00",
+  "fetched": "2026-12-05T02:57:04+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -418,7 +496,7 @@
   "seen": "2026-11-15T18:52:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-0/": {
-  "fetched": "2026-12-04T20:18:56+01:00",
+  "fetched": "2026-12-05T02:57:04+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -456,7 +534,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-04T20:18:56+01:00",
+  "fetched": "2026-12-05T02:57:04+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -494,7 +572,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-04T20:18:56+01:00",
+  "fetched": "2026-12-05T02:57:04+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -532,7 +610,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-04T20:18:56+01:00",
+  "fetched": "2026-12-05T02:57:04+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -570,7 +648,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-4/": {
-  "fetched": "2026-12-04T20:18:56+01:00",
+  "fetched": "2026-12-05T02:57:04+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -608,7 +686,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-5/": {
-  "fetched": "2026-12-04T20:18:56+01:00",
+  "fetched": "2026-12-05T02:57:04+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -646,7 +724,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-brunch-christmas-edition-sponsored-by-fritz-kola-0/": {
-  "fetched": "2026-12-04T20:18:56+01:00",
+  "fetched": "2026-12-05T02:57:04+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -697,7 +775,7 @@
   "seen": "2026-10-27T20:46:24+01:00"
  },
  "https://rausgegangen.de/events/duct-tape-11/": {
-  "fetched": "2026-12-04T20:18:56+01:00",
+  "fetched": "2026-12-05T02:57:04+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -737,7 +815,7 @@
   "tickets_ok": false
  },
  "https://rausgegangen.de/events/house-of-pride-hop-berlin-the-main-party-of-berlin-pride-0/": {
-  "fetched": "2026-12-04T20:18:56+01:00",
+  "fetched": "2026-12-05T02:57:04+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -826,56 +904,8 @@
   "tickets": "house-of-pride-hop-berlin-the-main-party-of-berlin-pride",
   "tickets_ok": true
  },
- "https://rausgegangen.de/events/jacob-fortyhands-munster-barking-up-the-tree-of-life-tour-20-4/": {
-  "fetched": "2026-12-04T20:18:56+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Sie kommen aus einem Familienprojekt und stehen live oft zu siebt auf der Bühne, mitten in einer Zeit, in der sonst eher alles klein gehalten wird. Jacob Fortyhands drehen diesen Kontrast einfach um 👀",
-   "endDate": "2027-09-14T06:00+0200",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/FLfZP0SOuyspxBqiKHFA_image00004-kopie-komprimiert.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10777",
-     "streetAddress": "Nollendorfplatz 5"
-    },
-    "name": "Mikropol"
-   },
-   "name": "Jacob Fortyhands - Barking up the tree of life Tour 2027",
-   "offers": {
-    "@type": "Offer",
-    "price": 0,
-    "priceCurrency": "EUR",
-    "url": "https://www.eventim.de/artist/jacob-fortyhands/",
-    "validFrom": "2027-09-13T20:00+0200"
-   },
-   "organizer": {
-    "@type": "Organization",
-    "name": "PRK Dreamhaus",
-    "url": "https://rausgegangen.de/organizations/dreamhaus/"
-   },
-   "performer": [
-    {
-     "@type": "PerformingGroup",
-     "name": "Jacob Fortyhands"
-    },
-    {
-     "@type": "PerformingGroup",
-     "name": "Jacob Fortyhands"
-    }
-   ],
-   "startDate": "2027-09-13T20:00+0200"
-  }
- },
  "https://rausgegangen.de/events/jung-fesch-das-drag-fruhschoppen-im-wirtshaus-fesch-1/": {
-  "fetched": "2026-12-04T20:18:56+01:00",
+  "fetched": "2026-12-05T02:57:04+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -931,16 +961,16 @@
   "tickets": "jung-fesch-das-drag-fruhschoppen-im-wirtshaus-fesch-1",
   "tickets_ok": true
  },
- "https://rausgegangen.de/events/off-the-rails-dahin-batzoo-0/": {
-  "fetched": "2026-12-04T20:18:56+01:00",
+ "https://rausgegangen.de/events/kafvka-widerstand-tour-202728-0/": {
+  "fetched": "2026-12-05T02:57:04+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "D.$ahin wuchs mit traditioneller türkischer Musik auf, BAT ZOO prägte die Plattensammlung seines Vaters. Bei Off the Rails hörst Du beide mit ihren eigenen Songs live 🎟️",
-   "endDate": "2027-02-12T05:00+0100",
+   "description": "Wut vorne, Hoffnung dahinter: KAFVKA gehen mit ihrem neuen Album Widerstand auf Tour und sagen ziemlich klar, worum es ihnen geht. Zwischen verzerrten Gitarren und Haltung wird das eher ein gemeinsamer Aufschlag als bloß ein Konzert ✊",
+   "endDate": "2027-05-06T22:00+0200",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/9f70ab42e7e4485f969027789f06fe0e_otr_dsahin-batzoo_horiz_fb.png"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/d41f3e91959141d2b9a0d19cb4cd464d_kafvka_hh_27326_d_credit_janishinz2026-03-27-154.jpg"
    ],
    "location": {
     "@type": "Place",
@@ -948,34 +978,130 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10245",
-     "streetAddress": "Revaler Strasse 99"
+     "postalCode": "10243",
+     "streetAddress": "Am Wriezener Bahnhof"
     },
-    "name": "Badehaus Berlin"
+    "name": "Kantine am Berghain Berlin"
    },
-   "name": "Off the Rails: D.$ahin & Bat Zoo",
+   "name": "KAFVKA - WIDERSTAND TOUR 2027/28",
    "offers": {
     "@type": "Offer",
-    "availability": "https://schema.org/InStock",
-    "price": "10.14",
+    "price": "34.50",
     "priceCurrency": "EUR",
-    "url": "https://t.rausgegangen.de/tickets/off-the-rails-dahin-batzoo",
-    "validFrom": "2026-11-09T11:01+0100"
+    "url": "https://shop.kafvka.de/tickets",
+    "validFrom": "2027-05-06T19:00+0200"
    },
    "organizer": {
     "@type": "Organization",
-    "name": "Off the Rails",
-    "url": "https://rausgegangen.de/organizations/off-the-rails/"
+    "name": "Kiki's kleiner Tourneeservice",
+    "url": "https://rausgegangen.de/organizations/kikis-kleiner-tourneeservice/"
    },
    "performer": {
     "@type": "PerformingGroup",
-    "name": "D.$ahin"
+    "name": "KAFVKA"
    },
-   "startDate": "2027-02-11T19:00+0100"
+   "startDate": "2027-05-06T19:00+0200"
+  }
+ },
+ "https://rausgegangen.de/events/liyos-first-headliner-show-1/": {
+  "fetched": "2026-12-05T02:57:04+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Erste eigene Headliner Show, und LIYO bringt sie genau zum EP Release auf die Bühne. Zwischen Ex Ärger und Systemkritik dürfte das eher ein Abend zum Mitschreien als zum höflichen Nicken werden ⚡",
+   "endDate": "2027-02-20T05:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/2a1078d0064a48a09f243860f828f319_liyo-quer_jola-wittekopf.jpg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10999",
+     "streetAddress": "Skalitzer Str. 134"
+    },
+    "name": "Monarch"
+   },
+   "name": "LIYO’S FIRST HEADLINER SHOW?????",
+   "offers": {
+    "@type": "Offer",
+    "availability": "https://schema.org/InStock",
+    "price": "26.04",
+    "priceCurrency": "EUR",
+    "url": "https://t.rausgegangen.de/tickets/liyos-first-headliner-show",
+    "validFrom": "2026-11-24T10:50+0100"
+   },
+   "organizer": [
+    {
+     "@type": "Organization",
+     "name": "eskapaden booking",
+     "url": "https://rausgegangen.de/organizations/page-for-team-eskapaden-booking-1/"
+    },
+    {
+     "@type": "Organization",
+     "name": "Marc Feldmann",
+     "url": "https://rausgegangen.de/organizations/marc-feldmann/"
+    },
+    {
+     "@type": "Organization",
+     "name": "Nur2 Productions GmbH",
+     "url": "https://rausgegangen.de/organizations/nur2-productions-gmbh/"
+    }
+   ],
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "LIYO"
+   },
+   "startDate": "2027-02-19T19:30+0100"
+  }
+ },
+ "https://rausgegangen.de/events/priya-ragu-8/": {
+  "fetched": "2026-12-05T02:57:04+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Madras kennt Priya Ragu seit ihrer Kindheit. Für ihr drittes Album kehrte sie in die heute Chennai genannte Stadt zurück und nahm dort auf. Die Songs kannst Du live hören 👀",
+   "endDate": "2027-04-10T23:45+0200",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/d7e5099de4d54b8882d13ce54267cef5_bildschirmfoto-2026-11-19-um-113014.png"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10829",
+     "streetAddress": "Kolonnenstraße 27"
+    },
+    "name": "Baketown"
+   },
+   "name": "Priya Ragu",
+   "offers": {
+    "@type": "Offer",
+    "price": "30.00",
+    "priceCurrency": "EUR",
+    "url": "https://dice.fm/event/693n83-priya-ragu-10th-apr-baketown-berlin-tickets?lng=de",
+    "validFrom": "2027-04-10T20:00+0200"
+   },
+   "organizer": {
+    "@type": "Organization",
+    "name": "Z|ART Agency",
+    "url": "https://rausgegangen.de/organizations/zart-agency-gmbh/"
+   },
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "Priya Ragu"
+   },
+   "startDate": "2027-04-10T20:00+0200"
   }
  },
  "https://rausgegangen.de/events/sleigh-queens-a-very-christmas-drag-show-0/": {
-  "fetched": "2026-12-04T20:18:56+01:00",
+  "fetched": "2026-12-05T02:57:04+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -1012,5 +1138,80 @@
    "startDate": "2026-12-19T19:30+0100"
   },
   "seen": "2026-11-15T18:52:24+01:00"
+ },
+ "https://rausgegangen.de/events/soffie-how-to-be-a-millionaire-tour-2027-2/": {
+  "fetched": "2026-12-05T02:57:04+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Reich sein heißt bei SOFFIE offenbar nicht Konto, sondern ein voller Raum und Songs, die Leute zusammenziehen. Nach „Für immer Frühling“ kommt sie jetzt mit mehr politischer Kante zurück 🙂",
+   "endDate": "2027-11-06T23:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/LnmT5KSSTaWurfaZu09v_dsc08631chiaranoemii.jpeg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10965",
+     "streetAddress": "Columbiadamm 9-11"
+    },
+    "name": "Columbia Theater"
+   },
+   "name": "SOFFIE - \"How to be a Millionaire\" Tour 2027",
+   "offers": {
+    "@type": "Offer",
+    "price": "32.00",
+    "priceCurrency": "EUR",
+    "url": "https://tickets.eskapaden.net/produkte",
+    "validFrom": "2027-11-06T20:00+0100"
+   },
+   "organizer": {
+    "@type": "Organization",
+    "name": "eskapaden booking",
+    "url": "https://rausgegangen.de/organizations/page-for-team-eskapaden-booking-1/"
+   },
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "Soffie"
+   },
+   "startDate": "2027-11-06T20:00+0100"
+  }
+ },
+ "https://rausgegangen.de/events/weihnachtskonzert-der-kantorei-kreuzberg-0/": {
+  "fetched": "2026-12-05T02:57:04+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Zwei festliche Höhepunkte der Barockmusik am 2. Advent: Johann Sebastian Bachs Magnificat in D-Dur BWV 243 und Antonio Vivaldis Gloria in D-Dur RV 589. Jubelnde Trompeten, strahlende Chöre und große Festmusik, wie sie zur Weihnachtszeit nicht glanzvoller klingen kann.Die Kantorei Kreuzberg unter der Leitung von Christoph Ostendorf lädt ein, den Advent mit zwei der schönsten geistlichen Werke des Barock zu feiern. Ein Konzertabend voller Licht, Festlichkeit und Vorfreude.",
+   "endDate": "2026-12-06T19:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/bc836e29676a48d4acc26f9b4d8c8674_weihnachtskonzert_kantorei_kreuzberg_1920x1080.jpg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10997",
+     "streetAddress": "Lausitzer Platz 8a"
+    },
+    "name": "Emmaus-Kirche"
+   },
+   "name": "Weihnachtskonzert der Kantorei Kreuzberg",
+   "offers": {
+    "@type": "Offer",
+    "price": "12.00",
+    "priceCurrency": "EUR",
+    "url": "https://eventfrog.de/de/p/konzerte/chor/weihnachtskonzert-kantorei-kreuzberg-berlin-7515360443612842942.html",
+    "validFrom": "2026-12-06T18:00+0100"
+   },
+   "startDate": "2026-12-06T18:00+0100"
+  }
  }
 }

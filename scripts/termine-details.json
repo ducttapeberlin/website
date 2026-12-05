@@ -1,67 +1,6 @@
 {
- "https://rausgegangen.de/events/1-day-chor-berlin-0/": {
-  "fetched": "2026-12-05T02:57:04+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Ein Chor für einen Tag, ohne langes Commitment. Unter Leitung von Constantin Gold entsteht mit anderen ein Medley aus 5 bis 7 Songs, und am Ende wird das gemeinsam Erarbeitete professionell aufgenommen 🎤",
-   "endDate": "2026-12-13T16:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/4JYsZ4KKQ46DQVPPL7v9_design2026eventsonedaychorentwurf01.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "13088",
-     "streetAddress": "Berliner Allee 125"
-    },
-    "name": "PETER EDEL"
-   },
-   "name": "1 DAY CHOR Berlin",
-   "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": null,
-    "lowPrice": null,
-    "offerCount": 2,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "1 DAY CHOR | Ticket",
-      "price": "60.00",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "1 DAY CHOR | GL",
-      "price": "0.00",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
-   },
-   "organizer": [
-    {
-     "@type": "Organization",
-     "name": "1 DAY CHOR",
-     "url": "https://rausgegangen.de/organizations/1-day-chor/"
-    },
-    {
-     "@type": "Organization",
-     "name": "Rausgegangen Events",
-     "url": "https://rausgegangen.de/organizations/rausgegangen-events/"
-    }
-   ],
-   "startDate": "2026-12-13T10:30+0100"
-  }
- },
  "https://rausgegangen.de/events/a-berlin-drag-queens-christmas-show-1/": {
-  "fetched": "2026-12-05T02:57:04+01:00",
+  "fetched": "2026-12-05T11:56:35+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -87,8 +26,15 @@
     "@type": "AggregateOffer",
     "highPrice": "31.34",
     "lowPrice": "16.50",
-    "offerCount": 9,
+    "offerCount": 10,
     "offers": [
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "🔥 Lastestest Balkon",
+      "price": "30.00",
+      "priceCurrency": "EUR"
+     },
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
@@ -179,7 +125,7 @@
   "tickets_ok": true
  },
  "https://rausgegangen.de/events/berlinale-spotlight-forum-chronos-fluss-der-zeit-0/": {
-  "fetched": "2026-12-05T02:57:04+01:00",
+  "fetched": "2026-12-05T11:56:35+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -216,16 +162,16 @@
    "startDate": "2026-12-09T18:00+0100"
   }
  },
- "https://rausgegangen.de/events/cheiland-der-christmas-planner-1/": {
-  "fetched": "2026-12-05T02:57:04+01:00",
+ "https://rausgegangen.de/events/bike-routes-2/": {
+  "fetched": "2026-12-05T11:56:35+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Und schon wieder steht Weihnachten vor der Tür. Und schon wieder lauern uns die gefürchteten Weihnachtsfeiern auf. Ja, da sollten wir aufpassen, denn so manch einer hat beim Schrottwichteln seinen Ehepartner gewonnen.Wie viele Punkte würden Sie Ihren Weihnachtsfeiern auf einer Skala von 1-10 geben und warum sind es nur 3?Schade eigentlich. Aber geht es nicht besser? Lustiger? Origineller? Doch, es geht. Er ist gekommen, um uns die Freude an der Verwandtschaft zurückzubringen: C.Heiland.Er gibt sich uns ganz und gar hin. Mit Haut, Haaren und Omnichord. Diesem seltsamen japanischen Kult-Instrument ohne Saiten und Tasten. Der Heiland kommt, spricht, singt und überschüttet uns mit Liebe und Humor. Und ja, manchmal tanzt er sogar.Der Weg zu Ihrer persönlichen Heiland-Erscheinung ist nah. Banal oder besinnlich – lassen Sie sich vom ganzen Weihnachtswahnsinn erlösen und haben einfach einen richtig guten Abend! Der vielfach mit Preisen ausgezeichnete C.Heiland wird auf die Bühne hinabsteigen, um auch Ihr Fest mit frecher Comedy und anarchischem Musikkabarett zu retten.Ein Abend, scharf wie Pfefferkuchen und süß wie Zimtsternchen. So macht Weihnachten wieder Spaß. Und wenn Sie ganz lieb waren, gibt’s zuhause vielleicht sogar Geschenke und mindestens 8 Punkte.",
-   "endDate": "2026-12-09T05:00+0100",
+   "description": "Gerade noch im Vorprogramm von Bleachers, jetzt steht Bike Routes mit eigener Show da. Der Songwriter aus New Jersey mischt Indie Rock mit Emo und Pop Punk, nah dran an Angst und Herzschmerz 🎟️",
+   "endDate": "2027-02-24T23:45+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/nvsFTuCSnKjiXnnZsDpP_c-ceiland-christmas-foto-olli-haas-original.jpg"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/frMb7uYjShSogHPSPejh_brfb-cover.png"
    ],
    "location": {
     "@type": "Place",
@@ -233,24 +179,33 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10961",
-     "streetAddress": "Mehringdamm 34"
+     "postalCode": "10777",
+     "streetAddress": "Nollendorfplatz 5"
     },
-    "name": "BKA Theater"
+    "name": "Mikropol"
    },
-   "name": "C.Heiland: Der C.Hristmas Planner",
+   "name": "Bike Routes",
    "offers": {
     "@type": "Offer",
-    "price": "25.00",
+    "price": "30.00",
     "priceCurrency": "EUR",
-    "url": "https://bka-theater-webshop.comfortticket.de/de/veranstaltung/0d60aa6d-479d-4320-8251-af131be95f9c/4782",
-    "validFrom": "2026-12-08T20:00+0100"
+    "url": "https://link.dice.fm/A5ed36a9c3b2",
+    "validFrom": "2027-02-24T20:00+0100"
    },
-   "startDate": "2026-12-08T20:00+0100"
+   "organizer": {
+    "@type": "Organization",
+    "name": "Z|ART Agency",
+    "url": "https://rausgegangen.de/organizations/zart-agency-gmbh/"
+   },
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "Bike Routes"
+   },
+   "startDate": "2027-02-24T20:00+0100"
   }
  },
  "https://rausgegangen.de/events/drag-bingo-bademeister-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-05T02:57:04+01:00",
+  "fetched": "2026-12-05T11:56:35+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -297,7 +252,7 @@
   "seen": "2026-10-27T20:46:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-0/": {
-  "fetched": "2026-12-05T02:57:04+01:00",
+  "fetched": "2026-12-05T11:56:35+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -335,7 +290,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-05T02:57:04+01:00",
+  "fetched": "2026-12-05T11:56:35+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -373,7 +328,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-05T02:57:04+01:00",
+  "fetched": "2026-12-05T11:56:35+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -411,7 +366,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-05T02:57:04+01:00",
+  "fetched": "2026-12-05T11:56:35+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -449,7 +404,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-24/": {
-  "fetched": "2026-12-05T02:57:04+01:00",
+  "fetched": "2026-12-05T11:56:35+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -496,7 +451,7 @@
   "seen": "2026-11-15T18:52:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-0/": {
-  "fetched": "2026-12-05T02:57:04+01:00",
+  "fetched": "2026-12-05T11:56:35+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -534,7 +489,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-05T02:57:04+01:00",
+  "fetched": "2026-12-05T11:56:35+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -572,7 +527,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-05T02:57:04+01:00",
+  "fetched": "2026-12-05T11:56:35+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -610,7 +565,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-05T02:57:04+01:00",
+  "fetched": "2026-12-05T11:56:35+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -648,7 +603,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-4/": {
-  "fetched": "2026-12-05T02:57:04+01:00",
+  "fetched": "2026-12-05T11:56:35+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -686,7 +641,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-5/": {
-  "fetched": "2026-12-05T02:57:04+01:00",
+  "fetched": "2026-12-05T11:56:35+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -724,7 +679,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-brunch-christmas-edition-sponsored-by-fritz-kola-0/": {
-  "fetched": "2026-12-05T02:57:04+01:00",
+  "fetched": "2026-12-05T11:56:35+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -775,7 +730,7 @@
   "seen": "2026-10-27T20:46:24+01:00"
  },
  "https://rausgegangen.de/events/duct-tape-11/": {
-  "fetched": "2026-12-05T02:57:04+01:00",
+  "fetched": "2026-12-05T11:56:35+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -814,8 +769,131 @@
   "tickets": "duct-tape-11",
   "tickets_ok": false
  },
+ "https://rausgegangen.de/events/ezra-collective-10/": {
+  "fetched": "2026-12-05T11:56:35+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Ezra Collective verbindet Jazz mit Afrobeat und Hip-Hop und erzählt mit ihrem neuen Album die Geschichte der schwarzen Diaspora aus drei Perspektiven. Ihre Musik fühlt sich an wie ein mitreißendes Gespräch zwischen Kontinenten und Generationen – Hoffnung klingt hier wie ein Versprechen 👀",
+   "endDate": "2027-02-14T05:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/m754THj7QeuoRL25IafH_ezracollectivesergio-pontieralbum-anc-lead.jpg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10965",
+     "streetAddress": "Columbiadamm 13-21"
+    },
+    "name": "Columbiahalle"
+   },
+   "name": "EZRA COLLECTIVE",
+   "offers": {
+    "@type": "Offer",
+    "availability": "https://schema.org/InStock",
+    "price": "46.35",
+    "priceCurrency": "EUR",
+    "url": "https://t.rausgegangen.de/tickets/ezra-collective-2",
+    "validFrom": "2026-07-10T11:00+0200"
+   },
+   "organizer": {
+    "@type": "Organization",
+    "name": "Greyzone Concerts",
+    "url": "https://rausgegangen.de/organizations/greyzone-concerts-ah-q3qn/"
+   },
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "Ezra Collective"
+   },
+   "startDate": "2027-02-13T20:00+0100"
+  }
+ },
+ "https://rausgegangen.de/events/geheimkonzert-berlin-24-by-rausgegangen-0/": {
+  "fetched": "2026-12-05T11:56:35+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Na Hallo! Es ist wieder so weit: Ein Abend voller Überraschung - denn wer auf der Bühne steht, bleibt bis zum ersten Ton geheim. Wir hatten schon Blond, Berq, Ennio, Futurebae, Jassin, Anais, Katha Pauer & viele mehr zu Gast – und das schon bevor sie die großen Bühnen der Nation gestürmt haben. Also entdecke die Stars von Morgen bei unseren Geheimkonzerten. 🪩",
+   "endDate": "2026-12-09T22:15+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/mO31iODjTCuFLVfQ493H_gk202516x9photoheadline-32-1.png"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin"
+    },
+    "name": "Secret location"
+   },
+   "name": "Geheimkonzert Berlin #24 by Rausgegangen",
+   "offers": {
+    "@type": "AggregateOffer",
+    "highPrice": "29.90",
+    "lowPrice": "24.50",
+    "offerCount": 5,
+    "offers": [
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "SCHNAPPER",
+      "price": "21.90",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "REGULAR",
+      "price": "25.90",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "4er FRIENDS BUNDLE",
+      "price": "23.90",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "LAST MINUTE",
+      "price": "27.90",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Mitgegangen",
+      "price": "3.80",
+      "priceCurrency": "EUR"
+     }
+    ],
+    "priceCurrency": "EUR"
+   },
+   "organizer": [
+    {
+     "@type": "Organization",
+     "name": "Rausgegangen Geheimkonzerte",
+     "url": "https://rausgegangen.de/organizations/rausgegangen-geheimkonzerte/"
+    },
+    {
+     "@type": "Organization",
+     "name": "Rausgegangen Geheimkonzerte Berlin",
+     "url": "https://rausgegangen.de/organizations/rausgegangen-geheimkonzerte-3/"
+    }
+   ],
+   "startDate": "2026-12-09T20:00+0100"
+  }
+ },
  "https://rausgegangen.de/events/house-of-pride-hop-berlin-the-main-party-of-berlin-pride-0/": {
-  "fetched": "2026-12-05T02:57:04+01:00",
+  "fetched": "2026-12-05T11:56:35+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -905,7 +983,7 @@
   "tickets_ok": true
  },
  "https://rausgegangen.de/events/jung-fesch-das-drag-fruhschoppen-im-wirtshaus-fesch-1/": {
-  "fetched": "2026-12-05T02:57:04+01:00",
+  "fetched": "2026-12-05T11:56:35+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -961,16 +1039,16 @@
   "tickets": "jung-fesch-das-drag-fruhschoppen-im-wirtshaus-fesch-1",
   "tickets_ok": true
  },
- "https://rausgegangen.de/events/kafvka-widerstand-tour-202728-0/": {
-  "fetched": "2026-12-05T02:57:04+01:00",
+ "https://rausgegangen.de/events/konferenz-zur-internationalen-meerespolitik-0/": {
+  "fetched": "2026-12-05T11:56:35+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Wut vorne, Hoffnung dahinter: KAFVKA gehen mit ihrem neuen Album Widerstand auf Tour und sagen ziemlich klar, worum es ihnen geht. Zwischen verzerrten Gitarren und Haltung wird das eher ein gemeinsamer Aufschlag als bloß ein Konzert ✊",
-   "endDate": "2027-05-06T22:00+0200",
+   "description": "Die internationale Meerespolitik ist derzeit von zwei sehr gegensätzlichen Dynamiken geprägt. Auf der einen Seite haben sich in den letzten Jahren die Anstrengungen intensiviert den Meeresschutz im Rahmen multilateraler Prozesse auf UN-Ebene auszuweiten. In desem Kontext hat auch die entwicklungspolitische Dimension der Meerespolitik an  Bedeutung gewonnen. Dies kann mit Blick auf das UN-Hochseeabkommen, die Weltmeereskonferenzen oder die Programme der Welternährungsorganisation zum Schutz der Kleinfischerei nachvollzogen werden. Schritte, die auf den vorangegangen Konferenzen immer wieder thematisiert worden sind.  Andererseits schwächen inzwischen eine ganze Reihe von sehr unterschiedlich gelagerten maritimen Konflikten diese multilateralen Ansätze. Dies reicht von den militärischen Auseinandersetzungen in der Straße von Hormus, über die Kontroversen um die Vergabe von Lizenzen zum Tiefseebergbau auf der Hohen See durch die US-Regierung bis hin zur Aufkündigung von Kooperationsprojekten in der Meeresforschung oder den anhaltenden Grenzstreitigkeiten im Südchinesischen Meer und der Arktis. Von verschiedener Seite wird inzwischen das internationale Seerecht selbst in Frage gestellt oder zumindest doch in seiner Durchsetzungsfähigkeit geschwächt.Dieses global präsente Spannungsverhältnis wird die diesjährige Konferenz betrachten und mögliche Zukunftsperspektiven der Meerespolitik erörtern. Dabei möchten wir die Auswirkungen dieser Dynamiken auf die Entwicklungszusammenarbeit und das Verhältnis von Umwelt von Entwicklung näher betrachten. Aus unserer Sicht sind es nach wie vor die Küstengemeinschaften im globalen Süden, die am stärksten abhängig sind von intakten Ozeanen und vom Fortbestand und einem Ausbau einer kooperativen, grenzüberschreitenden Meeresgovernance. In den Fokus soll deshalb gerückt werden, welche politischen Spielräume und Chancen für eine nachhaltige und gerechte Meerespolitik momentan bestehen, ohne dass in den letzten Jahren gemachte Fortschritte und sinnvolle Ansprüche aufgegeben werden müssen.  So stehen die Fragen im Raum: Welche zukunftsfähigen Ansätze sind gangbar in Zeiten einer Meerespolitk, die zunehmend von geostrategischen Konflikten, Ressourcenkonkurrenz und ökologischer Destabiliserung geprägt ist? Wie gelingt es die positiven Tendenzen der letzten Jahren trotz des aktuell spürbaren Gegenwinds in der internationalen Meerespolitik fortzuschreiben? Programm10:00 Uhr Einlass10:30 Uhr Begrüßung10:45 Uhr Keynotes und Panel 1: Die Herausforderungen für eine nachhaltige Meerespolitik in Zeiten geopolitischer Spannungen12:15 Uhr Mittagspause13:15 Uhr Panel 1:  Über die ökologische Destabilisierung der Ozeane und ihre Konsequenzen14:45 Uhr Kaffeepause15:15 Uhr Panel 3: Maritime Konflikte und ihre globalen Auswirkungen16:30 Uhr Abschluss der Konferenz Eine gemeinsame Veranstaltung von fair oceans, Forum Umwelt und Entwicklung, Brot für die Welt und der Deutschen Gesellschaft für die Vereinten Nationen.  Die Veranstaltung wird gefördert durch ENGAGEMENT GLOBAL mit Mitteln des BMZ  ",
+   "endDate": "2026-12-11T16:30+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/d41f3e91959141d2b9a0d19cb4cd464d_kafvka_hh_27326_d_credit_janishinz2026-03-27-154.jpg"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/2bcc2567502044559cb44f2abb24b60c_die-zukunft-der-ozeane-und-meere-11-dezember-2026-10_00-16_30.png"
    ],
    "location": {
     "@type": "Place",
@@ -978,130 +1056,24 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10243",
-     "streetAddress": "Am Wriezener Bahnhof"
+     "postalCode": "10115",
+     "streetAddress": "Hannoversche Straße 5B"
     },
-    "name": "Kantine am Berghain Berlin"
+    "name": "Hotel Aquino"
    },
-   "name": "KAFVKA - WIDERSTAND TOUR 2027/28",
+   "name": "Konferenz zur Internationalen Meerespolitik",
    "offers": {
     "@type": "Offer",
-    "price": "34.50",
+    "price": "0.00",
     "priceCurrency": "EUR",
-    "url": "https://shop.kafvka.de/tickets",
-    "validFrom": "2027-05-06T19:00+0200"
+    "url": "https://fair-oceans.info/anmeldung/",
+    "validFrom": "2026-12-11T10:00+0100"
    },
-   "organizer": {
-    "@type": "Organization",
-    "name": "Kiki's kleiner Tourneeservice",
-    "url": "https://rausgegangen.de/organizations/kikis-kleiner-tourneeservice/"
-   },
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "KAFVKA"
-   },
-   "startDate": "2027-05-06T19:00+0200"
-  }
- },
- "https://rausgegangen.de/events/liyos-first-headliner-show-1/": {
-  "fetched": "2026-12-05T02:57:04+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Erste eigene Headliner Show, und LIYO bringt sie genau zum EP Release auf die Bühne. Zwischen Ex Ärger und Systemkritik dürfte das eher ein Abend zum Mitschreien als zum höflichen Nicken werden ⚡",
-   "endDate": "2027-02-20T05:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/2a1078d0064a48a09f243860f828f319_liyo-quer_jola-wittekopf.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10999",
-     "streetAddress": "Skalitzer Str. 134"
-    },
-    "name": "Monarch"
-   },
-   "name": "LIYO’S FIRST HEADLINER SHOW?????",
-   "offers": {
-    "@type": "Offer",
-    "availability": "https://schema.org/InStock",
-    "price": "26.04",
-    "priceCurrency": "EUR",
-    "url": "https://t.rausgegangen.de/tickets/liyos-first-headliner-show",
-    "validFrom": "2026-11-24T10:50+0100"
-   },
-   "organizer": [
-    {
-     "@type": "Organization",
-     "name": "eskapaden booking",
-     "url": "https://rausgegangen.de/organizations/page-for-team-eskapaden-booking-1/"
-    },
-    {
-     "@type": "Organization",
-     "name": "Marc Feldmann",
-     "url": "https://rausgegangen.de/organizations/marc-feldmann/"
-    },
-    {
-     "@type": "Organization",
-     "name": "Nur2 Productions GmbH",
-     "url": "https://rausgegangen.de/organizations/nur2-productions-gmbh/"
-    }
-   ],
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "LIYO"
-   },
-   "startDate": "2027-02-19T19:30+0100"
-  }
- },
- "https://rausgegangen.de/events/priya-ragu-8/": {
-  "fetched": "2026-12-05T02:57:04+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Madras kennt Priya Ragu seit ihrer Kindheit. Für ihr drittes Album kehrte sie in die heute Chennai genannte Stadt zurück und nahm dort auf. Die Songs kannst Du live hören 👀",
-   "endDate": "2027-04-10T23:45+0200",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/d7e5099de4d54b8882d13ce54267cef5_bildschirmfoto-2026-11-19-um-113014.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10829",
-     "streetAddress": "Kolonnenstraße 27"
-    },
-    "name": "Baketown"
-   },
-   "name": "Priya Ragu",
-   "offers": {
-    "@type": "Offer",
-    "price": "30.00",
-    "priceCurrency": "EUR",
-    "url": "https://dice.fm/event/693n83-priya-ragu-10th-apr-baketown-berlin-tickets?lng=de",
-    "validFrom": "2027-04-10T20:00+0200"
-   },
-   "organizer": {
-    "@type": "Organization",
-    "name": "Z|ART Agency",
-    "url": "https://rausgegangen.de/organizations/zart-agency-gmbh/"
-   },
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "Priya Ragu"
-   },
-   "startDate": "2027-04-10T20:00+0200"
+   "startDate": "2026-12-11T10:00+0100"
   }
  },
  "https://rausgegangen.de/events/sleigh-queens-a-very-christmas-drag-show-0/": {
-  "fetched": "2026-12-05T02:57:04+01:00",
+  "fetched": "2026-12-05T11:56:35+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -1139,8 +1111,46 @@
   },
   "seen": "2026-11-15T18:52:24+01:00"
  },
+ "https://rausgegangen.de/events/sly5thave-1/": {
+  "fetched": "2026-12-05T11:56:35+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Bei Sly5thAve hängen Hip Hop Produktionen neben Jazz Improvisation und Orchester ziemlich mühelos aneinander. Auf Liberation hat er zum ersten Mal alle Arrangements selbst geschrieben, das sagt schon viel über den Anspruch 👀",
+   "endDate": "2026-12-14T05:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/MCS7Jy2nQCaYWDXSJOTg_dmz6349loresonline.jpg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10963",
+     "streetAddress": "Obentrautstr. 19-21"
+    },
+    "name": "Gretchen"
+   },
+   "name": "Sly5thAve",
+   "offers": {
+    "@type": "Offer",
+    "availability": "https://schema.org/InStock",
+    "price": "27.90",
+    "priceCurrency": "EUR",
+    "url": "https://t.rausgegangen.de/tickets/sly5thave-1",
+    "validFrom": "2025-12-05T11:00+0100"
+   },
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "Sly5thAve"
+   },
+   "startDate": "2026-12-13T19:30+0100"
+  }
+ },
  "https://rausgegangen.de/events/soffie-how-to-be-a-millionaire-tour-2027-2/": {
-  "fetched": "2026-12-05T02:57:04+01:00",
+  "fetched": "2026-12-05T11:56:35+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -1181,16 +1191,16 @@
    "startDate": "2027-11-06T20:00+0100"
   }
  },
- "https://rausgegangen.de/events/weihnachtskonzert-der-kantorei-kreuzberg-0/": {
-  "fetched": "2026-12-05T02:57:04+01:00",
+ "https://rausgegangen.de/events/speed-dating-berlin-30-45-jahre-0/": {
+  "fetched": "2026-12-05T11:56:35+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Zwei festliche Höhepunkte der Barockmusik am 2. Advent: Johann Sebastian Bachs Magnificat in D-Dur BWV 243 und Antonio Vivaldis Gloria in D-Dur RV 589. Jubelnde Trompeten, strahlende Chöre und große Festmusik, wie sie zur Weihnachtszeit nicht glanzvoller klingen kann.Die Kantorei Kreuzberg unter der Leitung von Christoph Ostendorf lädt ein, den Advent mit zwei der schönsten geistlichen Werke des Barock zu feiern. Ein Konzertabend voller Licht, Festlichkeit und Vorfreude.",
-   "endDate": "2026-12-06T19:00+0100",
+   "description": "Swipen fällt aus, stattdessen sitzt Du alle paar Minuten schon dem nächsten Menschen gegenüber. Für die Gespräche gibt es kleine Anstöße, danach bleibt noch Zeit fürs Weiterreden 🙂",
+   "endDate": "2026-12-08T23:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/bc836e29676a48d4acc26f9b4d8c8674_weihnachtskonzert_kantorei_kreuzberg_1920x1080.jpg"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/YHsOcABSsCHTKph7xjgw_speeddating260806templatebannerapp-1-1.png"
    ],
    "location": {
     "@type": "Place",
@@ -1198,20 +1208,48 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10997",
-     "streetAddress": "Lausitzer Platz 8a"
+     "postalCode": "10625",
+     "streetAddress": "Kantstraße 127"
     },
-    "name": "Emmaus-Kirche"
+    "name": "Dufte Berlin"
    },
-   "name": "Weihnachtskonzert der Kantorei Kreuzberg",
+   "name": "SPEED DATING Berlin | 30 - 45 Jahre | by Rausgegangen",
    "offers": {
-    "@type": "Offer",
-    "price": "12.00",
-    "priceCurrency": "EUR",
-    "url": "https://eventfrog.de/de/p/konzerte/chor/weihnachtskonzert-kantorei-kreuzberg-berlin-7515360443612842942.html",
-    "validFrom": "2026-12-06T18:00+0100"
+    "@type": "AggregateOffer",
+    "highPrice": null,
+    "lowPrice": null,
+    "offerCount": 2,
+    "offers": [
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Ticket | Ich bin ein Mann",
+      "price": "24.90",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Ticket | Ich bin eine Frau",
+      "price": "24.90",
+      "priceCurrency": "EUR"
+     }
+    ],
+    "priceCurrency": "EUR"
    },
-   "startDate": "2026-12-06T18:00+0100"
+   "organizer": [
+    {
+     "@type": "Organization",
+     "name": "Rausgegangen Events",
+     "url": "https://rausgegangen.de/organizations/rausgegangen-events/"
+    },
+    {
+     "@type": "Organization",
+     "name": "Speed Dating by Rausgegangen",
+     "url": "https://rausgegangen.de/organizations/speed-dating-by-rausgegangen/"
+    }
+   ],
+   "startDate": "2026-12-08T19:30+0100"
   }
  }
 }

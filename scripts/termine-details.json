@@ -1,14 +1,14 @@
 {
- "https://rausgegangen.de/events/bike-routes-2/": {
-  "fetched": "2026-12-06T20:24:44+01:00",
+ "https://rausgegangen.de/events/berlinale-spotlight-forum-chronos-fluss-der-zeit-0/": {
+  "fetched": "2026-12-07T02:57:36+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Gerade noch im Vorprogramm von Bleachers, jetzt steht Bike Routes mit eigener Show da. Der Songwriter aus New Jersey mischt Indie Rock mit Emo und Pop Punk, nah dran an Angst und Herzschmerz 🎟️",
-   "endDate": "2027-02-24T23:45+0100",
+   "description": "„Sarmatische Zeit“ heißt der Gedichtband von Johannes Bobrowski, der für Volker Koepp zum poetischen wie persönlichen Leitmotiv für diese bildstarke wie weitläufige Sondierung einer Region zwischen Ostsee und Schwarzem Meer, entlang der Ströme Memel, Dnister und Pruth wird. Herkunfts-, Sehnsuchts- und Tatort zugleich: Sammelbecken unterschiedlicher Kulturen und Zugehörigkeiten, über ein halbes Jahrhundert Bezugs- und Fluchtpunkt im Schaffen des großen Chronisten sowie Schauplatz wiederkehrender Grausamkeit und Vernichtung. Die Rückkehr zum eigenen Werk mit neuen und alten Weggefährtinnen und Weggefährten wird zur gleichzeitigen Rückschau und Reaktualisierung.Wie durch Delta-Arme entstehen Verbindungen zur deutschen Geschichte und zum gesamteuropäischen Kontext, zwischen Vergangenheit und Gegenwart. Und für einen langen Augenblick scheint in diesem Fluss die Zeit erschreckend stillzustehen, denn spätestens seit Beginn des russischen Angriffskriegs auf die Ukraine 2022 ist das Echo der dieser Region eingeschriebenen Gewalterfahrung nicht mehr zu überhören. Was seinen Ursprung in Gedichten über das Memelland nimmt, entwickelt sich zu einer epochalen Kontemplation über den Menschen in Zeit und Raum.  Volker KoeppGeboren 1944 in Stettin, aufgewachsen in Berlin. Nach einer Ausbildung zum Maschinenschlosser studierte Volker Koepp an der TU Dresden, anschließend an der Deutschen Hochschule für Filmkunst in Babelsberg. Von 1970 bis 1991 war er als Regisseur am DEFA-Studio für Dokumentarfilm beschäftigt. Seither ist er als freier Regisseur, Autor, Produzent sowie in der Lehre tätig. Volker Koepp war mehrfach im Berlinale Forum zu Gast. Neben diversen Auszeichnungen für sein filmisches Werk erhielt er 2014 das Bundesverdienstkreuz 1. Klasse und wurde 2021 Ehrenmitglied der Deutschen Filmakademie.PROGRAMM Begrüßung Dr. Roland Borchers, Direktor, Dokumentationszentrum Flucht, Vertreibung, Versöhnung (Berlin)FilmvorführungChronos – Fluss der ZeitVon: Volker Koepp, Regie, BuchLand: Deutschland 2026Sprache: Deutsch, Ukrainisch, Litauisch, Belarussisch, Russisch, Rumänisch (mit deutschen Untertiteln)Dauer: 200 MinutenFilmgesprächVolker Koepp, RegisseurModeration: Barbara Wurm, Leiterin Berlinale Forum (Berlin) WEITERE HINWEISEEinlass: 17.30 UhrSprache: DeutschEINTRITT FREI MIT ANMELDUNG Das Berlinale Spotlight: Panorama Dokumente, Forum & Generation ist eine Kooperation zwischen dem Dokumentationszentrum Flucht, Vertreibung, Versöhnung und dem European Film Market (EFM) der Internationalen Filmfestspiele Berlin.",
+   "endDate": "2026-12-09T22:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/frMb7uYjShSogHPSPejh_brfb-cover.png"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/wDCbAMuThyJFRzPkNbAz_chronospresse01.jpg"
    ],
    "location": {
     "@type": "Place",
@@ -16,99 +16,29 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10777",
-     "streetAddress": "Nollendorfplatz 5"
+     "postalCode": "10963",
+     "streetAddress": "Stresemannstraße 90"
     },
-    "name": "Mikropol"
+    "name": "Dokumentationszentrum Flucht, Vertreibung, Versöhnung"
    },
-   "name": "Bike Routes",
-   "offers": {
-    "@type": "Offer",
-    "price": "30.00",
-    "priceCurrency": "EUR",
-    "url": "https://link.dice.fm/A5ed36a9c3b2",
-    "validFrom": "2027-02-24T20:00+0100"
-   },
-   "organizer": {
-    "@type": "Organization",
-    "name": "Z|ART Agency",
-    "url": "https://rausgegangen.de/organizations/zart-agency-gmbh/"
-   },
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "Bike Routes"
-   },
-   "startDate": "2027-02-24T20:00+0100"
-  }
- },
- "https://rausgegangen.de/events/cheiland-der-christmas-planner-1/": {
-  "fetched": "2026-12-06T20:24:44+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Und schon wieder steht Weihnachten vor der Tür. Und schon wieder lauern uns die gefürchteten Weihnachtsfeiern auf. Ja, da sollten wir aufpassen, denn so manch einer hat beim Schrottwichteln seinen Ehepartner gewonnen.Wie viele Punkte würden Sie Ihren Weihnachtsfeiern auf einer Skala von 1-10 geben und warum sind es nur 3?Schade eigentlich. Aber geht es nicht besser? Lustiger? Origineller? Doch, es geht. Er ist gekommen, um uns die Freude an der Verwandtschaft zurückzubringen: C.Heiland.Er gibt sich uns ganz und gar hin. Mit Haut, Haaren und Omnichord. Diesem seltsamen japanischen Kult-Instrument ohne Saiten und Tasten. Der Heiland kommt, spricht, singt und überschüttet uns mit Liebe und Humor. Und ja, manchmal tanzt er sogar.Der Weg zu Ihrer persönlichen Heiland-Erscheinung ist nah. Banal oder besinnlich – lassen Sie sich vom ganzen Weihnachtswahnsinn erlösen und haben einfach einen richtig guten Abend! Der vielfach mit Preisen ausgezeichnete C.Heiland wird auf die Bühne hinabsteigen, um auch Ihr Fest mit frecher Comedy und anarchischem Musikkabarett zu retten.Ein Abend, scharf wie Pfefferkuchen und süß wie Zimtsternchen. So macht Weihnachten wieder Spaß. Und wenn Sie ganz lieb waren, gibt’s zuhause vielleicht sogar Geschenke und mindestens 8 Punkte.",
-   "endDate": "2026-12-09T05:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/nvsFTuCSnKjiXnnZsDpP_c-ceiland-christmas-foto-olli-haas-original.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10961",
-     "streetAddress": "Mehringdamm 34"
-    },
-    "name": "BKA Theater"
-   },
-   "name": "C.Heiland: Der C.Hristmas Planner",
-   "offers": {
-    "@type": "Offer",
-    "availability": "https://schema.org/InStock",
-    "price": "17.20",
-    "priceCurrency": "EUR",
-    "url": "https://bka-theater-webshop.comfortticket.de/de/veranstaltung/0d60aa6d-479d-4320-8251-af131be95f9c/4782",
-    "validFrom": "2026-12-05T14:06+0100"
-   },
-   "startDate": "2026-12-08T20:00+0100"
-  }
- },
- "https://rausgegangen.de/events/dein-moment-dein-wein-die-mosel-zu-gast-in-berlin-0/": {
-  "fetched": "2026-12-06T20:24:44+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Schieferboden und steile Hänge sind weit weg, im Glas landet trotzdem Mosel. In Berliner Weinläden und Restaurants kannst Du Rieslinge der Region probieren und Dich einmal quer durch diese Weingegend kosten 👩🏻‍🍳",
-   "endDate": "2026-12-20T00:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/leL5ZuVfRYiO3x90gloF_2.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": null,
-     "streetAddress": null
-    },
-    "name": "Berlin"
-   },
-   "name": "Dein Moment. Dein Wein: Die Mosel zu Gast in Berlin",
+   "name": "Berlinale Spotlight – Forum: Chronos – Fluss der Zeit",
    "offers": {
     "@type": "Offer",
     "price": "0.00",
     "priceCurrency": "EUR",
-    "validFrom": "2026-12-07T00:00+0100"
+    "url": "https://buchungen.flucht-vertreibung-versoehnung.de/de/tickets/112",
+    "validFrom": "2026-12-09T18:00+0100"
    },
-   "startDate": "2026-12-07T00:00+0100"
+   "organizer": {
+    "@type": "Organization",
+    "name": "Dokumentationszentrum Flucht, Vertreibung, Versöhnung",
+    "url": "https://rausgegangen.de/organizations/dokumentationszentrum-flucht-vertreibung-versohnung/"
+   },
+   "startDate": "2026-12-09T18:00+0100"
   }
  },
  "https://rausgegangen.de/events/drag-bingo-bademeister-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-06T20:24:44+01:00",
+  "fetched": "2026-12-07T02:57:36+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -155,7 +85,7 @@
   "seen": "2026-10-27T20:46:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-0/": {
-  "fetched": "2026-12-06T20:24:44+01:00",
+  "fetched": "2026-12-07T02:57:36+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -193,7 +123,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-06T20:24:44+01:00",
+  "fetched": "2026-12-07T02:57:36+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -231,7 +161,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-06T20:24:44+01:00",
+  "fetched": "2026-12-07T02:57:36+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -269,7 +199,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-06T20:24:44+01:00",
+  "fetched": "2026-12-07T02:57:36+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -307,7 +237,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-24/": {
-  "fetched": "2026-12-06T20:24:44+01:00",
+  "fetched": "2026-12-07T02:57:36+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -354,7 +284,7 @@
   "seen": "2026-11-15T18:52:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-0/": {
-  "fetched": "2026-12-06T20:24:44+01:00",
+  "fetched": "2026-12-07T02:57:36+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -392,7 +322,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-06T20:24:44+01:00",
+  "fetched": "2026-12-07T02:57:36+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -430,7 +360,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-06T20:24:44+01:00",
+  "fetched": "2026-12-07T02:57:36+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -468,7 +398,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-06T20:24:44+01:00",
+  "fetched": "2026-12-07T02:57:36+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -506,7 +436,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-4/": {
-  "fetched": "2026-12-06T20:24:44+01:00",
+  "fetched": "2026-12-07T02:57:36+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -544,7 +474,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-5/": {
-  "fetched": "2026-12-06T20:24:44+01:00",
+  "fetched": "2026-12-07T02:57:36+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -582,7 +512,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-brunch-christmas-edition-sponsored-by-fritz-kola-0/": {
-  "fetched": "2026-12-06T20:24:44+01:00",
+  "fetched": "2026-12-07T02:57:36+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -633,7 +563,7 @@
   "seen": "2026-10-27T20:46:24+01:00"
  },
  "https://rausgegangen.de/events/duct-tape-11/": {
-  "fetched": "2026-12-06T20:24:44+01:00",
+  "fetched": "2026-12-07T02:57:36+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -672,16 +602,16 @@
   "tickets": "duct-tape-11",
   "tickets_ok": false
  },
- "https://rausgegangen.de/events/erlebe-die-letzte-unreleased-show-des-jahres-mit-zugang-zur--0/": {
-  "fetched": "2026-12-06T20:24:44+01:00",
+ "https://rausgegangen.de/events/ezra-collective-10/": {
+  "fetched": "2026-12-07T02:57:36+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Sei dabei, wenn UNRELEASED zum Abschluss der Tour in seine Heimatstadt Berlin zurückkehrt. Sichere dir eins der 20 Late-Bird-Tickets: Du feierst Seite an Seite mit der Community und hörst unveröffentlichte Musik, die noch niemand kennt. In der privaten Mastercard x Unreleased Lounge stimmst du dich mit Drinks auf die Show ein und nimmst als Erinnerung eine Goodie Bag mit nach Hause. Exklusiv für Mastercard Karteninhaber: innen.Was ist priceless Sei bei der letzten unreleased Show des Jahres dabei und supporte gemeinsam mit der Community real Artists.Die HighlightsSichere dir 1 von nur 20 exklusiven Late-Bird-Tickets für das ausverkaufte Tourfinale in BerlinFeiere Seite an Seite mit der Crowd und werde Teil einer einzigartigen CommunityFreut dich auf ein Secret Line-up mit etablierten Acts und den spannendsten Newcomern. • Genieße exklusiven Zugang zurGenieße exklusiven Zugang zur privaten Mastercard Lounge inklusive free Drinks vor und während der ShowNimm eine besondere Goodie Bag als Erinnerung an den Abend mit nach Hause",
-   "endDate": "2026-12-09T23:30+0100",
+   "description": "Ezra Collective verbindet Jazz mit Afrobeat und Hip-Hop und erzählt mit ihrem neuen Album die Geschichte der schwarzen Diaspora aus drei Perspektiven. Ihre Musik fühlt sich an wie ein mitreißendes Gespräch zwischen Kontinenten und Generationen – Hoffnung klingt hier wie ein Versprechen 👀",
+   "endDate": "2027-02-14T05:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/99979c1213c34dc9acc92e10a767cf71_4f8a0249-1.jpg"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/m754THj7QeuoRL25IafH_ezracollectivesergio-pontieralbum-anc-lead.jpg"
    ],
    "location": {
     "@type": "Place",
@@ -689,24 +619,34 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10245",
-     "streetAddress": "Revaler Straße 99"
+     "postalCode": "10965",
+     "streetAddress": "Columbiadamm 13-21"
     },
-    "name": "Astra Kulturhaus"
+    "name": "Columbiahalle"
    },
-   "name": "Erlebe die letzte Unreleased Show des Jahres– mit Zugang zur privaten Lounge, Free Drinks und noch Secrets Acts.",
+   "name": "EZRA COLLECTIVE",
    "offers": {
     "@type": "Offer",
-    "price": "49.00",
+    "availability": "https://schema.org/InStock",
+    "price": "46.35",
     "priceCurrency": "EUR",
-    "url": "https://www.priceless.com/entertainment/product/244237/unreleased",
-    "validFrom": "2026-12-09T19:30+0100"
+    "url": "https://t.rausgegangen.de/tickets/ezra-collective-2",
+    "validFrom": "2026-07-10T11:00+0200"
    },
-   "startDate": "2026-12-09T19:30+0100"
+   "organizer": {
+    "@type": "Organization",
+    "name": "Greyzone Concerts",
+    "url": "https://rausgegangen.de/organizations/greyzone-concerts-ah-q3qn/"
+   },
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "Ezra Collective"
+   },
+   "startDate": "2027-02-13T20:00+0100"
   }
  },
  "https://rausgegangen.de/events/geheimkonzert-berlin-24-by-rausgegangen-0/": {
-  "fetched": "2026-12-06T20:24:44+01:00",
+  "fetched": "2026-12-07T02:57:36+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -786,7 +726,7 @@
   }
  },
  "https://rausgegangen.de/events/house-of-pride-hop-berlin-the-main-party-of-berlin-pride-0/": {
-  "fetched": "2026-12-06T20:24:44+01:00",
+  "fetched": "2026-12-07T02:57:36+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -875,8 +815,41 @@
   "tickets": "house-of-pride-hop-berlin-the-main-party-of-berlin-pride",
   "tickets_ok": true
  },
+ "https://rausgegangen.de/events/insomnia-silvester-party-0/": {
+  "fetched": "2026-12-07T02:57:36+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Die grosse INSOMNIA-Silvesterparty Open Club for hedonistic People Trance, Techno & Electro by DJs Monty, Epicx, Francee, DonDilone Midnight Surprise Show & Countdown BDSM-Katakomben - Whirlpool - Paar-Ebene NextGen Ticket (18-28 J.) & Sozial Ticket 20€ Bitte Tickets an der Abendkasse kaufen.  Wir Berliner feiern zwar das ganze Jahr über, aber der Jahreswechsel ist dann doch was ganz besonderes. Und besonders wild geht es natürlich zu, wenn die Hedonisten der Hauptstadt die Korken im INSOMNIA knallen lassen.  Wenn die Konfetti-Kanonen sprühen, der Champagner in Strömen fließt und Ihr kinky ins neue Jahr startet, dann wisst Ihr dass Ihr richtig seid auf der besten Silversterparty der Stadt.  Lasst Euch von uns verwöhnen und feiert mit uns und allen Freunden des INSOMNIA vom Silvesterabend bis tief in den Neujahrs- Morgen im bunten Laserlicht zu den Beats von den INSOMNIA-Resident-DJ's und einer einmaligen Show.  Aber auch für erotisch-sinnliche Momente wird Zeit sein - auf der Empore oder in einem der zahlreichen Spielräume, denn Euch werden natürlich auch heute die neuen Räumlichkeiten im Basement zur Verfügung stehen.  Damit die Party um Mitternacht so richtig in Fahrt ist, starten wir schon ab 20 Uhr!",
+   "endDate": "2027-01-01T05:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/sCxNTKeTtQuFsmgkGog5_insomniasilvesterrausgegangen1920x1080final.jpg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "12099",
+     "streetAddress": "Alt-Tempelhof 17-19"
+    },
+    "name": "Insomnia Club Berlin"
+   },
+   "name": "INSOMNIA Silvester Party",
+   "offers": {
+    "@type": "Offer",
+    "price": "30.00",
+    "priceCurrency": "EUR",
+    "url": "https://www.insomnia-berlin.de/partys_party-detail.html?id=5125",
+    "validFrom": "2026-12-31T20:00+0100"
+   },
+   "startDate": "2026-12-31T20:00+0100"
+  }
+ },
  "https://rausgegangen.de/events/jung-fesch-das-drag-fruhschoppen-im-wirtshaus-fesch-1/": {
-  "fetched": "2026-12-06T20:24:44+01:00",
+  "fetched": "2026-12-07T02:57:36+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -932,13 +905,13 @@
   "tickets": "jung-fesch-das-drag-fruhschoppen-im-wirtshaus-fesch-1",
   "tickets_ok": true
  },
- "https://rausgegangen.de/events/kafvka-widerstand-tour-202728-0/": {
-  "fetched": "2026-12-06T20:24:44+01:00",
+ "https://rausgegangen.de/events/kafvka-widerstand-tour-202728-15/": {
+  "fetched": "2026-12-07T02:57:36+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
    "description": "Wut vorne, Hoffnung dahinter: KAFVKA gehen mit ihrem neuen Album Widerstand auf Tour und sagen ziemlich klar, worum es ihnen geht. Zwischen verzerrten Gitarren und Haltung wird das eher ein gemeinsamer Aufschlag als bloß ein Konzert ✊",
-   "endDate": "2027-05-06T22:00+0200",
+   "endDate": "2028-03-11T22:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
     "https://s3.eu-central-1.amazonaws.com/rausgegangen/d41f3e91959141d2b9a0d19cb4cd464d_kafvka_hh_27326_d_credit_janishinz2026-03-27-154.jpg"
@@ -949,18 +922,18 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10243",
-     "streetAddress": "Am Wriezener Bahnhof"
+     "postalCode": "10967",
+     "streetAddress": "Hasenheide 107"
     },
-    "name": "Kantine am Berghain Berlin"
+    "name": "Huxleys Neue Welt"
    },
    "name": "KAFVKA - WIDERSTAND TOUR 2027/28",
    "offers": {
     "@type": "Offer",
-    "price": "34.50",
+    "price": 0,
     "priceCurrency": "EUR",
     "url": "https://shop.kafvka.de/tickets",
-    "validFrom": "2027-05-06T19:00+0200"
+    "validFrom": "2028-03-11T19:00+0100"
    },
    "organizer": {
     "@type": "Organization",
@@ -971,19 +944,19 @@
     "@type": "PerformingGroup",
     "name": "KAFVKA"
    },
-   "startDate": "2027-05-06T19:00+0200"
+   "startDate": "2028-03-11T19:00+0100"
   }
  },
- "https://rausgegangen.de/events/millennial-mixtape-1/": {
-  "fetched": "2026-12-06T20:24:44+01:00",
+ "https://rausgegangen.de/events/nep-82/": {
+  "fetched": "2026-12-07T02:57:36+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Das Revival der Nullerjahre auf 3 Floors! Mainfloor: Danny D (Millennial Pop-Mix)Loungefloor: DJ Danetic (00er R'n'B HipHop)  Salon: Sony Straight  (2000s TECHNO CLASSICS) Wir bringen SexyBack! Am Samstag, den 12. Dezember, verwandelt sich unser kleiner Wohlfühlclub in das Epizentrum für pure Nullerjahre-Nostalgie. Mit dem „Millennial Mixtape“ feiern wir den Sound und das Lebensgefühl eines unvergesslich unbeschwerten Jahrzehnts.Drei Floors – Drei Welten Egal, welche Musikrichtung eure Jugend geprägt hat – auf dem „Millennial Mixtape“ finden alle ihre ganz persönlichen absoluten 00er Banger:• Mainflloor: Die Pop-Explosion mit 'diefeder'! – Hier regieren die Königinnen und Könige der Nullerjahre. Tanzt zu Britney Spears, den No Angels, Justin Timberlake, Shakira und der besten Kylie ever.• Radaufloor: \"LDJ Danetic\" und sein Hip-Hop & R&B Mix – Hey Ya, willkommen In da Club! Fette Bässe und smoother Groove. Freut euch auf die Tracks von Eminem, 50 Cent, Beyoncé, Nelly und Usher.• Salon: Hier knallt s heute richtig mit 2000s TECHNO CLASSICSDie unvergesslichen 2000der Techno Hits sorgen mit der Songauswahl von Sony Straight für fette Bässe gepaart mit purer Eskalation auf dem Mainfloor! Zurück in das Techno Jahrzehnt was in Berlin Geschichte geschrieben hat.WE DON’T STOP. WE RAVE Die Hardfacts:• Event: Millennial Mixtape – Das Revival der Nullerjahre auf 3 Floors!• Wann: Samstag, 12. Dezember 2026, ab 21:00 Uhr• Wo: Frannz Club (in der Kulturbrauerei), Schönhauser Allee 36, 10435 Berlin• Eintritt: Early Bird für 8,00 Euro (nur von 21:00 bis 22:00 Uhr und nur an der Abendkasse), danach regulär 12,00 Euro an der Abendkasse. Sichert euch euren Platz auf der Tanzfläche und spult mit uns das Mixtape eurer Jugend zurück!",
-   "endDate": "2026-12-13T05:00+0100",
+   "description": "Ihre Heimatstadt Daytona in Florida beschäftigt Nep bis heute, auch in ihren Songs. Auf ihrem Debütalbum Noelle verbindet sie Indie Pop mit Folk und Country, nun kannst Du sie live hören 🎟️",
+   "endDate": "2027-05-18T23:45+0200",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/2a6ad22c17e04925ae1957077738f3c8_millennial-mixtape-im-dez.jpg"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/e3444b799363403d82903df0e803ed59_bildschirmfoto-2026-11-16-um-162514.png"
    ],
    "location": {
     "@type": "Place",
@@ -991,32 +964,32 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10435",
-     "streetAddress": "Schönhauser Allee 36"
+     "postalCode": "10245",
+     "streetAddress": "Revaler Strasse 99"
     },
-    "name": "frannz club berlin"
+    "name": "Badehaus Berlin"
    },
-   "name": "Millennial Mixtape",
+   "name": "Nep",
    "offers": {
     "@type": "Offer",
-    "price": "10.00",
+    "price": "25.00",
     "priceCurrency": "EUR",
-    "url": "https://shop.copilot.events/frannz/events/7b46d993-62fd-4c98-8fab-041d149dc71a",
-    "validFrom": "2026-12-12T21:00+0100"
+    "url": "https://link.dice.fm/u75fb6840652",
+    "validFrom": "2027-05-18T19:00+0200"
    },
-   "startDate": "2026-12-12T21:00+0100"
+   "startDate": "2027-05-18T19:00+0200"
   }
  },
- "https://rausgegangen.de/events/one-night-jam-open-choir-6/": {
-  "fetched": "2026-12-06T20:24:44+01:00",
+ "https://rausgegangen.de/events/off-the-rails-dahin-batzoo-0/": {
+  "fetched": "2026-12-07T02:57:36+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "You always wanted to sing in a choir? You can try it for one night! This is the One Night Jam where you can be part of an Open Choir, sing your heart out and feel the community but it‘s all without commitment! Come by if you you want to satisfy your singing needs, experience intimate moments harmonizing with strangers and try out sounds and dynamics just by using your singing voice. No audition, no judgement, no audience, only a fun experience you will leave full of endorphins! Gitte Wolffson is a singer and vocal coach from Berlin who wants to create a welcoming space where you can get it all! With a lot of passion she leads you through two hours of vocal music at every Jam for the ultimate choir experience. There will be planned and spontaneous music moments woven into an amazing evening.This is Berlins only choir jamming on the illuminated dancefloor of a nightclub! The One Night Jam takes place every first thursday of the month at Beate Uwe and welcomes everyone who likes to join!You don’t need to read sheet music because the choir lines will be taught in the moment and practised in sections. Every Jam there will be a focus song of which we are practicing 3-parts-harmonies together!We are a space where voices are not being classified by gender. You decide if you sing high, mid or low voice. So just bring yourself or take a friend and enjoy this offline event where we connect through creating music together. Book your ticket, come and sing!22€ VVK 27€ AK Start: 20:00hDoors: 19:30hDon’t be too late! The venue closes 20 minutes after the start and we can’t let you in afterwards due to the protection of the musical intimacy. Get your drinks at the bar, open also after the event!Zero tolerance for racism, sexism, anti-semitism, queerphobia, ableism or any other form of discrimination!",
-   "endDate": "2027-01-06T22:00+0100",
+   "description": "D.$ahin wuchs mit traditioneller türkischer Musik auf, BAT ZOO prägte die Plattensammlung seines Vaters. Bei Off the Rails hörst Du beide mit ihren eigenen Songs live 🎟️",
+   "endDate": "2027-02-12T05:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/SpDwREeaTpeAZco3FfkN_a8f22044-346c-4994-bd49-e9950d758a27.jpeg"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/9f70ab42e7e4485f969027789f06fe0e_otr_dsahin-batzoo_horiz_fb.png"
    ],
    "location": {
     "@type": "Place",
@@ -1024,40 +997,148 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10179",
-     "streetAddress": "Schillingstr. 31"
+     "postalCode": "10245",
+     "streetAddress": "Revaler Strasse 99"
     },
-    "name": "Beate Uwe"
+    "name": "Badehaus Berlin"
    },
-   "name": "One Night Jam - Open Choir",
+   "name": "Off the Rails: D.$ahin & Bat Zoo",
+   "offers": {
+    "@type": "Offer",
+    "availability": "https://schema.org/InStock",
+    "price": "10.14",
+    "priceCurrency": "EUR",
+    "url": "https://t.rausgegangen.de/tickets/off-the-rails-dahin-batzoo",
+    "validFrom": "2026-11-09T11:01+0100"
+   },
+   "organizer": {
+    "@type": "Organization",
+    "name": "Off the Rails",
+    "url": "https://rausgegangen.de/organizations/off-the-rails/"
+   },
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "D.$ahin"
+   },
+   "startDate": "2027-02-11T19:00+0100"
+  }
+ },
+ "https://rausgegangen.de/events/open-air-in-berlin-0/": {
+  "fetched": "2026-12-07T02:57:36+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Kopfhörer auf, und plötzlich ist ein Konzert auch das, was zwischen Dir und den Songs passiert. LIN spielt das Open Air als Silent Show über kabellose Hörer, mit Soli und ermäßigten Tickets statt starrer Preisschilder 🎟️",
+   "endDate": "2027-05-29T23:00+0200",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/BdY1OERbSV9fsSqiuPid_creditstimovogt.jpeg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10245",
+     "streetAddress": "Markgrafendamm"
+    },
+    "name": "Lebendige Stadtgärtnerei"
+   },
+   "name": "LIN Open-Air in Berlin",
    "offers": {
     "@type": "AggregateOffer",
-    "highPrice": "23.92",
-    "lowPrice": "18.62",
-    "offerCount": 2,
+    "highPrice": "34.52",
+    "lowPrice": "19.68",
+    "offerCount": 3,
     "offers": [
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
-      "name": "Early Bird",
-      "price": "18.62",
+      "name": "Normalpreis",
+      "price": "27.10",
       "priceCurrency": "EUR"
      },
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
-      "name": "Regulär",
-      "price": "23.92",
+      "name": "Soli-Preis",
+      "price": "34.52",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Ermäßigt",
+      "price": "19.68",
       "priceCurrency": "EUR"
      }
     ],
     "priceCurrency": "EUR"
    },
-   "startDate": "2027-01-06T20:00+0100"
+   "organizer": {
+    "@type": "Organization",
+    "name": "Listenrecords",
+    "url": "https://rausgegangen.de/organizations/listenrecords-1/"
+   },
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "LIN"
+   },
+   "startDate": "2027-05-29T19:00+0200"
+  }
+ },
+ "https://rausgegangen.de/events/skyline-bling-silvester-auf-dem-klunkerkranich-2026-0/": {
+  "fetched": "2026-12-07T02:57:36+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "895 Stufen vor Mitternacht, dann stehst Du zwischen drei Floors und einmal komplett Feuerwerk rundherum. Tickets gibt es nur im Vorverkauf, also kein spontanes Hochlaufen in Glitzer 🪩",
+   "endDate": "2027-01-01T07:30+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/X003uvlQSUpFrX70kn6f_kk-nye26-rausgegangen.jpg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "12043",
+     "streetAddress": "Karl-Marx-Straße 66"
+    },
+    "name": "KLUNKERKRANICH"
+   },
+   "name": "SKYLINE BLING  * Silvester auf dem  Klunkerkranich 2026",
+   "offers": {
+    "@type": "AggregateOffer",
+    "highPrice": null,
+    "lowPrice": null,
+    "offerCount": 2,
+    "offers": [
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Phase 1",
+      "price": "48.30",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Phase 2",
+      "price": "53.60",
+      "priceCurrency": "EUR"
+     }
+    ],
+    "priceCurrency": "EUR"
+   },
+   "startDate": "2026-12-31T19:00+0100"
   }
  },
  "https://rausgegangen.de/events/sleigh-queens-a-very-christmas-drag-show-0/": {
-  "fetched": "2026-12-06T20:24:44+01:00",
+  "fetched": "2026-12-07T02:57:36+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -1095,16 +1176,16 @@
   },
   "seen": "2026-11-15T18:52:24+01:00"
  },
- "https://rausgegangen.de/events/soffie-how-to-be-a-millionaire-tour-2027-2/": {
-  "fetched": "2026-12-06T20:24:44+01:00",
+ "https://rausgegangen.de/events/social-reading-club-x-buchklub-fur-alle-ilona-hartmann-0/": {
+  "fetched": "2026-12-07T02:57:36+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Reich sein heißt bei SOFFIE offenbar nicht Konto, sondern ein voller Raum und Songs, die Leute zusammenziehen. Nach „Für immer Frühling“ kommt sie jetzt mit mehr politischer Kante zurück 🙂",
-   "endDate": "2027-11-06T23:00+0100",
+   "description": "Wir laden zu einem besonderen Social Reading Club ein. Zusammen mit dem Buchklub für alle. Ab 10:00 kann man kommen, um 17:30 lesen wir gemeinsam eine Stunde, ab 18:30 liest Ilona Hartmann aus ihrem Roman „Junk“ und nimmt Dich mit in diese Woche.",
+   "endDate": "2026-12-14T21:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/LnmT5KSSTaWurfaZu09v_dsc08631chiaranoemii.jpeg"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/17add07e3c404f65b69abccbff528c5c_social-reading-club.png"
    ],
    "location": {
     "@type": "Place",
@@ -1112,67 +1193,134 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10965",
-     "streetAddress": "Columbiadamm 9-11"
+     "postalCode": "10961",
+     "streetAddress": "Eva-Mamlok-Platz 1"
     },
-    "name": "Columbia Theater"
+    "name": "Amerika-Gedenkbibliothek"
    },
-   "name": "SOFFIE - \"How to be a Millionaire\" Tour 2027",
-   "offers": {
-    "@type": "Offer",
-    "price": "32.00",
-    "priceCurrency": "EUR",
-    "url": "https://tickets.eskapaden.net/produkte",
-    "validFrom": "2027-11-06T20:00+0100"
-   },
-   "organizer": {
-    "@type": "Organization",
-    "name": "eskapaden booking",
-    "url": "https://rausgegangen.de/organizations/page-for-team-eskapaden-booking-1/"
-   },
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "Soffie"
-   },
-   "startDate": "2027-11-06T20:00+0100"
-  }
- },
- "https://rausgegangen.de/events/wellnest-opening-event-berlin-mitte-0/": {
-  "fetched": "2026-12-06T20:24:44+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Erst legt DJ Filar auf, dann gehen die Türen auf für einen Blick in den neuen Private Spa Standort. Ein Opening, das Feiern und Abschalten ziemlich direkt nebeneinanderstellt 😌",
-   "endDate": "2026-12-12T17:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/78b5b70bce8b42c3aacb24f451e86055_3_2023_wellnest_interior_3869_master-1.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "13359",
-     "streetAddress": "Drontheimer Straße 36"
-    },
-    "name": "wellnest Berlin Mitte"
-   },
-   "name": "wellnest Opening Event Berlin-Mitte",
+   "name": "Social Reading Club x Buchklub für alle | Ilona Hartmann",
    "offers": {
     "@type": "Offer",
     "price": "0.00",
     "priceCurrency": "EUR",
-    "url": "https://wellnest.me/de/berlinmitte-coming",
-    "validFrom": "2026-12-12T12:00+0100"
+    "validFrom": "2026-12-14T10:00+0100"
    },
    "organizer": {
     "@type": "Organization",
-    "name": "wellnest - your own spa",
-    "url": "https://rausgegangen.de/organizations/wellnest/"
+    "name": "Social Reading Club",
+    "url": "https://rausgegangen.de/organizations/social-reading-club/"
    },
-   "startDate": "2026-12-12T12:00+0100"
+   "startDate": "2026-12-14T10:00+0100"
+  }
+ },
+ "https://rausgegangen.de/events/speed-dating-berlin-30-45-jahre-0/": {
+  "fetched": "2026-12-07T02:57:36+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Swipen fällt aus, stattdessen sitzt Du alle paar Minuten schon dem nächsten Menschen gegenüber. Für die Gespräche gibt es kleine Anstöße, danach bleibt noch Zeit fürs Weiterreden 🙂",
+   "endDate": "2026-12-08T23:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/YHsOcABSsCHTKph7xjgw_speeddating260806templatebannerapp-1-1.png"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10625",
+     "streetAddress": "Kantstraße 127"
+    },
+    "name": "Dufte Berlin"
+   },
+   "name": "SPEED DATING Berlin | 30 - 45 Jahre | by Rausgegangen",
+   "offers": {
+    "@type": "AggregateOffer",
+    "highPrice": null,
+    "lowPrice": null,
+    "offerCount": 2,
+    "offers": [
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Ticket | Ich bin ein Mann",
+      "price": "24.90",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Ticket | Ich bin eine Frau",
+      "price": "24.90",
+      "priceCurrency": "EUR"
+     }
+    ],
+    "priceCurrency": "EUR"
+   },
+   "organizer": [
+    {
+     "@type": "Organization",
+     "name": "Rausgegangen Events",
+     "url": "https://rausgegangen.de/organizations/rausgegangen-events/"
+    },
+    {
+     "@type": "Organization",
+     "name": "Speed Dating by Rausgegangen",
+     "url": "https://rausgegangen.de/organizations/speed-dating-by-rausgegangen/"
+    }
+   ],
+   "startDate": "2026-12-08T19:30+0100"
+  }
+ },
+ "https://rausgegangen.de/events/tati-comedy-tryout-stand-up-comedy-18/": {
+  "fetched": "2026-12-07T02:57:36+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Stand-Up Comedy Tryout / Open MicNeue Talente. Neue Jokes. Neue Energie – live & unfiltriert!TRYOUT ist die Bühne, auf der Comedy entsteht. Newcomer, Fortgeschrittene und spontane Mutige testen hier ihre brandneuen Jokes live vor Publikum. Nichts ist geplant, nichts ist perfekt – und genau das macht diesen Abend so einzigartig.Erlebe einen Abend voller Überraschungen, spontaner Momente und echter Stand-up-Comedy, bei der du manchmal der erste Mensch bist, der einen neuen Gag überhaupt zu hören bekommt.Was dich erwartet:Frische Comedy-Sets & brandneues MaterialAuthentische „Work in Progress“-AtmosphäreMutige Newcomer & überraschende ProfisHumor, der spontan entstehtEnergiegeladenes, ehrliches PublikumFür wen ist TRYOUT?Für alle, die Comedy lieben: Publikum, das über rohe, echte Comedy lachen möchte – und Performer, die mutig sind, Neues auszuprobieren.--Location--Welcome to Tati Goes Underground — Berlin’s intimate, alternative comedy club. Known for its cozy, candle-lit atmosphere and bohemian vibes, Tati is the kind of place where comedians and audiences come together like old friends... with strong opinions and stronger drinks.Metzer Str. 2 in Prenzlauer Berg is a two-minute walk from the U2 \"Senefelder Platz\" station. The bar offers the perfect atmosphere for a successful comedy evening. A cozy interior, friendly staff, and good drinks round out this special comedy event for you.",
+   "endDate": "2026-12-08T20:30+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/IUObRZ5jQgW7YMCD4a6c_tati-comedy-club-berliner-stand-up-nacht.png"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10405",
+     "streetAddress": "Metzer Straße 2"
+    },
+    "name": "Tati goes Underground"
+   },
+   "name": "Tati Comedy - Open Mic",
+   "offers": {
+    "@type": "AggregateOffer",
+    "highPrice": null,
+    "lowPrice": null,
+    "offerCount": 2,
+    "offers": [
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Regulär",
+      "price": "15.00",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "earlybird",
+      "price": "12.00",
+      "priceCurrency": "EUR"
+     }
+    ],
+    "priceCurrency": "EUR"
+   },
+   "startDate": "2026-12-08T19:00+0100"
   }
  }
 }

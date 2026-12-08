@@ -1,137 +1,6 @@
 {
- "https://rausgegangen.de/events/1-day-chor-berlin-0/": {
-  "fetched": "2026-12-07T12:48:11+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Ein Chor für einen Tag, ohne langes Commitment. Unter Leitung von Constantin Gold entsteht mit anderen ein Medley aus 5 bis 7 Songs, und am Ende wird das gemeinsam Erarbeitete professionell aufgenommen 🎤",
-   "endDate": "2026-12-13T16:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/4JYsZ4KKQ46DQVPPL7v9_design2026eventsonedaychorentwurf01.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "13088",
-     "streetAddress": "Berliner Allee 125"
-    },
-    "name": "PETER EDEL"
-   },
-   "name": "1 DAY CHOR Berlin",
-   "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": null,
-    "lowPrice": null,
-    "offerCount": 2,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "1 DAY CHOR | Ticket",
-      "price": "60.00",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "1 DAY CHOR | GL",
-      "price": "0.00",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
-   },
-   "organizer": [
-    {
-     "@type": "Organization",
-     "name": "1 DAY CHOR",
-     "url": "https://rausgegangen.de/organizations/1-day-chor/"
-    },
-    {
-     "@type": "Organization",
-     "name": "Rausgegangen Events",
-     "url": "https://rausgegangen.de/organizations/rausgegangen-events/"
-    }
-   ],
-   "startDate": "2026-12-13T10:30+0100"
-  }
- },
- "https://rausgegangen.de/events/b-i-n-g-o-aber-nicht-wie-bei-oma-bingo-nacht-in-schoneberg-0/": {
-  "fetched": "2026-12-07T12:48:11+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "B wie Bingo! Am 7. Dezember öffnen wir die Pforten für einen gemütlichen Bingoabend im Boardroom. Ein Los kostet 2 €, und wer sein Glück so richtig herausfordern will, spielt einfach mit mehreren Losen pro Runde. Auf euch warten tolle Überraschungen als Gewinne. Ab 19:30 Uhr rollen die ersten Kugeln aus der Bingomaschine – kommt also pünktlich und sichert euch eure Plätze am besten vorab. Ob allein, mit Freundinnen oder als kleine Truppe: Hier ist jeder willkommen. Wir freuen uns auf euch!Leckere Drinks und unsere Flammkuchen Spezialitäten warten auf euch 📍 Boardroom, Hohenstaufenstr. 69, Berlin-Schöneberg 🗓 Montag, 7. Dezember · ab 19 Uhr · Lose 2 €",
-   "endDate": "2026-12-07T22:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/7cf83b3e71ba4fd6a2cec9c1588ae274_1795445325619-5fgvjt.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10781",
-     "streetAddress": "Hohenstaufenstraße 69"
-    },
-    "name": "Boardroom - Dein Brettspielcafé"
-   },
-   "name": "B-I-N-G-O aber nicht wie bei Oma. Bingo-Nacht in Schöneberg 🪩",
-   "offers": {
-    "@type": "Offer",
-    "price": "0.00",
-    "priceCurrency": "EUR",
-    "validFrom": "2026-12-07T19:00+0100"
-   },
-   "startDate": "2026-12-07T19:00+0100"
-  }
- },
- "https://rausgegangen.de/events/berlinale-spotlight-forum-chronos-fluss-der-zeit-0/": {
-  "fetched": "2026-12-07T12:48:11+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "„Sarmatische Zeit“ heißt der Gedichtband von Johannes Bobrowski, der für Volker Koepp zum poetischen wie persönlichen Leitmotiv für diese bildstarke wie weitläufige Sondierung einer Region zwischen Ostsee und Schwarzem Meer, entlang der Ströme Memel, Dnister und Pruth wird. Herkunfts-, Sehnsuchts- und Tatort zugleich: Sammelbecken unterschiedlicher Kulturen und Zugehörigkeiten, über ein halbes Jahrhundert Bezugs- und Fluchtpunkt im Schaffen des großen Chronisten sowie Schauplatz wiederkehrender Grausamkeit und Vernichtung. Die Rückkehr zum eigenen Werk mit neuen und alten Weggefährtinnen und Weggefährten wird zur gleichzeitigen Rückschau und Reaktualisierung.Wie durch Delta-Arme entstehen Verbindungen zur deutschen Geschichte und zum gesamteuropäischen Kontext, zwischen Vergangenheit und Gegenwart. Und für einen langen Augenblick scheint in diesem Fluss die Zeit erschreckend stillzustehen, denn spätestens seit Beginn des russischen Angriffskriegs auf die Ukraine 2022 ist das Echo der dieser Region eingeschriebenen Gewalterfahrung nicht mehr zu überhören. Was seinen Ursprung in Gedichten über das Memelland nimmt, entwickelt sich zu einer epochalen Kontemplation über den Menschen in Zeit und Raum.  Volker KoeppGeboren 1944 in Stettin, aufgewachsen in Berlin. Nach einer Ausbildung zum Maschinenschlosser studierte Volker Koepp an der TU Dresden, anschließend an der Deutschen Hochschule für Filmkunst in Babelsberg. Von 1970 bis 1991 war er als Regisseur am DEFA-Studio für Dokumentarfilm beschäftigt. Seither ist er als freier Regisseur, Autor, Produzent sowie in der Lehre tätig. Volker Koepp war mehrfach im Berlinale Forum zu Gast. Neben diversen Auszeichnungen für sein filmisches Werk erhielt er 2014 das Bundesverdienstkreuz 1. Klasse und wurde 2021 Ehrenmitglied der Deutschen Filmakademie.PROGRAMM Begrüßung Dr. Roland Borchers, Direktor, Dokumentationszentrum Flucht, Vertreibung, Versöhnung (Berlin)FilmvorführungChronos – Fluss der ZeitVon: Volker Koepp, Regie, BuchLand: Deutschland 2026Sprache: Deutsch, Ukrainisch, Litauisch, Belarussisch, Russisch, Rumänisch (mit deutschen Untertiteln)Dauer: 200 MinutenFilmgesprächVolker Koepp, RegisseurModeration: Barbara Wurm, Leiterin Berlinale Forum (Berlin) WEITERE HINWEISEEinlass: 17.30 UhrSprache: DeutschEINTRITT FREI MIT ANMELDUNG Das Berlinale Spotlight: Panorama Dokumente, Forum & Generation ist eine Kooperation zwischen dem Dokumentationszentrum Flucht, Vertreibung, Versöhnung und dem European Film Market (EFM) der Internationalen Filmfestspiele Berlin.",
-   "endDate": "2026-12-09T22:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/wDCbAMuThyJFRzPkNbAz_chronospresse01.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10963",
-     "streetAddress": "Stresemannstraße 90"
-    },
-    "name": "Dokumentationszentrum Flucht, Vertreibung, Versöhnung"
-   },
-   "name": "Berlinale Spotlight – Forum: Chronos – Fluss der Zeit",
-   "offers": {
-    "@type": "Offer",
-    "price": "0.00",
-    "priceCurrency": "EUR",
-    "url": "https://buchungen.flucht-vertreibung-versoehnung.de/de/tickets/112",
-    "validFrom": "2026-12-09T18:00+0100"
-   },
-   "organizer": {
-    "@type": "Organization",
-    "name": "Dokumentationszentrum Flucht, Vertreibung, Versöhnung",
-    "url": "https://rausgegangen.de/organizations/dokumentationszentrum-flucht-vertreibung-versohnung/"
-   },
-   "startDate": "2026-12-09T18:00+0100"
-  }
- },
  "https://rausgegangen.de/events/drag-bingo-bademeister-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-07T12:48:11+01:00",
+  "fetched": "2026-12-08T03:21:23+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -178,7 +47,7 @@
   "seen": "2026-10-27T20:46:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-0/": {
-  "fetched": "2026-12-07T12:48:11+01:00",
+  "fetched": "2026-12-08T03:21:23+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -216,7 +85,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-07T12:48:11+01:00",
+  "fetched": "2026-12-08T03:21:23+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -254,7 +123,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-07T12:48:11+01:00",
+  "fetched": "2026-12-08T03:21:23+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -292,7 +161,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-07T12:48:11+01:00",
+  "fetched": "2026-12-08T03:21:23+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -330,7 +199,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-24/": {
-  "fetched": "2026-12-07T12:48:11+01:00",
+  "fetched": "2026-12-08T03:21:23+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -377,7 +246,7 @@
   "seen": "2026-11-15T18:52:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-0/": {
-  "fetched": "2026-12-07T12:48:11+01:00",
+  "fetched": "2026-12-08T03:21:23+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -415,7 +284,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-07T12:48:11+01:00",
+  "fetched": "2026-12-08T03:21:23+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -453,7 +322,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-07T12:48:11+01:00",
+  "fetched": "2026-12-08T03:21:23+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -491,7 +360,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-07T12:48:11+01:00",
+  "fetched": "2026-12-08T03:21:23+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -529,7 +398,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-4/": {
-  "fetched": "2026-12-07T12:48:11+01:00",
+  "fetched": "2026-12-08T03:21:23+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -567,7 +436,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-5/": {
-  "fetched": "2026-12-07T12:48:11+01:00",
+  "fetched": "2026-12-08T03:21:23+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -605,7 +474,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-brunch-christmas-edition-sponsored-by-fritz-kola-0/": {
-  "fetched": "2026-12-07T12:48:11+01:00",
+  "fetched": "2026-12-08T03:21:23+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -656,7 +525,7 @@
   "seen": "2026-10-27T20:46:24+01:00"
  },
  "https://rausgegangen.de/events/duct-tape-11/": {
-  "fetched": "2026-12-07T12:48:11+01:00",
+  "fetched": "2026-12-08T03:21:23+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -695,8 +564,88 @@
   "tickets": "duct-tape-11",
   "tickets_ok": false
  },
+ "https://rausgegangen.de/events/geheimkonzert-berlin-24-by-rausgegangen-0/": {
+  "fetched": "2026-12-08T03:21:23+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Na Hallo! Es ist wieder so weit: Ein Abend voller Überraschung - denn wer auf der Bühne steht, bleibt bis zum ersten Ton geheim. Wir hatten schon Blond, Berq, Ennio, Futurebae, Jassin, Anais, Katha Pauer & viele mehr zu Gast – und das schon bevor sie die großen Bühnen der Nation gestürmt haben. Also entdecke die Stars von Morgen bei unseren Geheimkonzerten. 🪩",
+   "endDate": "2026-12-09T22:15+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/mO31iODjTCuFLVfQ493H_gk202516x9photoheadline-32-1.png"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin"
+    },
+    "name": "Secret location"
+   },
+   "name": "Geheimkonzert Berlin #24 by Rausgegangen",
+   "offers": {
+    "@type": "AggregateOffer",
+    "highPrice": "29.90",
+    "lowPrice": "24.50",
+    "offerCount": 5,
+    "offers": [
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "SCHNAPPER",
+      "price": "21.90",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "REGULAR",
+      "price": "25.90",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "4er FRIENDS BUNDLE",
+      "price": "23.90",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "LAST MINUTE",
+      "price": "27.90",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Mitgegangen",
+      "price": "3.80",
+      "priceCurrency": "EUR"
+     }
+    ],
+    "priceCurrency": "EUR"
+   },
+   "organizer": [
+    {
+     "@type": "Organization",
+     "name": "Rausgegangen Geheimkonzerte",
+     "url": "https://rausgegangen.de/organizations/rausgegangen-geheimkonzerte/"
+    },
+    {
+     "@type": "Organization",
+     "name": "Rausgegangen Geheimkonzerte Berlin",
+     "url": "https://rausgegangen.de/organizations/rausgegangen-geheimkonzerte-3/"
+    }
+   ],
+   "startDate": "2026-12-09T20:00+0100"
+  }
+ },
  "https://rausgegangen.de/events/house-of-pride-hop-berlin-the-main-party-of-berlin-pride-0/": {
-  "fetched": "2026-12-07T12:48:11+01:00",
+  "fetched": "2026-12-08T03:21:23+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -786,7 +735,7 @@
   "tickets_ok": true
  },
  "https://rausgegangen.de/events/jung-fesch-das-drag-fruhschoppen-im-wirtshaus-fesch-1/": {
-  "fetched": "2026-12-07T12:48:11+01:00",
+  "fetched": "2026-12-08T03:21:23+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -842,16 +791,16 @@
   "tickets": "jung-fesch-das-drag-fruhschoppen-im-wirtshaus-fesch-1",
   "tickets_ok": true
  },
- "https://rausgegangen.de/events/nutcracker-by-berlin-ballet-company-8/": {
-  "fetched": "2026-12-07T12:48:11+01:00",
+ "https://rausgegangen.de/events/my-pleasure-3/": {
+  "fetched": "2026-12-08T03:21:23+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Im Babylon verschmilzt klassisches Ballett mit einem faszinierenden Film, der im Stil der 1920er Jahre erzählt wird. Tschaikowskys Nussknacker bekommt hier eine einzigartige Bühne, auf der Tänzer:innen aus der Leinwand treten und den Saal zu Maries zauberhaftem Traum machen 👀",
-   "endDate": "2027-01-02T19:30+0100",
+   "description": " Cheeky, revealing and empowering stories of female desireWritten and performed by Miss S.  Directed by Tracey GudwinWhat happens when an aspiring actress, ashamed of not being sexy enough, turns to a school for sex goddesses? How does a woman in menopause find her missing orgasm? And what would you do if a talking dildo landed on your doorstep? My Pleasure is a solo show combining reading and performance. It features four stories about women’s sexuality at different stages of life, told with humour and candour, alternating between the realistic and the fantastical. Doors open 19:30, show starts at 20:00",
+   "endDate": "2026-12-12T21:30+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/V17gUs9qSgmjPkCNoiay_2026berlin-ballet-companyhard-nutrausgegangennew-2.png"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/f622dfa2984e44e095bca80f981f1b30_075_my-pleasure_miss-s_6_3_26-ruthe-zuntz_online.jpg"
    ],
    "location": {
     "@type": "Place",
@@ -859,166 +808,29 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10178",
-     "streetAddress": "Rosa-Luxemburg-Straße 30"
+     "postalCode": "10823",
+     "streetAddress": "Belziger Straße 30"
     },
-    "name": "BABYLON"
+    "name": "Princesssofia"
    },
-   "name": "Nutcracker by Berlin Ballet Company - der Nussknacker im Kino Babylon",
-   "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": "59.00",
-    "lowPrice": "44.00",
-    "offerCount": 4,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Preiskategorie 1",
-      "price": "59.00",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Preiskategorie 2",
-      "price": "49.00",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Preiskategorie 3",
-      "price": "44.00",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Rollstuhlplatz",
-      "price": "44.00",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
-   },
-   "organizer": {
-    "@type": "Organization",
-    "name": "Team - Berlin Ballet Company",
-    "url": "https://rausgegangen.de/organizations/p-team-berlin-ballet-company/"
-   },
-   "startDate": "2027-01-02T18:00+0100"
-  }
- },
- "https://rausgegangen.de/events/open-air-in-berlin-0/": {
-  "fetched": "2026-12-07T12:48:11+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Kopfhörer auf, und plötzlich ist ein Konzert auch das, was zwischen Dir und den Songs passiert. LIN spielt das Open Air als Silent Show über kabellose Hörer, mit Soli und ermäßigten Tickets statt starrer Preisschilder 🎟️",
-   "endDate": "2027-05-29T23:00+0200",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/BdY1OERbSV9fsSqiuPid_creditstimovogt.jpeg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10245",
-     "streetAddress": "Markgrafendamm"
-    },
-    "name": "Lebendige Stadtgärtnerei"
-   },
-   "name": "LIN Open-Air in Berlin",
-   "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": "34.52",
-    "lowPrice": "19.68",
-    "offerCount": 3,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Normalpreis",
-      "price": "27.10",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Soli-Preis",
-      "price": "34.52",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Ermäßigt",
-      "price": "19.68",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
-   },
-   "organizer": {
-    "@type": "Organization",
-    "name": "Listenrecords",
-    "url": "https://rausgegangen.de/organizations/listenrecords-1/"
-   },
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "LIN"
-   },
-   "startDate": "2027-05-29T19:00+0200"
-  }
- },
- "https://rausgegangen.de/events/priya-ragu-8/": {
-  "fetched": "2026-12-07T12:48:11+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Madras kennt Priya Ragu seit ihrer Kindheit. Für ihr drittes Album kehrte sie in die heute Chennai genannte Stadt zurück und nahm dort auf. Die Songs kannst Du live hören 👀",
-   "endDate": "2027-04-10T23:45+0200",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/d7e5099de4d54b8882d13ce54267cef5_bildschirmfoto-2026-11-19-um-113014.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10829",
-     "streetAddress": "Kolonnenstraße 27"
-    },
-    "name": "Baketown"
-   },
-   "name": "Priya Ragu",
+   "name": "My Pleasure",
    "offers": {
     "@type": "Offer",
-    "price": "30.00",
+    "availability": "https://schema.org/InStock",
+    "price": "15.44",
     "priceCurrency": "EUR",
-    "url": "https://dice.fm/event/693n83-priya-ragu-10th-apr-baketown-berlin-tickets?lng=de",
-    "validFrom": "2027-04-10T20:00+0200"
-   },
-   "organizer": {
-    "@type": "Organization",
-    "name": "Z|ART Agency",
-    "url": "https://rausgegangen.de/organizations/zart-agency-gmbh/"
+    "url": "https://t.rausgegangen.de/tickets/my-pleasure-1",
+    "validFrom": "2026-11-18T16:32+0100"
    },
    "performer": {
     "@type": "PerformingGroup",
-    "name": "Priya Ragu"
+    "name": "Miss S._My Pleasure"
    },
-   "startDate": "2027-04-10T20:00+0200"
+   "startDate": "2026-12-12T20:00+0100"
   }
  },
  "https://rausgegangen.de/events/sleigh-queens-a-very-christmas-drag-show-0/": {
-  "fetched": "2026-12-07T12:48:11+01:00",
+  "fetched": "2026-12-08T03:21:23+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -1056,16 +868,16 @@
   },
   "seen": "2026-11-15T18:52:24+01:00"
  },
- "https://rausgegangen.de/events/tannz-im-frannz-auf-2-floors-5/": {
-  "fetched": "2026-12-07T12:48:11+01:00",
+ "https://rausgegangen.de/events/soffie-how-to-be-a-millionaire-tour-2027-2/": {
+  "fetched": "2026-12-08T03:21:23+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "An den Decks: DJ Reaf (Main // Pop-Explosion) & RadioRadau (Lounge: 80s Best 90s Finest)✨Zwei Floors, doppelt gute Vibes: Tannz im Frannz ist zurück! ✨Willkommen beim Tannz im Frannz, willkommen zur Pop Explosion auf dem Mainfloor! DJ Reaf schmettert euch die legendärsten Pop-Hymnen direkt auf den Dancefloor und feiert mit euch eine Nacht voller Nostalgie, Ohrwürmern, Liebe und purer Eskalation.In der Lounge zieht RadioRadau durch die vielleicht relevantesten Jahrzehnter der Musikgeschichte und zelebriert 80 Best & 90s Finest! ",
-   "endDate": "2026-12-12T05:00+0100",
+   "description": "Reich sein heißt bei SOFFIE offenbar nicht Konto, sondern ein voller Raum und Songs, die Leute zusammenziehen. Nach „Für immer Frühling“ kommt sie jetzt mit mehr politischer Kante zurück 🙂",
+   "endDate": "2027-11-06T23:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/f0db14c19331432aa57af584cf18b0b9_rn_image_picker_lib_temp_2173e6c0-ae44-472d-b23c-077dd9dd35e8.png"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/LnmT5KSSTaWurfaZu09v_dsc08631chiaranoemii.jpeg"
    ],
    "location": {
     "@type": "Place",
@@ -1073,19 +885,29 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10435",
-     "streetAddress": "Schönhauser Allee 36"
+     "postalCode": "10965",
+     "streetAddress": "Columbiadamm 9-11"
     },
-    "name": "frannz club berlin"
+    "name": "Columbia Theater"
    },
-   "name": "Tannz im Frannz -auf 2 Floors!-",
+   "name": "SOFFIE - \"How to be a Millionaire\" Tour 2027",
    "offers": {
     "@type": "Offer",
-    "price": "10.00",
+    "price": "32.00",
     "priceCurrency": "EUR",
-    "validFrom": "2026-12-11T22:00+0100"
+    "url": "https://tickets.eskapaden.net/produkte",
+    "validFrom": "2027-11-06T20:00+0100"
    },
-   "startDate": "2026-12-11T22:00+0100"
+   "organizer": {
+    "@type": "Organization",
+    "name": "eskapaden booking",
+    "url": "https://rausgegangen.de/organizations/page-for-team-eskapaden-booking-1/"
+   },
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "Soffie"
+   },
+   "startDate": "2027-11-06T20:00+0100"
   }
  }
 }

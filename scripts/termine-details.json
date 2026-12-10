@@ -1,44 +1,6 @@
 {
- "https://rausgegangen.de/events/bln-reunion-indoor-festival-0/": {
-  "fetched": "2026-12-10T05:19:53+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Drei Floors, 14 Acts, und die neue Eventhalle ist für eine lange elektronische Nacht mitgedacht. Nach vier ausverkauften Ausgaben geht BLN Reunion in die Winterrunde, mit AKA AKA, K Paul und Sascha Braemer 🪩",
-   "endDate": "2026-12-13T05:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/UByHSSIrQtq4vum0PE35_bln1920x1080variantec.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10997",
-     "streetAddress": "Köpenicker Straße 16"
-    },
-    "name": "Spindler & Klatt"
-   },
-   "name": "BLN REUNION INDOOR FESTIVAL - AKA AKA, K-Paul, Sascha Braemer, Blondee uvm.",
-   "offers": {
-    "@type": "Offer",
-    "price": "22.90",
-    "priceCurrency": "EUR",
-    "url": "https://open-air-berlin.ticket.io/ZO7IuWhk/",
-    "validFrom": "2026-12-12T21:00+0100"
-   },
-   "organizer": {
-    "@type": "Organization",
-    "name": "Open Air 030 Berlin",
-    "url": "https://rausgegangen.de/organizations/open-air-030-berlin/"
-   },
-   "startDate": "2026-12-12T21:00+0100"
-  }
- },
  "https://rausgegangen.de/events/drag-bingo-bademeister-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-10T05:19:53+01:00",
+  "fetched": "2026-12-10T20:56:04+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -85,7 +47,7 @@
   "seen": "2026-10-27T20:46:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-0/": {
-  "fetched": "2026-12-10T05:19:53+01:00",
+  "fetched": "2026-12-10T20:56:04+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -123,7 +85,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-10T05:19:53+01:00",
+  "fetched": "2026-12-10T20:56:04+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -161,7 +123,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-10T05:19:53+01:00",
+  "fetched": "2026-12-10T20:56:04+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -199,7 +161,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-10T05:19:53+01:00",
+  "fetched": "2026-12-10T20:56:04+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -237,7 +199,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-24/": {
-  "fetched": "2026-12-10T05:19:53+01:00",
+  "fetched": "2026-12-10T20:56:04+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -284,7 +246,7 @@
   "seen": "2026-11-15T18:52:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-10T05:19:53+01:00",
+  "fetched": "2026-12-10T20:56:04+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -322,7 +284,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-10T05:19:53+01:00",
+  "fetched": "2026-12-10T20:56:04+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -360,7 +322,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-10T05:19:53+01:00",
+  "fetched": "2026-12-10T20:56:04+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -398,7 +360,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-4/": {
-  "fetched": "2026-12-10T05:19:53+01:00",
+  "fetched": "2026-12-10T20:56:04+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -436,7 +398,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-5/": {
-  "fetched": "2026-12-10T05:19:53+01:00",
+  "fetched": "2026-12-10T20:56:04+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -474,7 +436,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-brunch-christmas-edition-sponsored-by-fritz-kola-0/": {
-  "fetched": "2026-12-10T05:19:53+01:00",
+  "fetched": "2026-12-10T20:56:04+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -525,7 +487,7 @@
   "seen": "2026-10-27T20:46:24+01:00"
  },
  "https://rausgegangen.de/events/duct-tape-11/": {
-  "fetched": "2026-12-10T05:19:53+01:00",
+  "fetched": "2026-12-10T20:56:04+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -565,7 +527,7 @@
   "tickets_ok": false
  },
  "https://rausgegangen.de/events/house-of-pride-hop-berlin-the-main-party-of-berlin-pride-0/": {
-  "fetched": "2026-12-10T05:19:53+01:00",
+  "fetched": "2026-12-10T20:56:04+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -654,41 +616,8 @@
   "tickets": "house-of-pride-hop-berlin-the-main-party-of-berlin-pride",
   "tickets_ok": true
  },
- "https://rausgegangen.de/events/insomnia-silvester-party-0/": {
-  "fetched": "2026-12-10T05:19:53+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Die grosse INSOMNIA-Silvesterparty Open Club for hedonistic People Trance, Techno & Electro by DJs Monty, Epicx, Francee, DonDilone Midnight Surprise Show & Countdown BDSM-Katakomben - Whirlpool - Paar-Ebene NextGen Ticket (18-28 J.) & Sozial Ticket 20€ Bitte Tickets an der Abendkasse kaufen.  Wir Berliner feiern zwar das ganze Jahr über, aber der Jahreswechsel ist dann doch was ganz besonderes. Und besonders wild geht es natürlich zu, wenn die Hedonisten der Hauptstadt die Korken im INSOMNIA knallen lassen.  Wenn die Konfetti-Kanonen sprühen, der Champagner in Strömen fließt und Ihr kinky ins neue Jahr startet, dann wisst Ihr dass Ihr richtig seid auf der besten Silversterparty der Stadt.  Lasst Euch von uns verwöhnen und feiert mit uns und allen Freunden des INSOMNIA vom Silvesterabend bis tief in den Neujahrs- Morgen im bunten Laserlicht zu den Beats von den INSOMNIA-Resident-DJ's und einer einmaligen Show.  Aber auch für erotisch-sinnliche Momente wird Zeit sein - auf der Empore oder in einem der zahlreichen Spielräume, denn Euch werden natürlich auch heute die neuen Räumlichkeiten im Basement zur Verfügung stehen.  Damit die Party um Mitternacht so richtig in Fahrt ist, starten wir schon ab 20 Uhr!",
-   "endDate": "2027-01-01T05:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/sCxNTKeTtQuFsmgkGog5_insomniasilvesterrausgegangen1920x1080final.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "12099",
-     "streetAddress": "Alt-Tempelhof 17-19"
-    },
-    "name": "Insomnia Club Berlin"
-   },
-   "name": "INSOMNIA Silvester Party",
-   "offers": {
-    "@type": "Offer",
-    "price": "30.00",
-    "priceCurrency": "EUR",
-    "url": "https://www.insomnia-berlin.de/partys_party-detail.html?id=5125",
-    "validFrom": "2026-12-31T20:00+0100"
-   },
-   "startDate": "2026-12-31T20:00+0100"
-  }
- },
  "https://rausgegangen.de/events/jung-fesch-das-drag-fruhschoppen-im-wirtshaus-fesch-1/": {
-  "fetched": "2026-12-10T05:19:53+01:00",
+  "fetched": "2026-12-10T20:56:04+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -744,50 +673,8 @@
   "tickets": "jung-fesch-das-drag-fruhschoppen-im-wirtshaus-fesch-1",
   "tickets_ok": true
  },
- "https://rausgegangen.de/events/kafvka-widerstand-tour-202728-15/": {
-  "fetched": "2026-12-10T05:19:53+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Wut vorne, Hoffnung dahinter: KAFVKA gehen mit ihrem neuen Album Widerstand auf Tour und sagen ziemlich klar, worum es ihnen geht. Zwischen verzerrten Gitarren und Haltung wird das eher ein gemeinsamer Aufschlag als bloß ein Konzert ✊",
-   "endDate": "2028-03-11T22:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/d41f3e91959141d2b9a0d19cb4cd464d_kafvka_hh_27326_d_credit_janishinz2026-03-27-154.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10967",
-     "streetAddress": "Hasenheide 107"
-    },
-    "name": "Huxleys Neue Welt"
-   },
-   "name": "KAFVKA - WIDERSTAND TOUR 2027/28",
-   "offers": {
-    "@type": "Offer",
-    "price": 0,
-    "priceCurrency": "EUR",
-    "url": "https://shop.kafvka.de/tickets",
-    "validFrom": "2028-03-11T19:00+0100"
-   },
-   "organizer": {
-    "@type": "Organization",
-    "name": "Kiki's kleiner Tourneeservice",
-    "url": "https://rausgegangen.de/organizations/kikis-kleiner-tourneeservice/"
-   },
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "KAFVKA"
-   },
-   "startDate": "2028-03-11T19:00+0100"
-  }
- },
  "https://rausgegangen.de/events/liyos-first-headliner-show-1/": {
-  "fetched": "2026-12-10T05:19:53+01:00",
+  "fetched": "2026-12-10T20:56:04+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -841,16 +728,16 @@
    "startDate": "2027-02-19T19:30+0100"
   }
  },
- "https://rausgegangen.de/events/my-pleasure-3/": {
-  "fetched": "2026-12-10T05:19:53+01:00",
+ "https://rausgegangen.de/events/love-at-first-slide-berlin-power-point-dating-by-rausgegange-15/": {
+  "fetched": "2026-12-10T20:56:04+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": " Cheeky, revealing and empowering stories of female desireWritten and performed by Miss S.  Directed by Tracey GudwinWhat happens when an aspiring actress, ashamed of not being sexy enough, turns to a school for sex goddesses? How does a woman in menopause find her missing orgasm? And what would you do if a talking dildo landed on your doorstep? My Pleasure is a solo show combining reading and performance. It features four stories about women’s sexuality at different stages of life, told with humour and candour, alternating between the realistic and the fantastical. Doors open 19:30, show starts at 20:00",
-   "endDate": "2026-12-12T21:30+0100",
+   "description": "Wir bringen mit LOVE AT FIRST SLIDE Dating auf die Bühne: Freund:innen stellen in kurzen Power Point Präsentationen ihre Lieblingssingle vor – charmant, humorvoll und ganz ohne Swipe. Nach den witzigen Pitches kannst du bei Speed-Dating und Barabend neue Begegnungen entdecken. 💘🎤💫",
+   "endDate": "2027-02-18T23:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/f622dfa2984e44e095bca80f981f1b30_075_my-pleasure_miss-s_6_3_26-ruthe-zuntz_online.jpg"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/G4DW5S6EQHOrXfM562GP_lafsbannerappstraight-2-5.png"
    ],
    "location": {
     "@type": "Place",
@@ -858,71 +745,73 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10823",
-     "streetAddress": "Belziger Straße 30"
+     "postalCode": "10625",
+     "streetAddress": "Kantstraße 127"
     },
-    "name": "Princesssofia"
+    "name": "Dufte Berlin"
    },
-   "name": "My Pleasure",
+   "name": "LOVE AT FIRST SLIDE Berlin | Power Point Dating by Rausgegangen 💖",
    "offers": {
-    "@type": "Offer",
-    "availability": "https://schema.org/InStock",
-    "price": "15.44",
-    "priceCurrency": "EUR",
-    "url": "https://t.rausgegangen.de/tickets/my-pleasure-1",
-    "validFrom": "2026-11-18T16:32+0100"
+    "@type": "AggregateOffer",
+    "highPrice": "19.50",
+    "lowPrice": "10.00",
+    "offerCount": 5,
+    "offers": [
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Presenterticket",
+      "price": "10.00",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Publikum Ticket | Ich bin eine hetero Frau",
+      "price": "19.50",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Publikum Ticket | Ich bin ein hetero Mann",
+      "price": "19.50",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Publikum Ticket | Ich bin queer",
+      "price": "19.50",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Mitgegangen",
+      "price": "3.80",
+      "priceCurrency": "EUR"
+     }
+    ],
+    "priceCurrency": "EUR"
    },
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "Miss S._My Pleasure"
-   },
-   "startDate": "2026-12-12T20:00+0100"
-  }
- },
- "https://rausgegangen.de/events/nnavy-1/": {
-  "fetched": "2026-12-10T05:19:53+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Zwischen Soul, R&B und Jazz steht bei NNAVY vor allem diese Stimme im Raum, die man schon von COLORSxSTUDIOS kennt. Gerade startet sie mit ihrem Debütalbum I’ll Wait For You in ein neues Kapitel 🎟️",
-   "endDate": "2027-04-28T22:00+0200",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/040868a2185c491397fa4742df7c6edf_nnavy_spring2027_1920x1080_de.jpg"
+   "organizer": [
+    {
+     "@type": "Organization",
+     "name": "LOVE AT FIRST SLIDE BERLIN by Rausgegangen",
+     "url": "https://rausgegangen.de/organizations/love-at-first-slide-berlin-by-rausgegangen/"
+    },
+    {
+     "@type": "Organization",
+     "name": "LOVE AT FIRST SLIDE by Rausgegangen",
+     "url": "https://rausgegangen.de/organizations/love-at-first-slide-by-rausgegangen/"
+    }
    ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10997",
-     "streetAddress": "Skalitzer Strasse 85-86"
-    },
-    "name": "Privatclub Berlin"
-   },
-   "name": "NNAVY // SUPPORT: AKA KELZZ",
-   "offers": {
-    "@type": "Offer",
-    "price": "29.50",
-    "priceCurrency": "EUR",
-    "url": "https://www.reservix.de/tickets-nnavy-ill-wait-for-you-spring-tour-2027-in-berlin-privatclub-berlin-am-28-4-2027/e2635191",
-    "validFrom": "2027-04-28T19:00+0200"
-   },
-   "organizer": {
-    "@type": "Organization",
-    "name": "RBK Fusion",
-    "url": "https://rausgegangen.de/organizations/rbk-fusion/"
-   },
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "NNAVY"
-   },
-   "startDate": "2027-04-28T19:00+0200"
+   "startDate": "2027-02-18T19:00+0100"
   }
  },
  "https://rausgegangen.de/events/nutcracker-by-berlin-ballet-company-8/": {
-  "fetched": "2026-12-10T05:19:53+01:00",
+  "fetched": "2026-12-10T20:56:04+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -947,7 +836,7 @@
    "offers": {
     "@type": "AggregateOffer",
     "highPrice": "59.00",
-    "lowPrice": "0.00",
+    "lowPrice": "44.00",
     "offerCount": 4,
     "offers": [
      {
@@ -989,57 +878,8 @@
    "startDate": "2027-01-02T18:00+0100"
   }
  },
- "https://rausgegangen.de/events/one-night-jam-open-choir-6/": {
-  "fetched": "2026-12-09T13:58:08+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "You always wanted to sing in a choir? You can try it for one night! This is the One Night Jam where you can be part of an Open Choir, sing your heart out and feel the community but it‘s all without commitment! Come by if you you want to satisfy your singing needs, experience intimate moments harmonizing with strangers and try out sounds and dynamics just by using your singing voice. No audition, no judgement, no audience, only a fun experience you will leave full of endorphins! Gitte Wolffson is a singer and vocal coach from Berlin who wants to create a welcoming space where you can get it all! With a lot of passion she leads you through two hours of vocal music at every Jam for the ultimate choir experience. There will be planned and spontaneous music moments woven into an amazing evening.This is Berlins only choir jamming on the illuminated dancefloor of a nightclub! The One Night Jam takes place every first thursday of the month at Beate Uwe and welcomes everyone who likes to join!You don’t need to read sheet music because the choir lines will be taught in the moment and practised in sections. Every Jam there will be a focus song of which we are practicing 3-parts-harmonies together!We are a space where voices are not being classified by gender. You decide if you sing high, mid or low voice. So just bring yourself or take a friend and enjoy this offline event where we connect through creating music together. Book your ticket, come and sing!22€ VVK 27€ AK Start: 20:00hDoors: 19:30hDon’t be too late! The venue closes 20 minutes after the start and we can’t let you in afterwards due to the protection of the musical intimacy. Get your drinks at the bar, open also after the event!Zero tolerance for racism, sexism, anti-semitism, queerphobia, ableism or any other form of discrimination!",
-   "endDate": "2027-01-06T22:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/SpDwREeaTpeAZco3FfkN_a8f22044-346c-4994-bd49-e9950d758a27.jpeg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10179",
-     "streetAddress": "Schillingstr. 31"
-    },
-    "name": "Beate Uwe"
-   },
-   "name": "One Night Jam - Open Choir",
-   "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": "23.92",
-    "lowPrice": "18.62",
-    "offerCount": 2,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Early Bird",
-      "price": "18.62",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Regulär",
-      "price": "23.92",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
-   },
-   "startDate": "2027-01-06T20:00+0100"
-  }
- },
  "https://rausgegangen.de/events/rock-for-cure-2026/": {
-  "fetched": "2026-12-10T05:19:53+01:00",
+  "fetched": "2026-12-10T20:56:04+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -1107,7 +947,7 @@
   }
  },
  "https://rausgegangen.de/events/sleigh-queens-a-very-christmas-drag-show-0/": {
-  "fetched": "2026-12-10T05:19:53+01:00",
+  "fetched": "2026-12-10T20:56:04+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -1144,66 +984,5 @@
    "startDate": "2026-12-19T19:30+0100"
   },
   "seen": "2026-11-15T18:52:24+01:00"
- },
- "https://rausgegangen.de/events/speed-dating-berlin-20-35-jahre-2/": {
-  "fetched": "2026-12-10T05:19:53+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Was fragst Du jemanden, den Du gerade erst kennengelernt hast? Bei dieser Ausgabe fürs heterosexuelle Dating bekommst Du Anregungen für die kurzen Gespräche, falls Dir der Einstieg schwerfällt 👀",
-   "endDate": "2027-01-19T23:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/YHsOcABSsCHTKph7xjgw_speeddating260806templatebannerapp-1-1.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10625",
-     "streetAddress": "Kantstraße 127"
-    },
-    "name": "Dufte Berlin"
-   },
-   "name": "SPEED DATING Berlin | 20 - 35 Jahre",
-   "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": null,
-    "lowPrice": null,
-    "offerCount": 2,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Ticket | Ich bin ein Mann",
-      "price": "24.90",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Ticket | Ich bin eine Frau",
-      "price": "24.90",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
-   },
-   "organizer": [
-    {
-     "@type": "Organization",
-     "name": "Rausgegangen Events",
-     "url": "https://rausgegangen.de/organizations/rausgegangen-events/"
-    },
-    {
-     "@type": "Organization",
-     "name": "Speed Dating by Rausgegangen",
-     "url": "https://rausgegangen.de/organizations/speed-dating-by-rausgegangen/"
-    }
-   ],
-   "startDate": "2027-01-19T19:30+0100"
-  }
  }
 }

@@ -1,14 +1,14 @@
 {
- "https://rausgegangen.de/events/drag-bingo-bademeister-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-10T20:56:04+01:00",
+ "https://rausgegangen.de/events/1-day-chor-berlin-0/": {
+  "fetched": "2026-12-11T11:26:56+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "DRAG BINGO @ BADEMEISTER 🎱Weißensee, wir sind wieder da! 💋Einmal im Monat verwandelt DUCT TAPE die Bademeister Bar in das Zuhause unseres Drag Bingos. Wir lieben es, nach Weißensee zu kommen und finden: Der Kiez kann ruhig noch ein bisschen mehr Drag vertragen.Freut euch auf einen Abend mit Bingo, Drag Show und Bar Night, gehostet von EMI, Symba oder Magda von Pfeffer aus dem DUCT TAPE Kollektiv. In mehreren Bingo-Runden wird gespielt, gewonnen, performt und natürlich auch ein bisschen eskaliert.Für 5€ bekommt ihr drei Bingo-Scheine für den gesamten Abend und damit die Chance auf verschiedene Preise. Dazu gibt’s Drinks und die leckeren deutschen Snackteller der Bademeister Bar. Also kommt hungrig, durstig und ready to win. 🍻🥨Bringt eure Freund*innen mit und macht euch bereit für ein bisschen mehr Drag in Weißensee.📅 24.09. · 22.10. · 19.11. · 10.12. 🎱 Bingo-Schein: 5 € 💋 Hosted by EMI, Symba & Magda von Pfeffer 📍 Bademeister Bar, Weißensee",
-   "endDate": "2026-12-10T22:00+0100",
+   "description": "Ein Chor für einen Tag, ohne langes Commitment. Unter Leitung von Constantin Gold entsteht mit anderen ein Medley aus 5 bis 7 Songs, und am Ende wird das gemeinsam Erarbeitete professionell aufgenommen 🎤",
+   "endDate": "2026-12-13T16:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/MHRsSAVSTFKLckljeSrU_cefc30c5-4816-4717-beb8-aad821a67f32.jpeg"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/4JYsZ4KKQ46DQVPPL7v9_design2026eventsonedaychorentwurf01.png"
    ],
    "location": {
     "@type": "Place",
@@ -17,37 +17,132 @@
      "addressCountry": "DE",
      "addressLocality": "Berlin",
      "postalCode": "13088",
-     "streetAddress": "Bizetstraße 143"
+     "streetAddress": "Berliner Allee 125"
     },
-    "name": "Bademeister Bar"
+    "name": "PETER EDEL"
    },
-   "name": "DRAG BINGO NIGHT @ Bademeister Bar by DUCT TAPE",
+   "name": "1 DAY CHOR Berlin",
    "offers": {
     "@type": "AggregateOffer",
     "highPrice": null,
     "lowPrice": null,
-    "offerCount": 0,
-    "offers": [],
+    "offerCount": 2,
+    "offers": [
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "1 DAY CHOR | Ticket",
+      "price": "60.00",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "1 DAY CHOR | GL",
+      "price": "0.00",
+      "priceCurrency": "EUR"
+     }
+    ],
     "priceCurrency": "EUR"
    },
    "organizer": [
     {
      "@type": "Organization",
-     "name": "CURA Berlin",
-     "url": "https://rausgegangen.de/organizations/cura-berlin/"
+     "name": "1 DAY CHOR",
+     "url": "https://rausgegangen.de/organizations/1-day-chor/"
     },
     {
      "@type": "Organization",
-     "name": "DUCT TAPE",
-     "url": "https://rausgegangen.de/organizations/duct-tape/"
+     "name": "Rausgegangen Events",
+     "url": "https://rausgegangen.de/organizations/rausgegangen-events/"
     }
    ],
-   "startDate": "2026-12-10T19:00+0100"
-  },
-  "seen": "2026-10-27T20:46:24+01:00"
+   "startDate": "2026-12-13T10:30+0100"
+  }
+ },
+ "https://rausgegangen.de/events/bike-routes-2/": {
+  "fetched": "2026-12-11T11:26:56+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Gerade noch im Vorprogramm von Bleachers, jetzt steht Bike Routes mit eigener Show da. Der Songwriter aus New Jersey mischt Indie Rock mit Emo und Pop Punk, nah dran an Angst und Herzschmerz 🎟️",
+   "endDate": "2027-02-24T23:45+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/frMb7uYjShSogHPSPejh_brfb-cover.png"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10777",
+     "streetAddress": "Nollendorfplatz 5"
+    },
+    "name": "Mikropol"
+   },
+   "name": "Bike Routes",
+   "offers": {
+    "@type": "Offer",
+    "price": "30.00",
+    "priceCurrency": "EUR",
+    "url": "https://link.dice.fm/A5ed36a9c3b2",
+    "validFrom": "2027-02-24T20:00+0100"
+   },
+   "organizer": {
+    "@type": "Organization",
+    "name": "Z|ART Agency",
+    "url": "https://rausgegangen.de/organizations/zart-agency-gmbh/"
+   },
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "Bike Routes"
+   },
+   "startDate": "2027-02-24T20:00+0100"
+  }
+ },
+ "https://rausgegangen.de/events/die-mehr-oder-weniger-gute-gewinne-gewinn-show-0/": {
+  "fetched": "2026-12-11T11:26:56+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Fernsehen ohne Kamera und ohne Samstag, aber mit genau diesem leicht absurden Spielshowgefühl. Ludwig Otto Henze holt das Publikum mitten rein, und am Ende gehen mehr oder weniger gute Gewinne über den Tisch 🤭",
+   "endDate": "2027-01-21T05:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/1O9PG9lNTJOBYaLvAmX1_breit.png"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "12435",
+     "streetAddress": "Am Flutgraben 2"
+    },
+    "name": "Festsaal Kreuzberg"
+   },
+   "name": "Die Mehr Oder Weniger Gute Gewinne Gewinn Show",
+   "offers": {
+    "@type": "Offer",
+    "availability": "https://schema.org/InStock",
+    "price": "17.42",
+    "priceCurrency": "EUR",
+    "url": "https://www.festsaal.shop/catalog/tickets/584-tickets-die-mehr-oder-weniger-gute-gewinne-gewinn-show-festsaal-kreuzberg-berlin-am-20-01-2027",
+    "validFrom": "2026-11-23T10:43+0100"
+   },
+   "organizer": {
+    "@type": "Organization",
+    "name": "Festsaal Kreuzberg",
+    "url": "https://rausgegangen.de/organizations/festsaal-kreuzberg-ah-e0rn/"
+   },
+   "startDate": "2027-01-20T19:00+0100"
+  }
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-0/": {
-  "fetched": "2026-12-10T20:56:04+01:00",
+  "fetched": "2026-12-11T11:26:56+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -85,7 +180,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-10T20:56:04+01:00",
+  "fetched": "2026-12-11T11:26:56+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -123,7 +218,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-10T20:56:04+01:00",
+  "fetched": "2026-12-11T11:26:56+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -161,7 +256,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-10T20:56:04+01:00",
+  "fetched": "2026-12-11T11:26:56+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -199,7 +294,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-24/": {
-  "fetched": "2026-12-10T20:56:04+01:00",
+  "fetched": "2026-12-11T11:26:56+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -246,7 +341,7 @@
   "seen": "2026-11-15T18:52:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-10T20:56:04+01:00",
+  "fetched": "2026-12-11T11:26:56+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -284,7 +379,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-10T20:56:04+01:00",
+  "fetched": "2026-12-11T11:26:56+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -322,7 +417,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-10T20:56:04+01:00",
+  "fetched": "2026-12-11T11:26:56+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -360,7 +455,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-4/": {
-  "fetched": "2026-12-10T20:56:04+01:00",
+  "fetched": "2026-12-11T11:26:56+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -398,7 +493,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-5/": {
-  "fetched": "2026-12-10T20:56:04+01:00",
+  "fetched": "2026-12-11T11:26:56+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -436,7 +531,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-brunch-christmas-edition-sponsored-by-fritz-kola-0/": {
-  "fetched": "2026-12-10T20:56:04+01:00",
+  "fetched": "2026-12-11T11:26:56+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -487,7 +582,7 @@
   "seen": "2026-10-27T20:46:24+01:00"
  },
  "https://rausgegangen.de/events/duct-tape-11/": {
-  "fetched": "2026-12-10T20:56:04+01:00",
+  "fetched": "2026-12-11T11:26:56+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -673,61 +768,6 @@
   "tickets": "jung-fesch-das-drag-fruhschoppen-im-wirtshaus-fesch-1",
   "tickets_ok": true
  },
- "https://rausgegangen.de/events/liyos-first-headliner-show-1/": {
-  "fetched": "2026-12-10T20:56:04+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Erste eigene Headliner Show, und LIYO bringt sie genau zum EP Release auf die Bühne. Zwischen Ex Ärger und Systemkritik dürfte das eher ein Abend zum Mitschreien als zum höflichen Nicken werden ⚡",
-   "endDate": "2027-02-20T05:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/2a1078d0064a48a09f243860f828f319_liyo-quer_jola-wittekopf.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10999",
-     "streetAddress": "Skalitzer Str. 134"
-    },
-    "name": "Monarch"
-   },
-   "name": "LIYO’S FIRST HEADLINER SHOW?????",
-   "offers": {
-    "@type": "Offer",
-    "availability": "https://schema.org/InStock",
-    "price": "26.04",
-    "priceCurrency": "EUR",
-    "url": "https://t.rausgegangen.de/tickets/liyos-first-headliner-show",
-    "validFrom": "2026-11-24T10:50+0100"
-   },
-   "organizer": [
-    {
-     "@type": "Organization",
-     "name": "eskapaden booking",
-     "url": "https://rausgegangen.de/organizations/page-for-team-eskapaden-booking-1/"
-    },
-    {
-     "@type": "Organization",
-     "name": "Marc Feldmann",
-     "url": "https://rausgegangen.de/organizations/marc-feldmann/"
-    },
-    {
-     "@type": "Organization",
-     "name": "Nur2 Productions GmbH",
-     "url": "https://rausgegangen.de/organizations/nur2-productions-gmbh/"
-    }
-   ],
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "LIYO"
-   },
-   "startDate": "2027-02-19T19:30+0100"
-  }
- },
  "https://rausgegangen.de/events/love-at-first-slide-berlin-power-point-dating-by-rausgegange-15/": {
   "fetched": "2026-12-10T20:56:04+01:00",
   "ld": {
@@ -808,74 +848,6 @@
     }
    ],
    "startDate": "2027-02-18T19:00+0100"
-  }
- },
- "https://rausgegangen.de/events/nutcracker-by-berlin-ballet-company-8/": {
-  "fetched": "2026-12-10T20:56:04+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Im Babylon verschmilzt klassisches Ballett mit einem faszinierenden Film, der im Stil der 1920er Jahre erzählt wird. Tschaikowskys Nussknacker bekommt hier eine einzigartige Bühne, auf der Tänzer:innen aus der Leinwand treten und den Saal zu Maries zauberhaftem Traum machen 👀",
-   "endDate": "2027-01-02T19:30+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/V17gUs9qSgmjPkCNoiay_2026berlin-ballet-companyhard-nutrausgegangennew-2.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10178",
-     "streetAddress": "Rosa-Luxemburg-Straße 30"
-    },
-    "name": "BABYLON"
-   },
-   "name": "Nutcracker by Berlin Ballet Company - der Nussknacker im Kino Babylon",
-   "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": "59.00",
-    "lowPrice": "44.00",
-    "offerCount": 4,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Preiskategorie 1",
-      "price": "59.00",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Preiskategorie 2",
-      "price": "49.00",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Preiskategorie 3",
-      "price": "44.00",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Rollstuhlplatz",
-      "price": "44.00",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
-   },
-   "organizer": {
-    "@type": "Organization",
-    "name": "Team - Berlin Ballet Company",
-    "url": "https://rausgegangen.de/organizations/p-team-berlin-ballet-company/"
-   },
-   "startDate": "2027-01-02T18:00+0100"
   }
  },
  "https://rausgegangen.de/events/rock-for-cure-2026/": {

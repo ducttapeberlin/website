@@ -1,6 +1,48 @@
 {
+ "https://rausgegangen.de/events/bike-routes-2/": {
+  "fetched": "2026-12-13T09:45:47+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Gerade noch im Vorprogramm von Bleachers, jetzt steht Bike Routes mit eigener Show da. Der Songwriter aus New Jersey mischt Indie Rock mit Emo und Pop Punk, nah dran an Angst und Herzschmerz 🎟️",
+   "endDate": "2027-02-24T23:45+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/frMb7uYjShSogHPSPejh_brfb-cover.png"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10777",
+     "streetAddress": "Nollendorfplatz 5"
+    },
+    "name": "Mikropol"
+   },
+   "name": "Bike Routes",
+   "offers": {
+    "@type": "Offer",
+    "price": "30.00",
+    "priceCurrency": "EUR",
+    "url": "https://link.dice.fm/A5ed36a9c3b2",
+    "validFrom": "2027-02-24T20:00+0100"
+   },
+   "organizer": {
+    "@type": "Organization",
+    "name": "Z|ART Agency",
+    "url": "https://rausgegangen.de/organizations/zart-agency-gmbh/"
+   },
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "Bike Routes"
+   },
+   "startDate": "2027-02-24T20:00+0100"
+  }
+ },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-0/": {
-  "fetched": "2026-12-12T20:55:02+01:00",
+  "fetched": "2026-12-13T09:45:47+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -38,7 +80,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-12T20:55:02+01:00",
+  "fetched": "2026-12-13T09:45:47+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -76,7 +118,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-12T20:55:02+01:00",
+  "fetched": "2026-12-13T09:45:47+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -114,7 +156,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-12T20:55:02+01:00",
+  "fetched": "2026-12-13T09:45:47+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -152,7 +194,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-24/": {
-  "fetched": "2026-12-12T20:55:02+01:00",
+  "fetched": "2026-12-13T09:45:47+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -199,7 +241,7 @@
   "seen": "2026-11-15T18:52:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-12T20:55:02+01:00",
+  "fetched": "2026-12-13T09:45:47+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -237,7 +279,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-12T20:55:02+01:00",
+  "fetched": "2026-12-13T09:45:47+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -275,7 +317,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-12T20:55:02+01:00",
+  "fetched": "2026-12-13T09:45:47+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -313,7 +355,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-4/": {
-  "fetched": "2026-12-12T20:55:02+01:00",
+  "fetched": "2026-12-13T09:45:47+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -351,7 +393,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-5/": {
-  "fetched": "2026-12-12T20:55:02+01:00",
+  "fetched": "2026-12-13T09:45:47+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -389,7 +431,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-brunch-christmas-edition-sponsored-by-fritz-kola-0/": {
-  "fetched": "2026-12-12T20:55:02+01:00",
+  "fetched": "2026-12-13T09:45:47+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -440,7 +482,7 @@
   "seen": "2026-10-27T20:46:24+01:00"
  },
  "https://rausgegangen.de/events/duct-tape-11/": {
-  "fetched": "2026-12-12T20:55:02+01:00",
+  "fetched": "2026-12-13T09:45:47+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -479,8 +521,71 @@
   "tickets": "duct-tape-11",
   "tickets_ok": false
  },
+ "https://rausgegangen.de/events/gutermarkt-dezember-2026-sonderedition-0/": {
+  "fetched": "2026-12-13T09:45:47+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Zwischen Secondhand und handgemachten Sachen hängt man schnell länger fest als geplant. Der Gütermarkt läuft alle zwei Monate und bringt Nachbar:innen zusammen, die lieber stöbern als durch Onlineshops klicken 👀",
+   "endDate": "2026-12-13T19:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/a558e49a26c442618ac165c97a78861d_gm-x-mas-2026-banner.jpg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10551",
+     "streetAddress": "Siemensstraße 27"
+    },
+    "name": "ZK/U - Zentrum für Kunst und Urbanistik"
+   },
+   "name": "GÜTERMARKT DEZEMBER 2026 / WINTER-EDITION!",
+   "offers": {
+    "@type": "AggregateOffer",
+    "highPrice": null,
+    "lowPrice": null,
+    "offerCount": 4,
+    "offers": [
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Flohmarktstand 2x1 m (große Tafelplatte)",
+      "price": "35.00",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Flohmarktstand 1x1 m (kleine Tafelplatte)",
+      "price": "20.00",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Kunsthandwerk 2x1 m (große Tafelplatte)",
+      "price": "45.00",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Kunsthandwerk 1x1 m (kleine Tafelplatte)",
+      "price": "30.00",
+      "priceCurrency": "EUR"
+     }
+    ],
+    "priceCurrency": "EUR"
+   },
+   "startDate": "2026-12-13T11:00+0100"
+  }
+ },
  "https://rausgegangen.de/events/house-of-pride-hop-berlin-the-main-party-of-berlin-pride-0/": {
-  "fetched": "2026-12-12T20:55:02+01:00",
+  "fetched": "2026-12-13T09:45:47+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -569,8 +674,41 @@
   "tickets": "house-of-pride-hop-berlin-the-main-party-of-berlin-pride",
   "tickets_ok": true
  },
+ "https://rausgegangen.de/events/insomnia-silvester-party-0/": {
+  "fetched": "2026-12-13T09:45:47+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Die grosse INSOMNIA-Silvesterparty Open Club for hedonistic People Trance, Techno & Electro by DJs Monty, Epicx, Francee, DonDilone Midnight Surprise Show & Countdown BDSM-Katakomben - Whirlpool - Paar-Ebene NextGen Ticket (18-28 J.) & Sozial Ticket 20€ Bitte Tickets an der Abendkasse kaufen.  Wir Berliner feiern zwar das ganze Jahr über, aber der Jahreswechsel ist dann doch was ganz besonderes. Und besonders wild geht es natürlich zu, wenn die Hedonisten der Hauptstadt die Korken im INSOMNIA knallen lassen.  Wenn die Konfetti-Kanonen sprühen, der Champagner in Strömen fließt und Ihr kinky ins neue Jahr startet, dann wisst Ihr dass Ihr richtig seid auf der besten Silversterparty der Stadt.  Lasst Euch von uns verwöhnen und feiert mit uns und allen Freunden des INSOMNIA vom Silvesterabend bis tief in den Neujahrs- Morgen im bunten Laserlicht zu den Beats von den INSOMNIA-Resident-DJ's und einer einmaligen Show.  Aber auch für erotisch-sinnliche Momente wird Zeit sein - auf der Empore oder in einem der zahlreichen Spielräume, denn Euch werden natürlich auch heute die neuen Räumlichkeiten im Basement zur Verfügung stehen.  Damit die Party um Mitternacht so richtig in Fahrt ist, starten wir schon ab 20 Uhr!",
+   "endDate": "2027-01-01T05:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/sCxNTKeTtQuFsmgkGog5_insomniasilvesterrausgegangen1920x1080final.jpg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "12099",
+     "streetAddress": "Alt-Tempelhof 17-19"
+    },
+    "name": "Insomnia Club Berlin"
+   },
+   "name": "INSOMNIA Silvester Party",
+   "offers": {
+    "@type": "Offer",
+    "price": "30.00",
+    "priceCurrency": "EUR",
+    "url": "https://www.insomnia-berlin.de/partys_party-detail.html?id=5125",
+    "validFrom": "2026-12-31T20:00+0100"
+   },
+   "startDate": "2026-12-31T20:00+0100"
+  }
+ },
  "https://rausgegangen.de/events/jung-fesch-das-drag-fruhschoppen-im-wirtshaus-fesch-1/": {
-  "fetched": "2026-12-12T20:55:02+01:00",
+  "fetched": "2026-12-13T09:45:47+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -626,8 +764,97 @@
   "tickets": "jung-fesch-das-drag-fruhschoppen-im-wirtshaus-fesch-1",
   "tickets_ok": true
  },
+ "https://rausgegangen.de/events/machine-learning-mater-lachrymarum-meine-ki-versteht-mich-me-0/": {
+  "fetched": "2026-12-13T09:45:47+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Machine Learning | Mater Lachrymarum — Meine KI versteht mich. Meine Familie nicht.Eine szenische Lesung. Vier Tage im Februar, ein Ferienhaus im Bayerischen Wald, eine Familie mit festgefahrenen Rollen und alten Konflikten. Jens Hartung will seine Freundin Anja aus diesem Familiensystem befreien und macht eine KI zu seiner Verbündeten. Doch bald füttert jeder im Haus seine eigene KI mit seiner Version der Geschichte – und jede künstliche Intelligenz bestätigt ihren Nutzer. Vier Tage später ist das Ferienhaus ein Tatort.Ein schwarzhumoriger Familienthriller über Menschen, die sich nur noch von Maschinen verstanden fühlen, sowie Maschinen, die jeweils das Beste für ihren Menschen wollen und gerade damit alle in die Katastrophe treiben. Inhaltshinweis: Gewalt und Tod, Medikamentenmissbrauch, psychische Krisen.Es lesen: Bühne Bmit Helge Bechert, Felicia Haidl, Lina Hollinger, Thomas Schmieder und Babette Winter Text: Thomas SchmiederLicht: Torsten Eissrich—Dauer ca. 2 Stunden inklusive 20 Minuten Pause.—Tickets",
+   "endDate": "2027-01-23T21:30+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/054cf97a54ea40689252f97c974683a0_img_7715.png"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10245",
+     "streetAddress": "Boxhagener Straße 18"
+    },
+    "name": "Theatre Pool"
+   },
+   "name": "Machine Learning | Mater Lachrymarum – Meine KI versteht mich. Meine Familie nicht.",
+   "offers": {
+    "@type": "AggregateOffer",
+    "highPrice": "20.00",
+    "lowPrice": "12.00",
+    "offerCount": 3,
+    "offers": [
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Regulär",
+      "price": "17.00",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Kulturförderung",
+      "price": "20.00",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Ermäßigt",
+      "price": "12.00",
+      "priceCurrency": "EUR"
+     }
+    ],
+    "priceCurrency": "EUR"
+   },
+   "startDate": "2027-01-23T19:30+0100"
+  }
+ },
+ "https://rausgegangen.de/events/nep-82/": {
+  "fetched": "2026-12-13T09:45:47+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Ihre Heimatstadt Daytona in Florida beschäftigt Nep bis heute, auch in ihren Songs. Auf ihrem Debütalbum Noelle verbindet sie Indie Pop mit Folk und Country, nun kannst Du sie live hören 🎟️",
+   "endDate": "2027-05-18T23:45+0200",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/e3444b799363403d82903df0e803ed59_bildschirmfoto-2026-11-16-um-162514.png"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10245",
+     "streetAddress": "Revaler Strasse 99"
+    },
+    "name": "Badehaus Berlin"
+   },
+   "name": "Nep",
+   "offers": {
+    "@type": "Offer",
+    "price": "25.00",
+    "priceCurrency": "EUR",
+    "url": "https://link.dice.fm/u75fb6840652",
+    "validFrom": "2027-05-18T19:00+0200"
+   },
+   "startDate": "2027-05-18T19:00+0200"
+  }
+ },
  "https://rausgegangen.de/events/nnavy-1/": {
-  "fetched": "2026-12-12T20:55:02+01:00",
+  "fetched": "2026-12-13T09:45:47+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -668,16 +895,16 @@
    "startDate": "2027-04-28T19:00+0200"
   }
  },
- "https://rausgegangen.de/events/rock-for-cure-2026/": {
-  "fetched": "2026-12-12T20:55:02+01:00",
+ "https://rausgegangen.de/events/nutcracker-by-berlin-ballet-company-8/": {
+  "fetched": "2026-12-13T09:45:47+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Zwischen Lametta und schiefen Tönen wird Weihnachten kurz ziemlich laut. Erst singst Du mit SingSisySing die großen Festtagssongs, danach geht es in die Kitschmas Disco und das Ticket unterstützt Menschen mit und nach Brustkrebs 🤝",
-   "endDate": "2026-12-12T22:00+0100",
+   "description": "Im Babylon verschmilzt klassisches Ballett mit einem faszinierenden Film, der im Stil der 1920er Jahre erzählt wird. Tschaikowskys Nussknacker bekommt hier eine einzigartige Bühne, auf der Tänzer:innen aus der Leinwand treten und den Saal zu Maries zauberhaftem Traum machen 👀",
+   "endDate": "2027-01-02T19:30+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/riIhsZEZQfOZMLMjBICT_rfcticketshopheader.png"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/V17gUs9qSgmjPkCNoiay_2026berlin-ballet-companyhard-nutrausgegangennew-2.png"
    ],
    "location": {
     "@type": "Place",
@@ -685,44 +912,44 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "12435",
-     "streetAddress": "Alt-Treptow 6"
+     "postalCode": "10178",
+     "streetAddress": "Rosa-Luxemburg-Straße 30"
     },
-    "name": "Insel Berlin"
+    "name": "BABYLON"
    },
-   "name": "ROCK FOR CURE 2026 – Open-Air Weihnachtssingen.",
+   "name": "Nutcracker by Berlin Ballet Company - der Nussknacker im Kino Babylon",
    "offers": {
     "@type": "AggregateOffer",
-    "highPrice": "16.50",
-    "lowPrice": "8.55",
+    "highPrice": "59.00",
+    "lowPrice": "44.00",
     "offerCount": 4,
     "offers": [
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
-      "name": "HOLLY JOLLY BUUSENFREUND*IN - Stehplatz Erwachsene",
-      "price": "16.50",
+      "name": "Preiskategorie 1",
+      "price": "59.00",
       "priceCurrency": "EUR"
      },
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
-      "name": "SILENT NIGHT ROCKER*IN - Sitzplatz Erwachsene",
-      "price": "16.50",
+      "name": "Preiskategorie 2",
+      "price": "49.00",
       "priceCurrency": "EUR"
      },
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
-      "name": "JINGLE BELL JUMPER - Stehplatz Kids 3-18 Jahre",
-      "price": "8.55",
+      "name": "Preiskategorie 3",
+      "price": "44.00",
       "priceCurrency": "EUR"
      },
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
-      "name": "LITTLE DRUMMER KID - Sitzplatz Kids 3-18 Jahre",
-      "price": "8.55",
+      "name": "Rollstuhlplatz",
+      "price": "44.00",
       "priceCurrency": "EUR"
      }
     ],
@@ -730,14 +957,98 @@
    },
    "organizer": {
     "@type": "Organization",
-    "name": "dasBUUSENKOLLEKTIV e. V.",
-    "url": "https://rausgegangen.de/organizations/dasbuusenkollektiv/"
+    "name": "Team - Berlin Ballet Company",
+    "url": "https://rausgegangen.de/organizations/p-team-berlin-ballet-company/"
    },
-   "startDate": "2026-12-12T17:00+0100"
+   "startDate": "2027-01-02T18:00+0100"
+  }
+ },
+ "https://rausgegangen.de/events/priya-ragu-8/": {
+  "fetched": "2026-12-13T09:45:47+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Madras kennt Priya Ragu seit ihrer Kindheit. Für ihr drittes Album kehrte sie in die heute Chennai genannte Stadt zurück und nahm dort auf. Die Songs kannst Du live hören 👀",
+   "endDate": "2027-04-10T23:45+0200",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/d7e5099de4d54b8882d13ce54267cef5_bildschirmfoto-2026-11-19-um-113014.png"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10829",
+     "streetAddress": "Kolonnenstraße 27"
+    },
+    "name": "Baketown"
+   },
+   "name": "Priya Ragu",
+   "offers": {
+    "@type": "Offer",
+    "price": "30.00",
+    "priceCurrency": "EUR",
+    "url": "https://dice.fm/event/693n83-priya-ragu-10th-apr-baketown-berlin-tickets?lng=de",
+    "validFrom": "2027-04-10T20:00+0200"
+   },
+   "organizer": {
+    "@type": "Organization",
+    "name": "Z|ART Agency",
+    "url": "https://rausgegangen.de/organizations/zart-agency-gmbh/"
+   },
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "Priya Ragu"
+   },
+   "startDate": "2027-04-10T20:00+0200"
+  }
+ },
+ "https://rausgegangen.de/events/sex-mask-5/": {
+  "fetched": "2026-12-13T09:45:47+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Elektronik trifft auf Gitarren mit Punkkante. Das Trio Sex Mask aus Melbourne nennt seinen Sound Vague Pop und bringt ihn für Dich auf die Bühne ⚡",
+   "endDate": "2027-03-09T23:45+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/241c9b300daf436fa1bfcfa95feff94d_sm-fb-cover.png"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10245",
+     "streetAddress": "Revaler Str. 99"
+    },
+    "name": "Urban Spree"
+   },
+   "name": "Sex Mask",
+   "offers": {
+    "@type": "Offer",
+    "price": "31.00",
+    "priceCurrency": "EUR",
+    "url": "https://link.dice.fm/n4c6dbdc5bb7",
+    "validFrom": "2027-03-09T20:00+0100"
+   },
+   "organizer": {
+    "@type": "Organization",
+    "name": "Z|ART Agency",
+    "url": "https://rausgegangen.de/organizations/zart-agency-gmbh/"
+   },
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "Sex Mask"
+   },
+   "startDate": "2027-03-09T20:00+0100"
   }
  },
  "https://rausgegangen.de/events/sleigh-queens-a-very-christmas-drag-show-0/": {
-  "fetched": "2026-12-12T20:55:02+01:00",
+  "fetched": "2026-12-13T09:45:47+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -774,5 +1085,42 @@
    "startDate": "2026-12-19T19:30+0100"
   },
   "seen": "2026-11-15T18:52:24+01:00"
+ },
+ "https://rausgegangen.de/events/social-reading-club-x-buchklub-fur-alle-ilona-hartmann-0/": {
+  "fetched": "2026-12-13T09:45:47+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Wir laden zu einem besonderen Social Reading Club ein. Zusammen mit dem Buchklub für alle. Ab 10:00 kann man kommen, um 17:30 lesen wir gemeinsam eine Stunde, ab 18:30 liest Ilona Hartmann aus ihrem Roman „Junk“ und nimmt Dich mit in diese Woche.",
+   "endDate": "2026-12-14T21:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/17add07e3c404f65b69abccbff528c5c_social-reading-club.png"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10961",
+     "streetAddress": "Eva-Mamlok-Platz 1"
+    },
+    "name": "Amerika-Gedenkbibliothek"
+   },
+   "name": "Social Reading Club x Buchklub für alle | Ilona Hartmann",
+   "offers": {
+    "@type": "Offer",
+    "price": "0.00",
+    "priceCurrency": "EUR",
+    "validFrom": "2026-12-14T10:00+0100"
+   },
+   "organizer": {
+    "@type": "Organization",
+    "name": "Social Reading Club",
+    "url": "https://rausgegangen.de/organizations/social-reading-club/"
+   },
+   "startDate": "2026-12-14T10:00+0100"
+  }
  }
 }

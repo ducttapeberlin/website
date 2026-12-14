@@ -1240,3 +1240,5 @@ h2 { line-height: 1.16; }
 .q-mag .wrap h2 { font-size: clamp(28px, 3.4vw, 40px) !important; margin: 0 0 10px; }
 .q-mag p { color: #D8D8D2; margin: 0 0 18px; max-width: 62ch; }
 @media (max-width: 560px) { .q-mag .wrap { grid-template-columns: 110px minmax(0, 1fr); } }
+.fmt-photos.fmt-wide img { aspect-ratio: 3 / 2; }
+@media (max-width: 560px) { .fmt-photos.fmt-wide { grid-template-columns: 1fr; } }

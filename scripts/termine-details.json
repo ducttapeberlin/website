@@ -1,48 +1,6 @@
 {
- "https://rausgegangen.de/events/bike-routes-2/": {
-  "fetched": "2026-12-13T09:45:47+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Gerade noch im Vorprogramm von Bleachers, jetzt steht Bike Routes mit eigener Show da. Der Songwriter aus New Jersey mischt Indie Rock mit Emo und Pop Punk, nah dran an Angst und Herzschmerz 🎟️",
-   "endDate": "2027-02-24T23:45+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/frMb7uYjShSogHPSPejh_brfb-cover.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10777",
-     "streetAddress": "Nollendorfplatz 5"
-    },
-    "name": "Mikropol"
-   },
-   "name": "Bike Routes",
-   "offers": {
-    "@type": "Offer",
-    "price": "30.00",
-    "priceCurrency": "EUR",
-    "url": "https://link.dice.fm/A5ed36a9c3b2",
-    "validFrom": "2027-02-24T20:00+0100"
-   },
-   "organizer": {
-    "@type": "Organization",
-    "name": "Z|ART Agency",
-    "url": "https://rausgegangen.de/organizations/zart-agency-gmbh/"
-   },
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "Bike Routes"
-   },
-   "startDate": "2027-02-24T20:00+0100"
-  }
- },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-0/": {
-  "fetched": "2026-12-13T09:45:47+01:00",
+  "fetched": "2026-12-14T02:09:50+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -80,7 +38,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-13T09:45:47+01:00",
+  "fetched": "2026-12-14T02:09:50+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -118,7 +76,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-13T09:45:47+01:00",
+  "fetched": "2026-12-14T02:09:50+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -156,7 +114,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-13T09:45:47+01:00",
+  "fetched": "2026-12-14T02:09:50+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -194,7 +152,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-24/": {
-  "fetched": "2026-12-13T09:45:47+01:00",
+  "fetched": "2026-12-14T02:09:50+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -241,7 +199,7 @@
   "seen": "2026-11-15T18:52:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-13T09:45:47+01:00",
+  "fetched": "2026-12-14T02:09:50+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -279,7 +237,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-13T09:45:47+01:00",
+  "fetched": "2026-12-14T02:09:50+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -317,7 +275,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-13T09:45:47+01:00",
+  "fetched": "2026-12-14T02:09:50+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -355,7 +313,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-4/": {
-  "fetched": "2026-12-13T09:45:47+01:00",
+  "fetched": "2026-12-14T02:09:50+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -393,7 +351,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-5/": {
-  "fetched": "2026-12-13T09:45:47+01:00",
+  "fetched": "2026-12-14T02:09:50+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -430,63 +388,12 @@
   },
   "seen": "2026-11-20T16:39:24+01:00"
  },
- "https://rausgegangen.de/events/drag-brunch-christmas-edition-sponsored-by-fritz-kola-0/": {
-  "fetched": "2026-12-13T09:45:47+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "CHRISTMAS EDITION DRAG BRUNCH 🎄✨Duct Tape und Fritz-Kola laden euch zur Christmas Edition unseres Drag Brunch ein!Am Sonntag, den 13. Dezember, feiern wir unseren letzten Drag Brunch des Jahres auf dem Dach des The Dawn Neukölln. Freut euch auf einen festlichen Mittag mit drei Showblöcken, weihnachtlichen Drinks, gutem Essen und jeder Menge guter Laune.DIE SHOW 🎄 Durch den Brunch führen euch: 👑 EMI 👑 Rachel Intervention 👑 Amy Strong Freut euch auf drei Showblöcke voller Drag-Performances, kleine Challenges, Gewinnspiele und jede Menge Überraschungen.DAS ESSEN 🍽️ Das Essen bestellt ihr wie gewohnt à la carte direkt aus der Speisekarte des The Dawn.CHRISTMAS SPECIALS 🍹 🥤 Exklusive Drink Specials Gemeinsam mit Fritz-Kola erwarten euch weihnachtliche Signature Drinks und Specials.🧡 Aperol for a Good Cause Wer am Eingang eine kleine Spende für unsere Drag Artists dalässt, erhält als Dankeschön einen Aperol Spritz aufs Haus.🎭 Drei Showblöcke Während des gesamten Brunchs erwarten euch Drag-Performances. Perfekt, egal ob ihr zum Frühstück oder auf den letzten Aperol vorbeikommt.WICHTIGE INFOS 📍 📍 The Dawn Neukölln KALLE HALLE, Karl-Marx-Straße 101, 12043 Berlin einfach mit dem Aufzug bis ins Dachgeschoss 📅 Sonntag, 13. Dezember 🕛 12:00 bis 15:00 Uhr 💸 Eintritt frei, ihr zahlt lediglich eure Speisen und Getränke. 🪑 Tischreservierung empfohlenReserviert euren Tisch ganz einfach über OpenTable. Ohne Reservierung können wir euch leider keinen Platz garantieren.Mehr Infos & Updates findet ihr auf unserer WEBSITE und wie immer auf Instagram bei @ducttapeberlin und @fritzkola_berWir sehen uns bei der CHRISTMAS EDITION DRAG BRUNCH. 🎄💖",
-   "endDate": "2026-12-13T15:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/r6x4rdeSQNutLkAW7jZd_banner-xmas-brunch.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "12043",
-     "streetAddress": "Karl-Marx-Straße 101"
-    },
-    "name": "The Dawn Neukölln"
-   },
-   "name": "DRAG BRUNCH - Christmas Edition // sponsored by Fritz-Kola",
-   "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": null,
-    "lowPrice": null,
-    "offerCount": 0,
-    "offers": [],
-    "priceCurrency": "EUR"
-   },
-   "organizer": [
-    {
-     "@type": "Organization",
-     "name": "Amy Strong",
-     "url": "https://rausgegangen.de/organizations/page-for-team-amy-strong/"
-    },
-    {
-     "@type": "Organization",
-     "name": "DUCT TAPE",
-     "url": "https://rausgegangen.de/organizations/duct-tape/"
-    }
-   ],
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "Amy Strong"
-   },
-   "startDate": "2026-12-13T12:00+0100"
-  },
-  "seen": "2026-10-27T20:46:24+01:00"
- },
  "https://rausgegangen.de/events/duct-tape-11/": {
-  "fetched": "2026-12-13T09:45:47+01:00",
+  "fetched": "2026-12-14T02:09:50+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Musikbingo in der Orangerie 🎶Bingo, aber mit Musik: Statt Zahlen gibt es Songs. Auf jedem Bingo-Blatt stehen Musiktitel, und aus einer festen Auswahl werden zufällig Songs angespielt. Wer den Song erkennt, hakt ihn ab. Fünf in einer Reihe heißt Bingo!Drei Runden, präsentiert von DUCT TAPE, Berlins Drag-Kollektiv. Zu gewinnen gibt es Gutscheine für die Bar, Freigetränke, Shots, coole Überraschungen und mehr. 🍸📅 Donnerstag, 17.12.2026🕗 Einlass 19 Uhr, Start 20 Uhr📍 Orangerie Neukölln, Schierker Straße 8, 12051 Berlin🎟️ 10 € pro Person🪑 Tischreservierung vorab empfohlen: https://orangerie-nk.de/reserve?experience=musikbingo&date=2026-12-17 oder per Mail an reserve@orangerie-nk.deMehr von DUCT TAPE: https://ducttape.berlinDUCT TAPE ist ein Berliner Drag-Kollektiv, 2022 gegründet von EMI, Symba und Magda von Pfeffer, und produziert die größte Drag Show Berlins. Das Kollektiv verbindet Drag mit Theater, Comedy, Tanz und Musik, stand auf der Hauptbühne des Berliner CSD, tourt international und wurde 2024 mit dem REMIX Popculture Icon Award ausgezeichnet.Der Zugang zur Orangerie ist barrierefrei.",
+   "description": "Der Titel liegt Dir auf der Zunge, und auf Deinem Zettel könnte er auch stehen. Beim Musikbingo mit dem Berliner Dragkollektiv DUCT TAPE kreuzt Du erkannte Songs statt Zahlen an 👀",
    "endDate": "2026-12-18T00:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
@@ -521,71 +428,88 @@
   "tickets": "duct-tape-11",
   "tickets_ok": false
  },
- "https://rausgegangen.de/events/gutermarkt-dezember-2026-sonderedition-0/": {
-  "fetched": "2026-12-13T09:45:47+01:00",
+ "https://rausgegangen.de/events/geheimkonzert-berlin-25-by-rausgegangen-0/": {
+  "fetched": "2026-12-14T02:09:50+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Zwischen Secondhand und handgemachten Sachen hängt man schnell länger fest als geplant. Der Gütermarkt läuft alle zwei Monate und bringt Nachbar:innen zusammen, die lieber stöbern als durch Onlineshops klicken 👀",
-   "endDate": "2026-12-13T19:00+0100",
+   "description": "Na Hallo! Es ist wieder so weit: Ein Abend voller Überraschung - denn wer auf der Bühne steht, bleibt bis zum ersten Ton geheim. Wir hatten schon Blond, Berq, Ennio, Futurebae, Jassin, Anais, Katha Pauer & viele mehr zu Gast – und das schon bevor sie die großen Bühnen der Nation gestürmt haben. Also entdecke die Stars von morgen bei unseren Geheimkonzerten. 🪩",
+   "endDate": "2027-02-12T22:15+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/a558e49a26c442618ac165c97a78861d_gm-x-mas-2026-banner.jpg"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/425faa34373a4ff1ab624e55b123e3cf_geheimkonzert-hiphop-edition.png"
    ],
    "location": {
     "@type": "Place",
     "address": {
      "@type": "PostalAddress",
      "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10551",
-     "streetAddress": "Siemensstraße 27"
+     "addressLocality": "Berlin"
     },
-    "name": "ZK/U - Zentrum für Kunst und Urbanistik"
+    "name": "Secret location"
    },
-   "name": "GÜTERMARKT DEZEMBER 2026 / WINTER-EDITION!",
+   "name": "Geheimkonzert Berlin | HipHop Edition",
    "offers": {
     "@type": "AggregateOffer",
-    "highPrice": null,
-    "lowPrice": null,
-    "offerCount": 4,
+    "highPrice": "27.90",
+    "lowPrice": "21.90",
+    "offerCount": 5,
     "offers": [
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
-      "name": "Flohmarktstand 2x1 m (große Tafelplatte)",
-      "price": "35.00",
+      "name": "SCHNAPPER",
+      "price": "21.90",
       "priceCurrency": "EUR"
      },
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
-      "name": "Flohmarktstand 1x1 m (kleine Tafelplatte)",
-      "price": "20.00",
+      "name": "REGULAR",
+      "price": "25.90",
       "priceCurrency": "EUR"
      },
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
-      "name": "Kunsthandwerk 2x1 m (große Tafelplatte)",
-      "price": "45.00",
+      "name": "4er FRIENDS BUNDLE",
+      "price": "23.90",
       "priceCurrency": "EUR"
      },
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
-      "name": "Kunsthandwerk 1x1 m (kleine Tafelplatte)",
-      "price": "30.00",
+      "name": "LAST MINUTE",
+      "price": "27.90",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Mitgegangen",
+      "price": "3.80",
       "priceCurrency": "EUR"
      }
     ],
     "priceCurrency": "EUR"
    },
-   "startDate": "2026-12-13T11:00+0100"
+   "organizer": [
+    {
+     "@type": "Organization",
+     "name": "Rausgegangen Geheimkonzerte",
+     "url": "https://rausgegangen.de/organizations/rausgegangen-geheimkonzerte/"
+    },
+    {
+     "@type": "Organization",
+     "name": "Rausgegangen Geheimkonzerte Berlin",
+     "url": "https://rausgegangen.de/organizations/rausgegangen-geheimkonzerte-3/"
+    }
+   ],
+   "startDate": "2027-02-12T20:00+0100"
   }
  },
  "https://rausgegangen.de/events/house-of-pride-hop-berlin-the-main-party-of-berlin-pride-0/": {
-  "fetched": "2026-12-13T09:45:47+01:00",
+  "fetched": "2026-12-14T02:09:50+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -675,7 +599,7 @@
   "tickets_ok": true
  },
  "https://rausgegangen.de/events/insomnia-silvester-party-0/": {
-  "fetched": "2026-12-13T09:45:47+01:00",
+  "fetched": "2026-12-14T02:09:50+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -707,73 +631,16 @@
    "startDate": "2026-12-31T20:00+0100"
   }
  },
- "https://rausgegangen.de/events/jung-fesch-das-drag-fruhschoppen-im-wirtshaus-fesch-1/": {
-  "fetched": "2026-12-13T09:45:47+01:00",
+ "https://rausgegangen.de/events/kafvka-widerstand-tour-202728-15/": {
+  "fetched": "2026-12-14T02:09:50+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Bayerisches Wirtshaus und Drag passen erstaunlich gut zusammen, vor allem wenn Magda von Pfeffer und Na’Eve durch den Vormittag führen. Zwischen Live Gesang und Lip Sync sitzt Du nicht nur beim Frühschoppen, sondern mitten in einer sehr offenen Runde 🌈",
-   "endDate": "2026-12-13T13:30+0100",
+   "description": "Wut vorne, Hoffnung dahinter: KAFVKA gehen mit ihrem neuen Album Widerstand auf Tour und sagen ziemlich klar, worum es ihnen geht. Zwischen verzerrten Gitarren und Haltung wird das eher ein gemeinsamer Aufschlag als bloß ein Konzert ✊",
+   "endDate": "2028-03-11T22:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/09ca205bc62747a4a69193673ee6525c_fesch_rg_xmas.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "München",
-     "postalCode": "80469",
-     "streetAddress": "Müllerstraße 30"
-    },
-    "name": "\"fesch\" Wirtshaus & Stehausschank"
-   },
-   "name": "Jung & Fesch - Der Drag Frühschoppen im Wirtshaus Fesch",
-   "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": null,
-    "lowPrice": null,
-    "offerCount": 2,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Regulär",
-      "price": "35.00",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Stehausschank (ohne Essen)",
-      "price": "12.00",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
-   },
-   "organizer": {
-    "@type": "Organization",
-    "name": "DUCT TAPE",
-    "url": "https://rausgegangen.de/organizations/duct-tape/"
-   },
-   "startDate": "2026-12-13T10:30+0100"
-  },
-  "seen": "2026-10-27T20:46:24+01:00",
-  "tickets": "jung-fesch-das-drag-fruhschoppen-im-wirtshaus-fesch-1",
-  "tickets_ok": true
- },
- "https://rausgegangen.de/events/machine-learning-mater-lachrymarum-meine-ki-versteht-mich-me-0/": {
-  "fetched": "2026-12-13T09:45:47+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Machine Learning | Mater Lachrymarum — Meine KI versteht mich. Meine Familie nicht.Eine szenische Lesung. Vier Tage im Februar, ein Ferienhaus im Bayerischen Wald, eine Familie mit festgefahrenen Rollen und alten Konflikten. Jens Hartung will seine Freundin Anja aus diesem Familiensystem befreien und macht eine KI zu seiner Verbündeten. Doch bald füttert jeder im Haus seine eigene KI mit seiner Version der Geschichte – und jede künstliche Intelligenz bestätigt ihren Nutzer. Vier Tage später ist das Ferienhaus ein Tatort.Ein schwarzhumoriger Familienthriller über Menschen, die sich nur noch von Maschinen verstanden fühlen, sowie Maschinen, die jeweils das Beste für ihren Menschen wollen und gerade damit alle in die Katastrophe treiben. Inhaltshinweis: Gewalt und Tod, Medikamentenmissbrauch, psychische Krisen.Es lesen: Bühne Bmit Helge Bechert, Felicia Haidl, Lina Hollinger, Thomas Schmieder und Babette Winter Text: Thomas SchmiederLicht: Torsten Eissrich—Dauer ca. 2 Stunden inklusive 20 Minuten Pause.—Tickets",
-   "endDate": "2027-01-23T21:30+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/054cf97a54ea40689252f97c974683a0_img_7715.png"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/d41f3e91959141d2b9a0d19cb4cd464d_kafvka_hh_27326_d_credit_janishinz2026-03-27-154.jpg"
    ],
    "location": {
     "@type": "Place",
@@ -781,47 +648,33 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10245",
-     "streetAddress": "Boxhagener Straße 18"
+     "postalCode": "10967",
+     "streetAddress": "Hasenheide 107"
     },
-    "name": "Theatre Pool"
+    "name": "Huxleys Neue Welt"
    },
-   "name": "Machine Learning | Mater Lachrymarum – Meine KI versteht mich. Meine Familie nicht.",
+   "name": "KAFVKA - WIDERSTAND TOUR 2027/28",
    "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": "20.00",
-    "lowPrice": "12.00",
-    "offerCount": 3,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Regulär",
-      "price": "17.00",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Kulturförderung",
-      "price": "20.00",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Ermäßigt",
-      "price": "12.00",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
+    "@type": "Offer",
+    "price": 0,
+    "priceCurrency": "EUR",
+    "url": "https://shop.kafvka.de/tickets",
+    "validFrom": "2028-03-11T19:00+0100"
    },
-   "startDate": "2027-01-23T19:30+0100"
+   "organizer": {
+    "@type": "Organization",
+    "name": "Kiki's kleiner Tourneeservice",
+    "url": "https://rausgegangen.de/organizations/kikis-kleiner-tourneeservice/"
+   },
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "KAFVKA"
+   },
+   "startDate": "2028-03-11T19:00+0100"
   }
  },
  "https://rausgegangen.de/events/nep-82/": {
-  "fetched": "2026-12-13T09:45:47+01:00",
+  "fetched": "2026-12-14T02:09:50+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -853,16 +706,16 @@
    "startDate": "2027-05-18T19:00+0200"
   }
  },
- "https://rausgegangen.de/events/nnavy-1/": {
-  "fetched": "2026-12-13T09:45:47+01:00",
+ "https://rausgegangen.de/events/nye-2027-skyline-at-kotti-0/": {
+  "fetched": "2026-12-14T02:09:50+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Zwischen Soul, R&B und Jazz steht bei NNAVY vor allem diese Stimme im Raum, die man schon von COLORSxSTUDIOS kennt. Gerade startet sie mit ihrem Debütalbum I’ll Wait For You in ein neues Kapitel 🎟️",
-   "endDate": "2027-04-28T22:00+0200",
+   "description": "LIVE MUSIC. JAM SESSION. DJ SETS & FIREWORKS. ALL NIGHT LONG.Forget the usual New Year’s Eve routine. We’re taking over Kotti for one night to remember.‍Before our venue closes its doors for a major renovation, we want to celebrate with You one last time & make it a night to remember.SPECIAL DRESSCODE: Fancy CASINO Royal.Welcome 2027 right in the heart of Berlin, overlooking Kottbusser Tor from its biggest terrace – the perfect spot to enjoy the city's spectacular New Year's Eve fireworks.We start at 7 pm with free Welcome Drinks for Everyone and a free Flying Buffet throughout the night, setting the scene for an unforgettable celebration filled with live music, unexpected surprises, beautiful people & magical moments.‍THE EXPERIENCE:7 pm – Doors Open & Welcome Prosecco - Arrive, get Your glass & settle into the New Year's Eve atmosphere.7.30 – 11.30 pm – LIVE MUSIC & JAM SESSION - An evening powered by the finest musicians, bringing live performances, spontaneous collaborations and the unmistakable energy of a real jam session.From 11.30 pm – DJ SETS UNTIL 5 am - Keep the energy going, dance into the new year & celebrate until the early morning.WHAT'S INCLUDED:Welcome Drinks for EveryoneFree flying buffet throughout the nightSurprises, little treats & unexpected momentsLive music, spontaneous Jam Sessions & DJ setsA huge outdoor terrace with a fantastic fireworks viewTarot Readings, Photo Wall & Local Pop-ups‍TICKETS:FREE for DNA. Members - guests of DNA. Members pay regular€15 – Artists & Musicians Box Office - incl. Welcome Drink€28 – Regular Ticket online  - incl. Welcome Drink + 1 Drink of Your choice€35 - Regular Box Office / with Sign up (here) * incl. Welcome Drink + 1 Drink of Your choice‍SIGN UP & RSVP:‍Registration needed. Sign up here & pay at the doors:ABOUT THE LOCATION:‍This Event takes place at our new DNA. ART CLUB in the heart of Kreuzberg, right at Kottbusser Tor. With a spacious indoor area, a large dance floor, a stage to express Yourself & a huge open-air terrace overlooking Kotti - the space creates the perfect setting to get creative.HOW TO FIND US: ‍Adalbertstr. 98 (Entry via Xara Beach) If You stand in front of Rossman, it’s in the tunnel on the right side. Ring at DNA. (1st Floor)ONE LAST NIGHT.  A BRAND-NEW YEAR.  A WHOLE LOT OF LIVE MUSIC.See You Soon :) Love. DNA.",
+   "endDate": "2027-01-01T05:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/040868a2185c491397fa4742df7c6edf_nnavy_spring2027_1920x1080_de.jpg"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/ed2786538c7b4dcfb2c204b7be2061fc_whatsapp-image-2026-12-09-at-132824.jpg"
    ],
    "location": {
     "@type": "Place",
@@ -870,101 +723,131 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10997",
-     "streetAddress": "Skalitzer Strasse 85-86"
+     "postalCode": "10999",
+     "streetAddress": "Adalbertstraße 98"
     },
-    "name": "Privatclub Berlin"
+    "name": "DNA. CLUB"
    },
-   "name": "NNAVY // SUPPORT: AKA KELZZ",
-   "offers": {
-    "@type": "Offer",
-    "price": "29.50",
-    "priceCurrency": "EUR",
-    "url": "https://www.reservix.de/tickets-nnavy-ill-wait-for-you-spring-tour-2027-in-berlin-privatclub-berlin-am-28-4-2027/e2635191",
-    "validFrom": "2027-04-28T19:00+0200"
-   },
-   "organizer": {
-    "@type": "Organization",
-    "name": "RBK Fusion",
-    "url": "https://rausgegangen.de/organizations/rbk-fusion/"
-   },
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "NNAVY"
-   },
-   "startDate": "2027-04-28T19:00+0200"
-  }
- },
- "https://rausgegangen.de/events/nutcracker-by-berlin-ballet-company-8/": {
-  "fetched": "2026-12-13T09:45:47+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Im Babylon verschmilzt klassisches Ballett mit einem faszinierenden Film, der im Stil der 1920er Jahre erzählt wird. Tschaikowskys Nussknacker bekommt hier eine einzigartige Bühne, auf der Tänzer:innen aus der Leinwand treten und den Saal zu Maries zauberhaftem Traum machen 👀",
-   "endDate": "2027-01-02T19:30+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/V17gUs9qSgmjPkCNoiay_2026berlin-ballet-companyhard-nutrausgegangennew-2.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10178",
-     "streetAddress": "Rosa-Luxemburg-Straße 30"
-    },
-    "name": "BABYLON"
-   },
-   "name": "Nutcracker by Berlin Ballet Company - der Nussknacker im Kino Babylon",
+   "name": "Party of the Year - NYE 2027 - Live Music, DJs & the biggest ROOFTOP at Kottbusser Tor",
    "offers": {
     "@type": "AggregateOffer",
-    "highPrice": "59.00",
-    "lowPrice": "44.00",
-    "offerCount": 4,
+    "highPrice": null,
+    "lowPrice": null,
+    "offerCount": 2,
     "offers": [
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
-      "name": "Preiskategorie 1",
-      "price": "59.00",
+      "name": "Regulär",
+      "price": "31.50",
       "priceCurrency": "EUR"
      },
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
-      "name": "Preiskategorie 2",
-      "price": "49.00",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Preiskategorie 3",
-      "price": "44.00",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Rollstuhlplatz",
-      "price": "44.00",
+      "name": "Musicians",
+      "price": "17.20",
       "priceCurrency": "EUR"
      }
     ],
     "priceCurrency": "EUR"
    },
+   "startDate": "2026-12-31T18:00+0100"
+  }
+ },
+ "https://rausgegangen.de/events/og-lu-19/": {
+  "fetched": "2026-12-14T02:09:50+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Ein Gedicht nach Hanau war ihr Anfang, jetzt steht OG LU für Rap mit feministischer Haltung und scharfer Kante. Zwischen Protest und Punchline nimmt sie sich den Platz einfach selbst 💅🏼",
+   "endDate": "2027-02-06T05:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/13612LCwQbKgghdSQiQm_oglupressefotojanislueders02.jpg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10967",
+     "streetAddress": "Hasenheide 107"
+    },
+    "name": "Huxleys Neue Welt"
+   },
+   "name": "OG LU",
+   "offers": {
+    "@type": "Offer",
+    "price": "36.90",
+    "priceCurrency": "EUR",
+    "url": "https://www.ticketmaster.de/event/og-lu-alle-chayas-alle-bitches-tour-2027-tickets/1035217700",
+    "validFrom": "2027-02-05T20:00+0100"
+   },
    "organizer": {
     "@type": "Organization",
-    "name": "Team - Berlin Ballet Company",
-    "url": "https://rausgegangen.de/organizations/p-team-berlin-ballet-company/"
+    "name": "Trinity Music",
+    "url": "https://rausgegangen.de/organizations/trinity-music-ah-4tam/"
    },
-   "startDate": "2027-01-02T18:00+0100"
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "OG LU"
+   },
+   "startDate": "2027-02-05T20:00+0100"
+  }
+ },
+ "https://rausgegangen.de/events/one-night-jam-open-choir-6/": {
+  "fetched": "2026-12-14T02:09:50+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "You always wanted to sing in a choir? You can try it for one night! This is the One Night Jam where you can be part of an Open Choir, sing your heart out and feel the community but it‘s all without commitment! Come by if you you want to satisfy your singing needs, experience intimate moments harmonizing with strangers and try out sounds and dynamics just by using your singing voice. No audition, no judgement, no audience, only a fun experience you will leave full of endorphins! Gitte Wolffson is a singer and vocal coach from Berlin who wants to create a welcoming space where you can get it all! With a lot of passion she leads you through two hours of vocal music at every Jam for the ultimate choir experience. There will be planned and spontaneous music moments woven into an amazing evening.This is Berlins only choir jamming on the illuminated dancefloor of a nightclub! The One Night Jam takes place every first thursday of the month at Beate Uwe and welcomes everyone who likes to join!You don’t need to read sheet music because the choir lines will be taught in the moment and practised in sections. Every Jam there will be a focus song of which we are practicing 3-parts-harmonies together!We are a space where voices are not being classified by gender. You decide if you sing high, mid or low voice. So just bring yourself or take a friend and enjoy this offline event where we connect through creating music together. Book your ticket, come and sing!22€ VVK 27€ AK Start: 20:00hDoors: 19:30hDon’t be too late! The venue closes 20 minutes after the start and we can’t let you in afterwards due to the protection of the musical intimacy. Get your drinks at the bar, open also after the event!Zero tolerance for racism, sexism, anti-semitism, queerphobia, ableism or any other form of discrimination!",
+   "endDate": "2027-01-06T22:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/SpDwREeaTpeAZco3FfkN_a8f22044-346c-4994-bd49-e9950d758a27.jpeg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10179",
+     "streetAddress": "Schillingstr. 31"
+    },
+    "name": "Beate Uwe"
+   },
+   "name": "One Night Jam - Open Choir",
+   "offers": {
+    "@type": "AggregateOffer",
+    "highPrice": "23.92",
+    "lowPrice": "18.62",
+    "offerCount": 2,
+    "offers": [
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Early Bird",
+      "price": "18.62",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Regulär",
+      "price": "23.92",
+      "priceCurrency": "EUR"
+     }
+    ],
+    "priceCurrency": "EUR"
+   },
+   "startDate": "2027-01-06T20:00+0100"
   }
  },
  "https://rausgegangen.de/events/priya-ragu-8/": {
-  "fetched": "2026-12-13T09:45:47+01:00",
+  "fetched": "2026-12-14T02:09:50+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -1005,50 +888,8 @@
    "startDate": "2027-04-10T20:00+0200"
   }
  },
- "https://rausgegangen.de/events/sex-mask-5/": {
-  "fetched": "2026-12-13T09:45:47+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Elektronik trifft auf Gitarren mit Punkkante. Das Trio Sex Mask aus Melbourne nennt seinen Sound Vague Pop und bringt ihn für Dich auf die Bühne ⚡",
-   "endDate": "2027-03-09T23:45+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/241c9b300daf436fa1bfcfa95feff94d_sm-fb-cover.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10245",
-     "streetAddress": "Revaler Str. 99"
-    },
-    "name": "Urban Spree"
-   },
-   "name": "Sex Mask",
-   "offers": {
-    "@type": "Offer",
-    "price": "31.00",
-    "priceCurrency": "EUR",
-    "url": "https://link.dice.fm/n4c6dbdc5bb7",
-    "validFrom": "2027-03-09T20:00+0100"
-   },
-   "organizer": {
-    "@type": "Organization",
-    "name": "Z|ART Agency",
-    "url": "https://rausgegangen.de/organizations/zart-agency-gmbh/"
-   },
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "Sex Mask"
-   },
-   "startDate": "2027-03-09T20:00+0100"
-  }
- },
  "https://rausgegangen.de/events/sleigh-queens-a-very-christmas-drag-show-0/": {
-  "fetched": "2026-12-13T09:45:47+01:00",
+  "fetched": "2026-12-14T02:09:50+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -1086,16 +927,16 @@
   },
   "seen": "2026-11-15T18:52:24+01:00"
  },
- "https://rausgegangen.de/events/social-reading-club-x-buchklub-fur-alle-ilona-hartmann-0/": {
-  "fetched": "2026-12-13T09:45:47+01:00",
+ "https://rausgegangen.de/events/speed-dating-berlin-20-35-jahre-2/": {
+  "fetched": "2026-12-14T02:09:50+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Wir laden zu einem besonderen Social Reading Club ein. Zusammen mit dem Buchklub für alle. Ab 10:00 kann man kommen, um 17:30 lesen wir gemeinsam eine Stunde, ab 18:30 liest Ilona Hartmann aus ihrem Roman „Junk“ und nimmt Dich mit in diese Woche.",
-   "endDate": "2026-12-14T21:00+0100",
+   "description": "Was fragst Du jemanden, den Du gerade erst kennengelernt hast? Bei dieser Ausgabe fürs heterosexuelle Dating bekommst Du Anregungen für die kurzen Gespräche, falls Dir der Einstieg schwerfällt 👀",
+   "endDate": "2027-01-19T23:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/17add07e3c404f65b69abccbff528c5c_social-reading-club.png"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/YHsOcABSsCHTKph7xjgw_speeddating260806templatebannerapp-1-1.png"
    ],
    "location": {
     "@type": "Place",
@@ -1103,24 +944,104 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10961",
-     "streetAddress": "Eva-Mamlok-Platz 1"
+     "postalCode": "10625",
+     "streetAddress": "Kantstraße 127"
     },
-    "name": "Amerika-Gedenkbibliothek"
+    "name": "Dufte Berlin"
    },
-   "name": "Social Reading Club x Buchklub für alle | Ilona Hartmann",
+   "name": "SPEED DATING Berlin | 20 - 35 Jahre",
    "offers": {
-    "@type": "Offer",
-    "price": "0.00",
-    "priceCurrency": "EUR",
-    "validFrom": "2026-12-14T10:00+0100"
+    "@type": "AggregateOffer",
+    "highPrice": null,
+    "lowPrice": null,
+    "offerCount": 2,
+    "offers": [
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Ticket | Ich bin ein Mann",
+      "price": "24.90",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Ticket | Ich bin eine Frau",
+      "price": "24.90",
+      "priceCurrency": "EUR"
+     }
+    ],
+    "priceCurrency": "EUR"
    },
-   "organizer": {
-    "@type": "Organization",
-    "name": "Social Reading Club",
-    "url": "https://rausgegangen.de/organizations/social-reading-club/"
+   "organizer": [
+    {
+     "@type": "Organization",
+     "name": "Rausgegangen Events",
+     "url": "https://rausgegangen.de/organizations/rausgegangen-events/"
+    },
+    {
+     "@type": "Organization",
+     "name": "Speed Dating by Rausgegangen",
+     "url": "https://rausgegangen.de/organizations/speed-dating-by-rausgegangen/"
+    }
+   ],
+   "startDate": "2027-01-19T19:30+0100"
+  }
+ },
+ "https://rausgegangen.de/events/tati-comedy-one-laugh-night-79/": {
+  "fetched": "2026-12-14T02:09:50+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": " 🥂 SILVESTER SPEZIAL – GLITTER COMEDY! 🎤 Starte lachend ins neue Jahr! Am 31.12.2026 erwartet dich im Tati Goes Underground ein besonderer Silvesterabend voller Comedy, guter Stimmung und Überraschungen. 🎭 Zwei Shows:🕗 20:00 Uhr🕙 22:00 Uhr 🍸 Glitter Spritz als Welcome Drink 🔥 Nur 45 Sitzplätze! Warte nicht bis zur letzten Minute. Sichere dir jetzt dein Ticket! 🎟️ JETZT TICKETS SICHERN! #SilvesterBerlin #ComedyBerlin #StandUpBerlin #BerlinEvents   Einlass  ab 31.12.2026 19:00 Uhr bis 31.12.2026 20:00 Uhr      inkl. einen Glitterspritz mit oder ohne Alk.     Eintritt  ab 23 Jahre",
+   "endDate": "2026-12-31T23:30+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/02574dbeccc643749352db2f112784f8_bildschirmfoto-2026-12-10-um-163926.jpg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10405",
+     "streetAddress": "Metzer Straße 2"
+    },
+    "name": "Tati goes Underground"
    },
-   "startDate": "2026-12-14T10:00+0100"
+   "name": "🥂 SILVESTER SPEZIAL – GLITTER COMEDY! 🎤",
+   "offers": {
+    "@type": "AggregateOffer",
+    "highPrice": "55.00",
+    "lowPrice": "40.00",
+    "offerCount": 3,
+    "offers": [
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Frühbücher",
+      "price": "45.00",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Regulär",
+      "price": "55.00",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Studenten",
+      "price": "40.00",
+      "priceCurrency": "EUR"
+     }
+    ],
+    "priceCurrency": "EUR"
+   },
+   "startDate": "2026-12-31T22:00+0100"
   }
  }
 }

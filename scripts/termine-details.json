@@ -1,14 +1,14 @@
 {
- "https://rausgegangen.de/events/bdrmm-9/": {
-  "fetched": "2026-12-16T07:41:51+01:00",
+ "https://rausgegangen.de/events/bruchbude-bis-keiner-mehr-kann-tour-2027-2/": {
+  "fetched": "2026-12-16T19:09:27+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Gitarren auf Zimmerlautstärke sind bei bdrmm eher nicht zu erwarten. Das Trio bringt Shoegaze und Noise auf die Bühne, Du kannst Dich also auf eine ordentliche Ladung Gitarrensound einstellen ⚡",
-   "endDate": "2027-04-29T23:45+0200",
+   "description": "Bevor BRUCHBUDE eine Band waren, machten die Zwillinge Finn und Jonas als Duo Musik. Auf der Bühne hörst Du sie jetzt mit Gitarren, die ordentlich knistern ⚡",
+   "endDate": "2027-10-25T23:00+0200",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/3de96ed5f5da4c13b8777077a5215681_bdrmm-fb-banner.png"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/a36d1c51f9934950b0483b34ccbc3e06_facebook-event-header-bruchbude-bis-keiner-mehr-kann-tour-2027-1.jpg"
    ],
    "location": {
     "@type": "Place",
@@ -21,28 +21,28 @@
     },
     "name": "Lido"
    },
-   "name": "bdrmm",
+   "name": "BRUCHBUDE • BIS KEINER MEHR KANN TOUR 2027",
    "offers": {
     "@type": "Offer",
-    "price": "30.00",
+    "price": "35.10",
     "priceCurrency": "EUR",
-    "url": "https://link.dice.fm/Jca0692f12a1",
-    "validFrom": "2027-04-29T20:00+0200"
+    "url": "https://bruchbude.krasserstoff.com",
+    "validFrom": "2027-10-25T19:00+0200"
    },
    "organizer": {
     "@type": "Organization",
-    "name": "Z|ART Agency",
-    "url": "https://rausgegangen.de/organizations/zart-agency-gmbh/"
+    "name": "LANDSTREICHER BOOKING",
+    "url": "https://rausgegangen.de/organizations/landstreicher-booking-ah-fk3y/"
    },
    "performer": {
     "@type": "PerformingGroup",
-    "name": "bdrmm"
+    "name": "BRUCHBUDE"
    },
-   "startDate": "2027-04-29T20:00+0200"
+   "startDate": "2027-10-25T19:00+0200"
   }
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-0/": {
-  "fetched": "2026-12-16T07:41:51+01:00",
+  "fetched": "2026-12-16T19:09:27+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -80,7 +80,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-16T07:41:51+01:00",
+  "fetched": "2026-12-16T19:09:27+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -118,7 +118,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-16T07:41:51+01:00",
+  "fetched": "2026-12-16T19:09:27+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -156,7 +156,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-16T07:41:51+01:00",
+  "fetched": "2026-12-16T19:09:27+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -194,7 +194,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-24/": {
-  "fetched": "2026-12-16T07:41:51+01:00",
+  "fetched": "2026-12-16T19:09:27+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -241,7 +241,7 @@
   "seen": "2026-11-15T18:52:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-16T07:41:51+01:00",
+  "fetched": "2026-12-16T19:09:27+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -279,7 +279,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-16T07:41:51+01:00",
+  "fetched": "2026-12-16T19:09:27+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -317,7 +317,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-16T07:41:51+01:00",
+  "fetched": "2026-12-16T19:09:27+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -355,7 +355,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-4/": {
-  "fetched": "2026-12-16T07:41:51+01:00",
+  "fetched": "2026-12-16T19:09:27+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -393,7 +393,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-5/": {
-  "fetched": "2026-12-16T07:41:51+01:00",
+  "fetched": "2026-12-16T19:09:27+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -431,7 +431,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/duct-tape-11/": {
-  "fetched": "2026-12-16T07:41:51+01:00",
+  "fetched": "2026-12-16T19:09:27+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -470,41 +470,8 @@
   "tickets": "duct-tape-11",
   "tickets_ok": false
  },
- "https://rausgegangen.de/events/hopepunk-0/": {
-  "fetched": "2026-12-16T07:41:51+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Was wäre, wenn Freude unsere stärkste Form des Widerstands wäre? Wenn wir Tanzen nicht trotz, sondern gerade wegen unserer Erschöpfung, unserer Wut und unserer Trauer als Akt radikaler Hoffnung begreifen? In ihrer Performance „Hopepunk“, die im Dezember im Radialsystem Premiere feiert, erkunden die Choreografin Julia B. Laperrière, vier Tänzer*innen und eine Musikerin die Frage, wie sich zunehmender Apathie, Einsamkeit und Angst mit Schweiß, Rhythmus und Verletzlichkeit begegnen lässt: Ein choreografisches Manifest, das Freude als Widerstand feiert.Auf der Bühne treffen Körper aufeinander, die schwitzen, sich im und gegen den Takt bewegen, scheitern und immer wieder nach Verbindungen suchen. Inspiriert von hybriden Bewegungspraktiken aus Clubkultur, Groove und somatischen Ansätzen entfaltet sich ein dynamisches Zusammenspiel zwischen individueller Erfahrung und gemeinsamen Handeln. „Hopepunk“ versteht Tanz als geteilte Ressource und verkörperte Strategie für freudigen Protest und kollektive Fürsorge. Hoffnung wird  damit zu einer aktiven Praxis, die sich miteinander einüben lässt.„Hopepunk“ wird im Rahmen der :LOVE:-Kooperation zwischen der Tanzfabrik Berlin und Radialsystem in den Räumen des Radialsystems gezeigt. Mit der Initiative „Radialsystem ♥ Tanzfabrik“ kooperieren die beiden Institutionen, um gezielt die Präsentationsbedingungen von Tanzschaffenden zu verbessern.",
-   "endDate": "2026-12-18T05:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://rausgegangen.s3.amazonaws.com/wejk7a9bumrw.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10243",
-     "streetAddress": "Holzmarktstr. 33"
-    },
-    "name": "Radialsystem"
-   },
-   "name": "Hopepunk",
-   "offers": {
-    "@type": "Offer",
-    "price": "15.00",
-    "priceCurrency": "EUR",
-    "url": "https://pretix.eu/tanzfabrikberlin/Hopepunk/",
-    "validFrom": "2026-12-17T18:30+0100"
-   },
-   "startDate": "2026-12-17T18:30+0100"
-  }
- },
  "https://rausgegangen.de/events/house-of-pride-hop-berlin-the-main-party-of-berlin-pride-0/": {
-  "fetched": "2026-12-16T07:41:51+01:00",
+  "fetched": "2026-12-16T19:09:27+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -593,16 +560,16 @@
   "tickets": "house-of-pride-hop-berlin-the-main-party-of-berlin-pride",
   "tickets_ok": true
  },
- "https://rausgegangen.de/events/imminence-tour-2027-5/": {
-  "fetched": "2026-12-16T07:41:51+01:00",
+ "https://rausgegangen.de/events/mon-laferte-femme-fatale-tour-berlin-0/": {
+  "fetched": "2026-12-16T19:09:27+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Diese Geigenlinie mitten im Metalcore kommt von Eddie Berg selbst, und genau daran erkennst Du Imminence sofort. Auf Tour sind sie mit August Burns Red, also eher kein Abend für halbe Sachen ⚡",
-   "endDate": "2027-01-29T23:00+0100",
+   "description": "Mon Laferte hält Widersprüche ziemlich locker zusammen: Bolero, Blues und Alternative Rock stehen bei ihr einfach nebeneinander. Für Deutschland bleibt es bei einem einzigen Termin, also eher seltene Gelegenheit als Routine 🎟️",
+   "endDate": "2027-01-24T23:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/f123e483e8af404e985b7996f01420d3_01_imm-am-eu27_4x5.jpg"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/vtallFEmTN2k2yw8a3RC_rbk-laferte-fb-eventheader10-30.jpg"
    ],
    "location": {
     "@type": "Place",
@@ -610,37 +577,41 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10965",
-     "streetAddress": "Columbiadamm 13-21"
+     "postalCode": "10243",
+     "streetAddress": "Uber-Platz"
     },
-    "name": "Columbiahalle"
+    "name": "Uber Eats Music Hall"
    },
-   "name": "IMMINENCE | Axis Mundi: Europe 2027. Live with string quartet.",
+   "name": "MON LAFERTE // FEMME FATALE TOUR // BERLIN",
    "offers": {
     "@type": "Offer",
-    "price": 0,
+    "price": "60.00",
     "priceCurrency": "EUR",
-    "url": "https://www.eventim.de/artist/imminence/imminence-europe-2027-4164444/?affiliate=DRH#calendar-start=2027-01",
-    "validFrom": "2027-01-29T19:30+0100"
+    "url": "https://www.reservix.de/tickets-mon-laferte/bedd06484-a5ae-48c6-aceb-45c84144ef7d",
+    "validFrom": "2027-01-24T20:00+0100"
    },
    "organizer": {
     "@type": "Organization",
-    "name": "PRK Dreamhaus",
-    "url": "https://rausgegangen.de/organizations/prk-dreamhaus/"
+    "name": "RBK Fusion",
+    "url": "https://rausgegangen.de/organizations/rbk-fusion/"
    },
-   "startDate": "2027-01-29T19:30+0100"
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "Mon Laferte"
+   },
+   "startDate": "2027-01-24T20:00+0100"
   }
  },
- "https://rausgegangen.de/events/insomnia-silvester-party-0/": {
-  "fetched": "2026-12-16T07:41:51+01:00",
+ "https://rausgegangen.de/events/nutcracker-by-berlin-ballet-company-8/": {
+  "fetched": "2026-12-16T19:09:27+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Die grosse INSOMNIA-Silvesterparty Open Club for hedonistic People Trance, Techno & Electro by DJs Monty, Epicx, Francee, DonDilone Midnight Surprise Show & Countdown BDSM-Katakomben - Whirlpool - Paar-Ebene NextGen Ticket (18-28 J.) & Sozial Ticket 20€ Bitte Tickets an der Abendkasse kaufen.  Wir Berliner feiern zwar das ganze Jahr über, aber der Jahreswechsel ist dann doch was ganz besonderes. Und besonders wild geht es natürlich zu, wenn die Hedonisten der Hauptstadt die Korken im INSOMNIA knallen lassen.  Wenn die Konfetti-Kanonen sprühen, der Champagner in Strömen fließt und Ihr kinky ins neue Jahr startet, dann wisst Ihr dass Ihr richtig seid auf der besten Silversterparty der Stadt.  Lasst Euch von uns verwöhnen und feiert mit uns und allen Freunden des INSOMNIA vom Silvesterabend bis tief in den Neujahrs- Morgen im bunten Laserlicht zu den Beats von den INSOMNIA-Resident-DJ's und einer einmaligen Show.  Aber auch für erotisch-sinnliche Momente wird Zeit sein - auf der Empore oder in einem der zahlreichen Spielräume, denn Euch werden natürlich auch heute die neuen Räumlichkeiten im Basement zur Verfügung stehen.  Damit die Party um Mitternacht so richtig in Fahrt ist, starten wir schon ab 20 Uhr!",
-   "endDate": "2027-01-01T05:00+0100",
+   "description": "Im Babylon verschmilzt klassisches Ballett mit einem faszinierenden Film, der im Stil der 1920er Jahre erzählt wird. Tschaikowskys Nussknacker bekommt hier eine einzigartige Bühne, auf der Tänzer:innen aus der Leinwand treten und den Saal zu Maries zauberhaftem Traum machen 👀",
+   "endDate": "2027-01-02T19:30+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/sCxNTKeTtQuFsmgkGog5_insomniasilvesterrausgegangen1920x1080final.jpg"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/V17gUs9qSgmjPkCNoiay_2026berlin-ballet-companyhard-nutrausgegangennew-2.png"
    ],
    "location": {
     "@type": "Place",
@@ -648,114 +619,67 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "12099",
-     "streetAddress": "Alt-Tempelhof 17-19"
+     "postalCode": "10178",
+     "streetAddress": "Rosa-Luxemburg-Straße 30"
     },
-    "name": "Insomnia Club Berlin"
+    "name": "BABYLON"
    },
-   "name": "INSOMNIA Silvester Party",
-   "offers": {
-    "@type": "Offer",
-    "price": "30.00",
-    "priceCurrency": "EUR",
-    "url": "https://www.insomnia-berlin.de/partys_party-detail.html?id=5125",
-    "validFrom": "2026-12-31T20:00+0100"
-   },
-   "startDate": "2026-12-31T20:00+0100"
-  }
- },
- "https://rausgegangen.de/events/love-at-first-slide-berlin-power-point-dating-by-rausgegange-15/": {
-  "fetched": "2026-12-16T07:41:51+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Wir bringen mit LOVE AT FIRST SLIDE Dating auf die Bühne: Freund:innen stellen in kurzen Power Point Präsentationen ihre Lieblingssingle vor – charmant, humorvoll und ganz ohne Swipe. Nach den witzigen Pitches kannst du bei Speed-Dating und Barabend neue Begegnungen entdecken. 💘🎤💫",
-   "endDate": "2027-02-18T23:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/G4DW5S6EQHOrXfM562GP_lafsbannerappstraight-2-5.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10625",
-     "streetAddress": "Kantstraße 127"
-    },
-    "name": "Dufte Berlin"
-   },
-   "name": "LOVE AT FIRST SLIDE Berlin | Power Point Dating by Rausgegangen 💖",
+   "name": "Nutcracker by Berlin Ballet Company - der Nussknacker im Kino Babylon",
    "offers": {
     "@type": "AggregateOffer",
-    "highPrice": "19.50",
-    "lowPrice": "10.00",
-    "offerCount": 5,
+    "highPrice": "59.00",
+    "lowPrice": "44.00",
+    "offerCount": 4,
     "offers": [
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
-      "name": "Presenterticket",
-      "price": "10.00",
+      "name": "Preiskategorie 1",
+      "price": "59.00",
       "priceCurrency": "EUR"
      },
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
-      "name": "Publikum Ticket | Ich bin eine hetero Frau",
-      "price": "19.50",
+      "name": "Preiskategorie 2",
+      "price": "49.00",
       "priceCurrency": "EUR"
      },
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
-      "name": "Publikum Ticket | Ich bin ein hetero Mann",
-      "price": "19.50",
+      "name": "Preiskategorie 3",
+      "price": "44.00",
       "priceCurrency": "EUR"
      },
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
-      "name": "Publikum Ticket | Ich bin queer",
-      "price": "19.50",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Mitgegangen",
-      "price": "3.80",
+      "name": "Rollstuhlplatz",
+      "price": "44.00",
       "priceCurrency": "EUR"
      }
     ],
     "priceCurrency": "EUR"
    },
-   "organizer": [
-    {
-     "@type": "Organization",
-     "name": "LOVE AT FIRST SLIDE BERLIN by Rausgegangen",
-     "url": "https://rausgegangen.de/organizations/love-at-first-slide-berlin-by-rausgegangen/"
-    },
-    {
-     "@type": "Organization",
-     "name": "LOVE AT FIRST SLIDE by Rausgegangen",
-     "url": "https://rausgegangen.de/organizations/love-at-first-slide-by-rausgegangen/"
-    }
-   ],
-   "startDate": "2027-02-18T19:00+0100"
+   "organizer": {
+    "@type": "Organization",
+    "name": "Team - Berlin Ballet Company",
+    "url": "https://rausgegangen.de/organizations/p-team-berlin-ballet-company/"
+   },
+   "startDate": "2027-01-02T18:00+0100"
   }
  },
- "https://rausgegangen.de/events/off-the-rails-dahin-batzoo-0/": {
-  "fetched": "2026-12-16T07:41:51+01:00",
+ "https://rausgegangen.de/events/paper-art-collage-workshop-1/": {
+  "fetched": "2026-12-16T19:09:27+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "D.$ahin wuchs mit traditioneller türkischer Musik auf, BAT ZOO prägte die Plattensammlung seines Vaters. Bei Off the Rails hörst Du beide mit ihren eigenen Songs live 🎟️",
-   "endDate": "2027-02-12T05:00+0100",
+   "description": "Workshop: Papier-Collagen  – Kreative Auszeit  Intuitiv und EntschleunigendDu möchtest kreativ werden, eigene Kunstwerke erschaffen und in die Welt der analogen Papierkunst eintauchen? ✂️✨ In diesem praktischen Workshop lernst du, wie aus alten Papieren, feinen Texturen und experimentellen Techniken ausdrucksstarke Collagen entstehen. Egal ob Anfänger:in oder Fortgeschritten – du wirst Schritt für Schritt angeleitet und nimmst am Ende dein ganz persönliches Unikat mit nach Hause! Was dich erwartet:Techniken & Experimente: Einblicke in Materialkunde, Komposition, Papier-CollageKreative Freiheit: Raum zum Experimentieren, Schneiden, Reißen, Drucken und Schichten.Alles inklusive: Sämtliche Materialien (selbstgeschöpftes Papier, Büttenpapier, Farben, Werkzeuge etc.) werden gestellt.Entspannte Atmosphäre: Ein inspirierender Raum, good vibes und Raum zum Durchatmen.Details & Infos:Dauer: 2 StundenMaterialkosten: bereits im Ticketpreis enthalten Mitbringen: Nur dich selbst und Lust am Gestalten! (Gerne auch eigene alte Papiere oder Zeitungen, falls du persönliche Elemente einarbeiten möchtest).Schnapp dir deine Liebsten oder komm alleine vorbei und lerne neue Gleichgesinnte kennen. Die Plätze sind begrenzt – sichere dir jetzt dein Ticket! 🎨  Hands-on Kreativität vor Ort - Anmeldung schnell unter: @mi.m_ltpp   Links: mimltpp.com | Instagram: @mi.m_ltpp @kunstraumheartspace Liebe Grüße!",
+   "endDate": "2026-12-18T18:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/9f70ab42e7e4485f969027789f06fe0e_otr_dsahin-batzoo_horiz_fb.png"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/53cc8fe3920d4c32a737295eb40b6718_unnamed.jpg"
    ],
    "location": {
     "@type": "Place",
@@ -763,76 +687,54 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10245",
-     "streetAddress": "Revaler Strasse 99"
+     "postalCode": "10407",
+     "streetAddress": "Danziger Straße 172"
     },
-    "name": "Badehaus Berlin"
+    "name": "Kunstraum Heartspace"
    },
-   "name": "Off the Rails: D.$ahin & Bat Zoo",
+   "name": "Paper Art Collage WORKSHOP",
    "offers": {
-    "@type": "Offer",
-    "availability": "https://schema.org/InStock",
-    "price": "10.14",
-    "priceCurrency": "EUR",
-    "url": "https://t.rausgegangen.de/tickets/off-the-rails-dahin-batzoo",
-    "validFrom": "2026-11-09T11:01+0100"
+    "@type": "AggregateOffer",
+    "highPrice": null,
+    "lowPrice": null,
+    "offerCount": 4,
+    "offers": [
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Regulär",
+      "price": "27.10",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Ermäßigt",
+      "price": "20.21",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Patron-Ticket / Förderer-Ticket",
+      "price": "35.05",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "mit Rabattcode",
+      "price": "20.00",
+      "priceCurrency": "EUR"
+     }
+    ],
+    "priceCurrency": "EUR"
    },
-   "organizer": {
-    "@type": "Organization",
-    "name": "Off the Rails",
-    "url": "https://rausgegangen.de/organizations/off-the-rails/"
-   },
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "D.$ahin"
-   },
-   "startDate": "2027-02-11T19:00+0100"
-  }
- },
- "https://rausgegangen.de/events/priya-ragu-8/": {
-  "fetched": "2026-12-16T07:41:51+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Madras kennt Priya Ragu seit ihrer Kindheit. Für ihr drittes Album kehrte sie in die heute Chennai genannte Stadt zurück und nahm dort auf. Die Songs kannst Du live hören 👀",
-   "endDate": "2027-04-10T23:45+0200",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/d7e5099de4d54b8882d13ce54267cef5_bildschirmfoto-2026-11-19-um-113014.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10829",
-     "streetAddress": "Kolonnenstraße 27"
-    },
-    "name": "Baketown"
-   },
-   "name": "Priya Ragu",
-   "offers": {
-    "@type": "Offer",
-    "price": "30.00",
-    "priceCurrency": "EUR",
-    "url": "https://dice.fm/event/693n83-priya-ragu-10th-apr-baketown-berlin-tickets?lng=de",
-    "validFrom": "2027-04-10T20:00+0200"
-   },
-   "organizer": {
-    "@type": "Organization",
-    "name": "Z|ART Agency",
-    "url": "https://rausgegangen.de/organizations/zart-agency-gmbh/"
-   },
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "Priya Ragu"
-   },
-   "startDate": "2027-04-10T20:00+0200"
+   "startDate": "2026-12-18T16:00+0100"
   }
  },
  "https://rausgegangen.de/events/rockfrannz-7/": {
-  "fetched": "2026-12-16T07:41:51+01:00",
+  "fetched": "2026-12-16T19:09:27+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -864,16 +766,16 @@
    "startDate": "2026-12-18T21:00+0100"
   }
  },
- "https://rausgegangen.de/events/skyline-bling-silvester-auf-dem-klunkerkranich-2026-0/": {
-  "fetched": "2026-12-16T07:41:51+01:00",
+ "https://rausgegangen.de/events/sex-mask-5/": {
+  "fetched": "2026-12-16T19:09:27+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "895 Stufen vor Mitternacht, dann stehst Du zwischen drei Floors und einmal komplett Feuerwerk rundherum. Tickets gibt es nur im Vorverkauf, also kein spontanes Hochlaufen in Glitzer 🪩",
-   "endDate": "2027-01-01T07:30+0100",
+   "description": "Elektronik trifft auf Gitarren mit Punkkante. Das Trio Sex Mask aus Melbourne nennt seinen Sound Vague Pop und bringt ihn für Dich auf die Bühne ⚡",
+   "endDate": "2027-03-09T23:45+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/X003uvlQSUpFrX70kn6f_kk-nye26-rausgegangen.jpg"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/241c9b300daf436fa1bfcfa95feff94d_sm-fb-cover.png"
    ],
    "location": {
     "@type": "Place",
@@ -881,47 +783,33 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "12043",
-     "streetAddress": "Karl-Marx-Straße 66"
+     "postalCode": "10245",
+     "streetAddress": "Revaler Str. 99"
     },
-    "name": "KLUNKERKRANICH"
+    "name": "Urban Spree"
    },
-   "name": "SKYLINE BLING  * Silvester auf dem  Klunkerkranich 2026",
+   "name": "Sex Mask",
    "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": null,
-    "lowPrice": null,
-    "offerCount": 3,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Phase 1",
-      "price": "48.30",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Phase 2",
-      "price": "53.60",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Phase 3",
-      "price": "58.90",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
+    "@type": "Offer",
+    "price": "31.00",
+    "priceCurrency": "EUR",
+    "url": "https://link.dice.fm/n4c6dbdc5bb7",
+    "validFrom": "2027-03-09T20:00+0100"
    },
-   "startDate": "2026-12-31T19:00+0100"
+   "organizer": {
+    "@type": "Organization",
+    "name": "Z|ART Agency",
+    "url": "https://rausgegangen.de/organizations/zart-agency-gmbh/"
+   },
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "Sex Mask"
+   },
+   "startDate": "2027-03-09T20:00+0100"
   }
  },
  "https://rausgegangen.de/events/sleigh-queens-a-very-christmas-drag-show-0/": {
-  "fetched": "2026-12-16T07:41:51+01:00",
+  "fetched": "2026-12-16T19:09:27+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -960,7 +848,7 @@
   "seen": "2026-11-15T18:52:24+01:00"
  },
  "https://rausgegangen.de/events/speed-dating-berlin-20-35-jahre-2/": {
-  "fetched": "2026-12-16T07:41:51+01:00",
+  "fetched": "2026-12-16T19:09:27+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -1020,8 +908,41 @@
    "startDate": "2027-01-19T19:30+0100"
   }
  },
+ "https://rausgegangen.de/events/standup-comedy-show-skoa-comedy-in-kreuzberg-25/": {
+  "fetched": "2026-12-16T19:09:27+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Mit wechselnden Comedians aus der Berliner Comedy-Szene sowie Gästen aus ganz Deutschland erwartet euch ein abwechslungsreiches Programm!#SKOA Comedy ist ein Open-Mic mit ausgewählten Comedians, die für Lachen und Unterhaltung sorgen.Jede Woche treten neue Comedians auf und testen ihre Jokes. Ein unvergesslicher Abend voller guter Laune und positiver Vibes ist garantiert. Kommt vorbei – wir freuen uns auf euch!Die Shows sind spendenbasiert. Ihr könnt euch kostenlos einen Platz sichern, am Ende freuen wir uns aber über eine kleine Spende (gerne 10-15 €).",
+   "endDate": "2026-12-17T21:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/U8ys1gFFRxKn1eEmA3vg_skoacomedyteaser.jpg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10997",
+     "streetAddress": "Skalitzerstr. 64"
+    },
+    "name": "Bar Beetroot"
+   },
+   "name": "Standup Comedy Show - SKOA Comedy in Kreuzberg",
+   "offers": {
+    "@type": "Offer",
+    "price": 0,
+    "priceCurrency": "EUR",
+    "url": "https://www.eventbrite.de/e/standup-comedy-show-skoa-comedy-in-kreuzberg-tickets-1509188536539?aff=oddtdtcreator",
+    "validFrom": "2026-12-17T19:00+0100"
+   },
+   "startDate": "2026-12-17T19:00+0100"
+  }
+ },
  "https://rausgegangen.de/events/synth-pop-troubadour-friends-1/": {
-  "fetched": "2026-12-16T07:41:51+01:00",
+  "fetched": "2026-12-16T19:09:27+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",

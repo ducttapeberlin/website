@@ -1,48 +1,6 @@
 {
- "https://rausgegangen.de/events/bruchbude-bis-keiner-mehr-kann-tour-2027-2/": {
-  "fetched": "2026-12-16T19:09:27+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Bevor BRUCHBUDE eine Band waren, machten die Zwillinge Finn und Jonas als Duo Musik. Auf der Bühne hörst Du sie jetzt mit Gitarren, die ordentlich knistern ⚡",
-   "endDate": "2027-10-25T23:00+0200",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/a36d1c51f9934950b0483b34ccbc3e06_facebook-event-header-bruchbude-bis-keiner-mehr-kann-tour-2027-1.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10997",
-     "streetAddress": "Cuvrystr. 7"
-    },
-    "name": "Lido"
-   },
-   "name": "BRUCHBUDE • BIS KEINER MEHR KANN TOUR 2027",
-   "offers": {
-    "@type": "Offer",
-    "price": "35.10",
-    "priceCurrency": "EUR",
-    "url": "https://bruchbude.krasserstoff.com",
-    "validFrom": "2027-10-25T19:00+0200"
-   },
-   "organizer": {
-    "@type": "Organization",
-    "name": "LANDSTREICHER BOOKING",
-    "url": "https://rausgegangen.de/organizations/landstreicher-booking-ah-fk3y/"
-   },
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "BRUCHBUDE"
-   },
-   "startDate": "2027-10-25T19:00+0200"
-  }
- },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-0/": {
-  "fetched": "2026-12-16T19:09:27+01:00",
+  "fetched": "2026-12-17T01:23:04+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -80,7 +38,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-16T19:09:27+01:00",
+  "fetched": "2026-12-17T01:23:04+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -118,7 +76,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-16T19:09:27+01:00",
+  "fetched": "2026-12-17T01:23:04+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -156,7 +114,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-16T19:09:27+01:00",
+  "fetched": "2026-12-17T01:23:04+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -193,55 +151,8 @@
   },
   "seen": "2026-12-01T20:03:41+01:00"
  },
- "https://rausgegangen.de/events/drag-bingo-night-torte-bar-24/": {
-  "fetched": "2026-12-16T19:09:27+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Alle zwei Wochen wird Bingo durch wechselnde Drag-Hosts aus dem DUCT TAPE Universum mit viel Charme, Humor und spannenden Performances aufgemischt. Drei Runden, coole Gewinne und jede Menge Überraschungen garantieren einen Abend, der mehr als nur Glücksspiel ist 🎟️",
-   "endDate": "2026-12-16T22:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/dsOpfIJYSWKxCWfqUnU1_28be860b-ff2c-43a3-a934-bdea454b9030.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "12055",
-     "streetAddress": "Brusendorfer Straße 12"
-    },
-    "name": "TORTE BAR"
-   },
-   "name": "Drag Bingo Night @ Torte Bar by DUCT TAPE",
-   "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": null,
-    "lowPrice": null,
-    "offerCount": 0,
-    "offers": [],
-    "priceCurrency": "EUR"
-   },
-   "organizer": [
-    {
-     "@type": "Organization",
-     "name": "CURA Berlin",
-     "url": "https://rausgegangen.de/organizations/cura-berlin/"
-    },
-    {
-     "@type": "Organization",
-     "name": "DUCT TAPE",
-     "url": "https://rausgegangen.de/organizations/duct-tape/"
-    }
-   ],
-   "startDate": "2026-12-16T20:00+0100"
-  },
-  "seen": "2026-11-15T18:52:24+01:00"
- },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-16T19:09:27+01:00",
+  "fetched": "2026-12-17T01:23:04+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -279,7 +190,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-16T19:09:27+01:00",
+  "fetched": "2026-12-17T01:23:04+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -317,7 +228,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-16T19:09:27+01:00",
+  "fetched": "2026-12-17T01:23:04+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -355,7 +266,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-4/": {
-  "fetched": "2026-12-16T19:09:27+01:00",
+  "fetched": "2026-12-17T01:23:04+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -393,7 +304,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-5/": {
-  "fetched": "2026-12-16T19:09:27+01:00",
+  "fetched": "2026-12-17T01:23:04+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -431,7 +342,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/duct-tape-11/": {
-  "fetched": "2026-12-16T19:09:27+01:00",
+  "fetched": "2026-12-17T01:23:04+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -471,7 +382,7 @@
   "tickets_ok": false
  },
  "https://rausgegangen.de/events/house-of-pride-hop-berlin-the-main-party-of-berlin-pride-0/": {
-  "fetched": "2026-12-16T19:09:27+01:00",
+  "fetched": "2026-12-17T01:23:04+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -560,50 +471,8 @@
   "tickets": "house-of-pride-hop-berlin-the-main-party-of-berlin-pride",
   "tickets_ok": true
  },
- "https://rausgegangen.de/events/mon-laferte-femme-fatale-tour-berlin-0/": {
-  "fetched": "2026-12-16T19:09:27+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Mon Laferte hält Widersprüche ziemlich locker zusammen: Bolero, Blues und Alternative Rock stehen bei ihr einfach nebeneinander. Für Deutschland bleibt es bei einem einzigen Termin, also eher seltene Gelegenheit als Routine 🎟️",
-   "endDate": "2027-01-24T23:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/vtallFEmTN2k2yw8a3RC_rbk-laferte-fb-eventheader10-30.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10243",
-     "streetAddress": "Uber-Platz"
-    },
-    "name": "Uber Eats Music Hall"
-   },
-   "name": "MON LAFERTE // FEMME FATALE TOUR // BERLIN",
-   "offers": {
-    "@type": "Offer",
-    "price": "60.00",
-    "priceCurrency": "EUR",
-    "url": "https://www.reservix.de/tickets-mon-laferte/bedd06484-a5ae-48c6-aceb-45c84144ef7d",
-    "validFrom": "2027-01-24T20:00+0100"
-   },
-   "organizer": {
-    "@type": "Organization",
-    "name": "RBK Fusion",
-    "url": "https://rausgegangen.de/organizations/rbk-fusion/"
-   },
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "Mon Laferte"
-   },
-   "startDate": "2027-01-24T20:00+0100"
-  }
- },
  "https://rausgegangen.de/events/nutcracker-by-berlin-ballet-company-8/": {
-  "fetched": "2026-12-16T19:09:27+01:00",
+  "fetched": "2026-12-17T01:23:04+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -671,7 +540,7 @@
   }
  },
  "https://rausgegangen.de/events/paper-art-collage-workshop-1/": {
-  "fetched": "2026-12-16T19:09:27+01:00",
+  "fetched": "2026-12-17T01:23:04+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -733,83 +602,8 @@
    "startDate": "2026-12-18T16:00+0100"
   }
  },
- "https://rausgegangen.de/events/rockfrannz-7/": {
-  "fetched": "2026-12-16T19:09:27+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Mainfloor: Rock@Frannz mit DJ Stan & MigLoungefloor: Pop Non-Stop feat. DJ ReafWelcome to the Unsilent Night at Frannz! ⚡🎸** Rockt euch nochmal schön die Seele aus dem Tanzbein bevor es besinnlich in die Feiertage geht. Auf 2 Floors kommen wir noch einmal zusammen und zelebrieren Rock, Indie & Alternative mit Dj Stan auf dem Mainfloor und die größten Pop Smasher mit DJ Reaf in der Lounge!",
-   "endDate": "2026-12-19T05:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/15f2bdadfd9d4fad953ec775eac9796f_rock-at-frannz-dez.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10435",
-     "streetAddress": "Schönhauser Allee 36"
-    },
-    "name": "frannz club berlin"
-   },
-   "name": "Rock@Frannz -Unsilent Night Xmas Special",
-   "offers": {
-    "@type": "Offer",
-    "price": "10.00",
-    "priceCurrency": "EUR",
-    "url": "https://shop.copilot.events/frannz/events/7ab7c14e-f7b9-432f-b2d4-37b491617164",
-    "validFrom": "2026-12-18T21:00+0100"
-   },
-   "startDate": "2026-12-18T21:00+0100"
-  }
- },
- "https://rausgegangen.de/events/sex-mask-5/": {
-  "fetched": "2026-12-16T19:09:27+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Elektronik trifft auf Gitarren mit Punkkante. Das Trio Sex Mask aus Melbourne nennt seinen Sound Vague Pop und bringt ihn für Dich auf die Bühne ⚡",
-   "endDate": "2027-03-09T23:45+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/241c9b300daf436fa1bfcfa95feff94d_sm-fb-cover.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10245",
-     "streetAddress": "Revaler Str. 99"
-    },
-    "name": "Urban Spree"
-   },
-   "name": "Sex Mask",
-   "offers": {
-    "@type": "Offer",
-    "price": "31.00",
-    "priceCurrency": "EUR",
-    "url": "https://link.dice.fm/n4c6dbdc5bb7",
-    "validFrom": "2027-03-09T20:00+0100"
-   },
-   "organizer": {
-    "@type": "Organization",
-    "name": "Z|ART Agency",
-    "url": "https://rausgegangen.de/organizations/zart-agency-gmbh/"
-   },
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "Sex Mask"
-   },
-   "startDate": "2027-03-09T20:00+0100"
-  }
- },
  "https://rausgegangen.de/events/sleigh-queens-a-very-christmas-drag-show-0/": {
-  "fetched": "2026-12-16T19:09:27+01:00",
+  "fetched": "2026-12-17T01:23:04+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -846,132 +640,5 @@
    "startDate": "2026-12-19T19:30+0100"
   },
   "seen": "2026-11-15T18:52:24+01:00"
- },
- "https://rausgegangen.de/events/speed-dating-berlin-20-35-jahre-2/": {
-  "fetched": "2026-12-16T19:09:27+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Was fragst Du jemanden, den Du gerade erst kennengelernt hast? Bei dieser Ausgabe fürs heterosexuelle Dating bekommst Du Anregungen für die kurzen Gespräche, falls Dir der Einstieg schwerfällt 👀",
-   "endDate": "2027-01-19T23:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/YHsOcABSsCHTKph7xjgw_speeddating260806templatebannerapp-1-1.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10625",
-     "streetAddress": "Kantstraße 127"
-    },
-    "name": "Dufte Berlin"
-   },
-   "name": "SPEED DATING Berlin | 20 - 35 Jahre",
-   "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": null,
-    "lowPrice": null,
-    "offerCount": 2,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Ticket | Ich bin ein Mann",
-      "price": "24.90",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Ticket | Ich bin eine Frau",
-      "price": "24.90",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
-   },
-   "organizer": [
-    {
-     "@type": "Organization",
-     "name": "Rausgegangen Events",
-     "url": "https://rausgegangen.de/organizations/rausgegangen-events/"
-    },
-    {
-     "@type": "Organization",
-     "name": "Speed Dating by Rausgegangen",
-     "url": "https://rausgegangen.de/organizations/speed-dating-by-rausgegangen/"
-    }
-   ],
-   "startDate": "2027-01-19T19:30+0100"
-  }
- },
- "https://rausgegangen.de/events/standup-comedy-show-skoa-comedy-in-kreuzberg-25/": {
-  "fetched": "2026-12-16T19:09:27+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Mit wechselnden Comedians aus der Berliner Comedy-Szene sowie Gästen aus ganz Deutschland erwartet euch ein abwechslungsreiches Programm!#SKOA Comedy ist ein Open-Mic mit ausgewählten Comedians, die für Lachen und Unterhaltung sorgen.Jede Woche treten neue Comedians auf und testen ihre Jokes. Ein unvergesslicher Abend voller guter Laune und positiver Vibes ist garantiert. Kommt vorbei – wir freuen uns auf euch!Die Shows sind spendenbasiert. Ihr könnt euch kostenlos einen Platz sichern, am Ende freuen wir uns aber über eine kleine Spende (gerne 10-15 €).",
-   "endDate": "2026-12-17T21:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/U8ys1gFFRxKn1eEmA3vg_skoacomedyteaser.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10997",
-     "streetAddress": "Skalitzerstr. 64"
-    },
-    "name": "Bar Beetroot"
-   },
-   "name": "Standup Comedy Show - SKOA Comedy in Kreuzberg",
-   "offers": {
-    "@type": "Offer",
-    "price": 0,
-    "priceCurrency": "EUR",
-    "url": "https://www.eventbrite.de/e/standup-comedy-show-skoa-comedy-in-kreuzberg-tickets-1509188536539?aff=oddtdtcreator",
-    "validFrom": "2026-12-17T19:00+0100"
-   },
-   "startDate": "2026-12-17T19:00+0100"
-  }
- },
- "https://rausgegangen.de/events/synth-pop-troubadour-friends-1/": {
-  "fetched": "2026-12-16T19:09:27+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Am 18. Dezember spielt SynthPopTroubadour ein besonderes Live-Konzert in der Jockel Event Hall!  Der international aufgetretene Künstler verbindet Synth-Pop, Disco-Funk und elektronische Musik mit Humor, Charisma und einer unverwechselbaren Bühnenpräsenz. Bekannt für virale Songs wie „Genau“ und „Ohrwurm“, bringt er seine Musik mit einer mitreißenden Live-Performance auf die Bühne.  Ein besonderes Highlight des Abends: Die Drugstore Beatles feiern die Veröffentlichung ihrer neuen EP und präsentieren ihre neuen Songs als Special Guests.  Freut euch auf einen Abend voller Beats, Melodien und außergewöhnlicher Live-Energie!",
-   "endDate": "2026-12-19T00:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/f20c72a6d5e54fa0a246edb7f5be4e92_spt-december-show-online-image.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10999",
-     "streetAddress": "Ratiborstraße 14c, 10999 Berlin"
-    },
-    "name": "Jockel Biergarten"
-   },
-   "name": "Synth Pop Troubadour & Friends",
-   "offers": {
-    "@type": "Offer",
-    "price": "18.00",
-    "priceCurrency": "EUR",
-    "url": "https://knab-konzerte.ticket.io/7w9oOQnV",
-    "validFrom": "2026-12-18T19:00+0100"
-   },
-   "startDate": "2026-12-18T19:00+0100"
-  }
  }
 }

@@ -1,48 +1,6 @@
 {
- "https://rausgegangen.de/events/bruchbude-bis-keiner-mehr-kann-tour-2027-2/": {
-  "fetched": "2026-12-17T14:31:31+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Bevor BRUCHBUDE eine Band waren, machten die Zwillinge Finn und Jonas als Duo Musik. Auf der Bühne hörst Du sie jetzt mit Gitarren, die ordentlich knistern ⚡",
-   "endDate": "2027-10-25T23:00+0200",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/a36d1c51f9934950b0483b34ccbc3e06_facebook-event-header-bruchbude-bis-keiner-mehr-kann-tour-2027-1.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10997",
-     "streetAddress": "Cuvrystr. 7"
-    },
-    "name": "Lido"
-   },
-   "name": "BRUCHBUDE • BIS KEINER MEHR KANN TOUR 2027",
-   "offers": {
-    "@type": "Offer",
-    "price": "35.10",
-    "priceCurrency": "EUR",
-    "url": "https://bruchbude.krasserstoff.com",
-    "validFrom": "2027-10-25T19:00+0200"
-   },
-   "organizer": {
-    "@type": "Organization",
-    "name": "LANDSTREICHER BOOKING",
-    "url": "https://rausgegangen.de/organizations/landstreicher-booking-ah-fk3y/"
-   },
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "BRUCHBUDE"
-   },
-   "startDate": "2027-10-25T19:00+0200"
-  }
- },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-0/": {
-  "fetched": "2026-12-17T14:31:31+01:00",
+  "fetched": "2026-12-17T23:55:40+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -80,7 +38,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-17T14:31:31+01:00",
+  "fetched": "2026-12-17T23:55:40+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -118,7 +76,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-17T14:31:31+01:00",
+  "fetched": "2026-12-17T23:55:40+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -156,7 +114,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-17T14:31:31+01:00",
+  "fetched": "2026-12-17T23:55:40+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -194,7 +152,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-17T14:31:31+01:00",
+  "fetched": "2026-12-17T23:55:40+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -232,7 +190,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-17T14:31:31+01:00",
+  "fetched": "2026-12-17T23:55:40+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -270,7 +228,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-17T14:31:31+01:00",
+  "fetched": "2026-12-17T23:55:40+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -308,7 +266,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-4/": {
-  "fetched": "2026-12-17T14:31:31+01:00",
+  "fetched": "2026-12-17T23:55:40+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -346,7 +304,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-5/": {
-  "fetched": "2026-12-17T14:31:31+01:00",
+  "fetched": "2026-12-17T23:55:40+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -384,7 +342,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/duct-tape-11/": {
-  "fetched": "2026-12-17T14:31:31+01:00",
+  "fetched": "2026-12-17T23:55:40+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -424,7 +382,7 @@
   "tickets_ok": false
  },
  "https://rausgegangen.de/events/geheimkonzert-berlin-25-by-rausgegangen-0/": {
-  "fetched": "2026-12-17T14:31:31+01:00",
+  "fetched": "2026-12-17T23:55:40+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -504,7 +462,7 @@
   }
  },
  "https://rausgegangen.de/events/house-of-pride-hop-berlin-the-main-party-of-berlin-pride-0/": {
-  "fetched": "2026-12-17T14:31:31+01:00",
+  "fetched": "2026-12-17T23:55:40+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -593,16 +551,98 @@
   "tickets": "house-of-pride-hop-berlin-the-main-party-of-berlin-pride",
   "tickets_ok": true
  },
- "https://rausgegangen.de/events/off-the-rails-dahin-batzoo-0/": {
-  "fetched": "2026-12-17T14:31:31+01:00",
+ "https://rausgegangen.de/events/love-at-first-slide-berlin-power-point-dating-by-rausgegange-15/": {
+  "fetched": "2026-12-17T23:55:40+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "D.$ahin wuchs mit traditioneller türkischer Musik auf, BAT ZOO prägte die Plattensammlung seines Vaters. Bei Off the Rails hörst Du beide mit ihren eigenen Songs live 🎟️",
-   "endDate": "2027-02-12T05:00+0100",
+   "description": "Wir bringen mit LOVE AT FIRST SLIDE Dating auf die Bühne: Freund:innen stellen in kurzen Power Point Präsentationen ihre Lieblingssingle vor – charmant, humorvoll und ganz ohne Swipe. Nach den witzigen Pitches kannst du bei Speed-Dating und Barabend neue Begegnungen entdecken. 💘🎤💫",
+   "endDate": "2027-02-18T23:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/9f70ab42e7e4485f969027789f06fe0e_otr_dsahin-batzoo_horiz_fb.png"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/G4DW5S6EQHOrXfM562GP_lafsbannerappstraight-2-5.png"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10625",
+     "streetAddress": "Kantstraße 127"
+    },
+    "name": "Dufte Berlin"
+   },
+   "name": "LOVE AT FIRST SLIDE Berlin | Power Point Dating by Rausgegangen 💖",
+   "offers": {
+    "@type": "AggregateOffer",
+    "highPrice": "19.50",
+    "lowPrice": "10.00",
+    "offerCount": 5,
+    "offers": [
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Presenterticket",
+      "price": "10.00",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Publikum Ticket | Ich bin eine hetero Frau",
+      "price": "19.50",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Publikum Ticket | Ich bin ein hetero Mann",
+      "price": "19.50",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Publikum Ticket | Ich bin queer",
+      "price": "19.50",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Mitgegangen",
+      "price": "3.80",
+      "priceCurrency": "EUR"
+     }
+    ],
+    "priceCurrency": "EUR"
+   },
+   "organizer": [
+    {
+     "@type": "Organization",
+     "name": "LOVE AT FIRST SLIDE BERLIN by Rausgegangen",
+     "url": "https://rausgegangen.de/organizations/love-at-first-slide-berlin-by-rausgegangen/"
+    },
+    {
+     "@type": "Organization",
+     "name": "LOVE AT FIRST SLIDE by Rausgegangen",
+     "url": "https://rausgegangen.de/organizations/love-at-first-slide-by-rausgegangen/"
+    }
+   ],
+   "startDate": "2027-02-18T19:00+0100"
+  }
+ },
+ "https://rausgegangen.de/events/off-the-rails-av-freya-vega-vi-0/": {
+  "fetched": "2026-12-17T23:55:40+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Zwei Berliner Künstler:innen und Produzentinnen teilen sich den Abend und zeigen, wie nah Pop und elektronische Brüche beieinanderliegen. AV Freya und Vega Vi bauen daraus Songs, die zwischen Melancholie und Bewegung kippen 👀",
+   "endDate": "2027-01-29T05:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/d0750455f81d4747b8c0662057d64059_otr_vegavi-avfreya_horiz_fb-1.png"
    ],
    "location": {
     "@type": "Place",
@@ -615,29 +655,24 @@
     },
     "name": "Badehaus Berlin"
    },
-   "name": "Off the Rails: D.$ahin & Bat Zoo",
+   "name": "Off the Rails: Av Freya & Vega Vi",
    "offers": {
     "@type": "Offer",
     "availability": "https://schema.org/InStock",
     "price": "10.14",
     "priceCurrency": "EUR",
-    "url": "https://t.rausgegangen.de/tickets/off-the-rails-dahin-batzoo",
-    "validFrom": "2026-11-09T11:01+0100"
-   },
-   "organizer": {
-    "@type": "Organization",
-    "name": "Off the Rails",
-    "url": "https://rausgegangen.de/organizations/off-the-rails/"
+    "url": "https://t.rausgegangen.de/tickets/off-the-rails-av-freya-vega-vi",
+    "validFrom": "2026-11-06T13:45+0100"
    },
    "performer": {
     "@type": "PerformingGroup",
-    "name": "D.$ahin"
+    "name": "VEGA VI"
    },
-   "startDate": "2027-02-11T19:00+0100"
+   "startDate": "2027-01-28T19:00+0100"
   }
  },
  "https://rausgegangen.de/events/sleigh-queens-a-very-christmas-drag-show-0/": {
-  "fetched": "2026-12-17T14:31:31+01:00",
+  "fetched": "2026-12-17T23:55:40+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -674,66 +709,5 @@
    "startDate": "2026-12-19T19:30+0100"
   },
   "seen": "2026-11-15T18:52:24+01:00"
- },
- "https://rausgegangen.de/events/speed-dating-berlin-20-35-jahre-2/": {
-  "fetched": "2026-12-17T14:31:31+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Was fragst Du jemanden, den Du gerade erst kennengelernt hast? Bei dieser Ausgabe fürs heterosexuelle Dating bekommst Du Anregungen für die kurzen Gespräche, falls Dir der Einstieg schwerfällt 👀",
-   "endDate": "2027-01-19T23:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/YHsOcABSsCHTKph7xjgw_speeddating260806templatebannerapp-1-1.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10625",
-     "streetAddress": "Kantstraße 127"
-    },
-    "name": "Dufte Berlin"
-   },
-   "name": "SPEED DATING Berlin | 20 - 35 Jahre",
-   "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": null,
-    "lowPrice": null,
-    "offerCount": 2,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Ticket | Ich bin ein Mann",
-      "price": "24.90",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Ticket | Ich bin eine Frau",
-      "price": "24.90",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
-   },
-   "organizer": [
-    {
-     "@type": "Organization",
-     "name": "Rausgegangen Events",
-     "url": "https://rausgegangen.de/organizations/rausgegangen-events/"
-    },
-    {
-     "@type": "Organization",
-     "name": "Speed Dating by Rausgegangen",
-     "url": "https://rausgegangen.de/organizations/speed-dating-by-rausgegangen/"
-    }
-   ],
-   "startDate": "2027-01-19T19:30+0100"
-  }
  }
 }

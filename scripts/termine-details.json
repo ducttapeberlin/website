@@ -1,10 +1,52 @@
 {
- "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-0/": {
-  "fetched": "2026-12-17T01:23:04+01:00",
+ "https://rausgegangen.de/events/bruchbude-bis-keiner-mehr-kann-tour-2027-2/": {
+  "fetched": "2026-12-17T14:31:31+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "DRAG BINGO @ BADEMEISTER 🎱Weißensee, wir sind wieder da! 💋Einmal im Monat verwandelt DUCT TAPE die Bademeister Bar in das Zuhause unseres Drag Bingos. Wir lieben es, nach Weißensee zu kommen und finden: Der Kiez kann ruhig noch ein bisschen mehr Drag vertragen.Freut euch auf einen Abend mit Bingo, Drag Show und Bar Night, gehostet von EMI, Symba oder Magda von Pfeffer aus dem DUCT TAPE Kollektiv. In mehreren Bingo-Runden wird gespielt, gewonnen, performt und natürlich auch ein bisschen eskaliert.Für 5€ bekommt ihr drei Bingo-Scheine für den gesamten Abend und damit die Chance auf verschiedene Preise. Dazu gibt’s Drinks und die leckeren deutschen Snackteller der Bademeister Bar. Also kommt hungrig, durstig und ready to win. 🍻🥨Bringt eure Freund*innen mit und macht euch bereit für ein bisschen mehr Drag in Weißensee.📅 24.09. · 22.10. · 19.11. · 10.12. 🎱 Bingo-Schein: 5 € 💋 Hosted by EMI, Symba & Magda von Pfeffer 📍 Bademeister Bar, Weißensee",
+   "description": "Bevor BRUCHBUDE eine Band waren, machten die Zwillinge Finn und Jonas als Duo Musik. Auf der Bühne hörst Du sie jetzt mit Gitarren, die ordentlich knistern ⚡",
+   "endDate": "2027-10-25T23:00+0200",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/a36d1c51f9934950b0483b34ccbc3e06_facebook-event-header-bruchbude-bis-keiner-mehr-kann-tour-2027-1.jpg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10997",
+     "streetAddress": "Cuvrystr. 7"
+    },
+    "name": "Lido"
+   },
+   "name": "BRUCHBUDE • BIS KEINER MEHR KANN TOUR 2027",
+   "offers": {
+    "@type": "Offer",
+    "price": "35.10",
+    "priceCurrency": "EUR",
+    "url": "https://bruchbude.krasserstoff.com",
+    "validFrom": "2027-10-25T19:00+0200"
+   },
+   "organizer": {
+    "@type": "Organization",
+    "name": "LANDSTREICHER BOOKING",
+    "url": "https://rausgegangen.de/organizations/landstreicher-booking-ah-fk3y/"
+   },
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "BRUCHBUDE"
+   },
+   "startDate": "2027-10-25T19:00+0200"
+  }
+ },
+ "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-0/": {
+  "fetched": "2026-12-17T14:31:31+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Drei Bingoscheine für fünf Euro, also gleich mehrere Chancen auf einen Gewinn. Bei DUCT TAPE trifft das Zahlenspiel auf eine Dragshow 👀",
    "endDate": "2027-01-21T22:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
@@ -38,11 +80,11 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-17T01:23:04+01:00",
+  "fetched": "2026-12-17T14:31:31+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "DRAG BINGO @ BADEMEISTER 🎱Weißensee, wir sind wieder da! 💋Einmal im Monat verwandelt DUCT TAPE die Bademeister Bar in das Zuhause unseres Drag Bingos. Wir lieben es, nach Weißensee zu kommen und finden: Der Kiez kann ruhig noch ein bisschen mehr Drag vertragen.Freut euch auf einen Abend mit Bingo, Drag Show und Bar Night, gehostet von EMI, Symba oder Magda von Pfeffer aus dem DUCT TAPE Kollektiv. In mehreren Bingo-Runden wird gespielt, gewonnen, performt und natürlich auch ein bisschen eskaliert.Für 5€ bekommt ihr drei Bingo-Scheine für den gesamten Abend und damit die Chance auf verschiedene Preise. Dazu gibt’s Drinks und die leckeren deutschen Snackteller der Bademeister Bar. Also kommt hungrig, durstig und ready to win. 🍻🥨Bringt eure Freund*innen mit und macht euch bereit für ein bisschen mehr Drag in Weißensee.📅 24.09. · 22.10. · 19.11. · 10.12. 🎱 Bingo-Schein: 5 € 💋 Hosted by EMI, Symba & Magda von Pfeffer 📍 Bademeister Bar, Weißensee",
+   "description": "Drei Bingoscheine für fünf Euro, also gleich mehrere Chancen auf einen Gewinn. Bei DUCT TAPE trifft das Zahlenspiel auf eine Dragshow 👀",
    "endDate": "2027-02-25T22:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
@@ -76,11 +118,11 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-17T01:23:04+01:00",
+  "fetched": "2026-12-17T14:31:31+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "DRAG BINGO @ BADEMEISTER 🎱Weißensee, wir sind wieder da! 💋Einmal im Monat verwandelt DUCT TAPE die Bademeister Bar in das Zuhause unseres Drag Bingos. Wir lieben es, nach Weißensee zu kommen und finden: Der Kiez kann ruhig noch ein bisschen mehr Drag vertragen.Freut euch auf einen Abend mit Bingo, Drag Show und Bar Night, gehostet von EMI, Symba oder Magda von Pfeffer aus dem DUCT TAPE Kollektiv. In mehreren Bingo-Runden wird gespielt, gewonnen, performt und natürlich auch ein bisschen eskaliert.Für 5€ bekommt ihr drei Bingo-Scheine für den gesamten Abend und damit die Chance auf verschiedene Preise. Dazu gibt’s Drinks und die leckeren deutschen Snackteller der Bademeister Bar. Also kommt hungrig, durstig und ready to win. 🍻🥨Bringt eure Freund*innen mit und macht euch bereit für ein bisschen mehr Drag in Weißensee.📅 24.09. · 22.10. · 19.11. · 10.12. 🎱 Bingo-Schein: 5 € 💋 Hosted by EMI, Symba & Magda von Pfeffer 📍 Bademeister Bar, Weißensee",
+   "description": "Drei Bingoscheine für fünf Euro, also gleich mehrere Chancen auf einen Gewinn. Bei DUCT TAPE trifft das Zahlenspiel auf eine Dragshow 👀",
    "endDate": "2027-03-25T22:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
@@ -114,11 +156,11 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-17T01:23:04+01:00",
+  "fetched": "2026-12-17T14:31:31+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "DRAG BINGO @ BADEMEISTER 🎱Weißensee, wir sind wieder da! 💋Einmal im Monat verwandelt DUCT TAPE die Bademeister Bar in das Zuhause unseres Drag Bingos. Wir lieben es, nach Weißensee zu kommen und finden: Der Kiez kann ruhig noch ein bisschen mehr Drag vertragen.Freut euch auf einen Abend mit Bingo, Drag Show und Bar Night, gehostet von EMI, Symba oder Magda von Pfeffer aus dem DUCT TAPE Kollektiv. In mehreren Bingo-Runden wird gespielt, gewonnen, performt und natürlich auch ein bisschen eskaliert.Für 5€ bekommt ihr drei Bingo-Scheine für den gesamten Abend und damit die Chance auf verschiedene Preise. Dazu gibt’s Drinks und die leckeren deutschen Snackteller der Bademeister Bar. Also kommt hungrig, durstig und ready to win. 🍻🥨Bringt eure Freund*innen mit und macht euch bereit für ein bisschen mehr Drag in Weißensee.📅 24.09. · 22.10. · 19.11. · 10.12. 🎱 Bingo-Schein: 5 € 💋 Hosted by EMI, Symba & Magda von Pfeffer 📍 Bademeister Bar, Weißensee",
+   "description": "Drei Bingoscheine für fünf Euro, also gleich mehrere Chancen auf einen Gewinn. Bei DUCT TAPE trifft das Zahlenspiel auf eine Dragshow 👀",
    "endDate": "2027-04-22T22:00+0200",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
@@ -152,7 +194,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-17T01:23:04+01:00",
+  "fetched": "2026-12-17T14:31:31+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -190,7 +232,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-17T01:23:04+01:00",
+  "fetched": "2026-12-17T14:31:31+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -228,7 +270,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-17T01:23:04+01:00",
+  "fetched": "2026-12-17T14:31:31+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -266,7 +308,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-4/": {
-  "fetched": "2026-12-17T01:23:04+01:00",
+  "fetched": "2026-12-17T14:31:31+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -304,7 +346,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-5/": {
-  "fetched": "2026-12-17T01:23:04+01:00",
+  "fetched": "2026-12-17T14:31:31+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -342,7 +384,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/duct-tape-11/": {
-  "fetched": "2026-12-17T01:23:04+01:00",
+  "fetched": "2026-12-17T14:31:31+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -381,41 +423,88 @@
   "tickets": "duct-tape-11",
   "tickets_ok": false
  },
- "https://rausgegangen.de/events/hopepunk-0/": {
-  "fetched": "2026-12-17T07:19:46+01:00",
+ "https://rausgegangen.de/events/geheimkonzert-berlin-25-by-rausgegangen-0/": {
+  "fetched": "2026-12-17T14:31:31+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Was wäre, wenn Freude unsere stärkste Form des Widerstands wäre? Wenn wir Tanzen nicht trotz, sondern gerade wegen unserer Erschöpfung, unserer Wut und unserer Trauer als Akt radikaler Hoffnung begreifen? In ihrer Performance „Hopepunk“, die im Dezember im Radialsystem Premiere feiert, erkunden die Choreografin Julia B. Laperrière, vier Tänzer*innen und eine Musikerin die Frage, wie sich zunehmender Apathie, Einsamkeit und Angst mit Schweiß, Rhythmus und Verletzlichkeit begegnen lässt: Ein choreografisches Manifest, das Freude als Widerstand feiert.Auf der Bühne treffen Körper aufeinander, die schwitzen, sich im und gegen den Takt bewegen, scheitern und immer wieder nach Verbindungen suchen. Inspiriert von hybriden Bewegungspraktiken aus Clubkultur, Groove und somatischen Ansätzen entfaltet sich ein dynamisches Zusammenspiel zwischen individueller Erfahrung und gemeinsamen Handeln. „Hopepunk“ versteht Tanz als geteilte Ressource und verkörperte Strategie für freudigen Protest und kollektive Fürsorge. Hoffnung wird  damit zu einer aktiven Praxis, die sich miteinander einüben lässt.„Hopepunk“ wird im Rahmen der :LOVE:-Kooperation zwischen der Tanzfabrik Berlin und Radialsystem in den Räumen des Radialsystems gezeigt. Mit der Initiative „Radialsystem ♥ Tanzfabrik“ kooperieren die beiden Institutionen, um gezielt die Präsentationsbedingungen von Tanzschaffenden zu verbessern.",
-   "endDate": "2026-12-18T05:00+0100",
+   "description": "Na Hallo! Es ist wieder so weit: Ein Abend voller Überraschung - denn wer auf der Bühne steht, bleibt bis zum ersten Ton geheim. Wir hatten schon Blond, Berq, Ennio, Futurebae, Jassin, Anais, Katha Pauer & viele mehr zu Gast – und das schon bevor sie die großen Bühnen der Nation gestürmt haben. Also entdecke die Stars von morgen bei unseren Geheimkonzerten. 🪩",
+   "endDate": "2027-02-12T22:15+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://rausgegangen.s3.amazonaws.com/wejk7a9bumrw.jpg"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/fa5397f4d47c4712bb1c0e6db81ca744_geheimkonzert-kv-hiphop-und-rap-edition-oval.png"
    ],
    "location": {
     "@type": "Place",
     "address": {
      "@type": "PostalAddress",
      "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10243",
-     "streetAddress": "Holzmarktstr. 33"
+     "addressLocality": "Berlin"
     },
-    "name": "Radialsystem"
+    "name": "Secret location"
    },
-   "name": "Hopepunk",
+   "name": "Geheimkonzert Berlin | Rap & HipHop Edition",
    "offers": {
-    "@type": "Offer",
-    "price": "15.00",
-    "priceCurrency": "EUR",
-    "url": "https://pretix.eu/tanzfabrikberlin/Hopepunk/",
-    "validFrom": "2026-12-17T18:30+0100"
+    "@type": "AggregateOffer",
+    "highPrice": "27.90",
+    "lowPrice": "19.43",
+    "offerCount": 5,
+    "offers": [
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "EARLY BIRD",
+      "price": "21.90",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "REGULAR",
+      "price": "25.90",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "4er FRIENDS BUNDLE",
+      "price": "19.43",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "LAST MINUTE",
+      "price": "27.90",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Mitgegangen",
+      "price": "3.80",
+      "priceCurrency": "EUR"
+     }
+    ],
+    "priceCurrency": "EUR"
    },
-   "startDate": "2026-12-17T18:30+0100"
+   "organizer": [
+    {
+     "@type": "Organization",
+     "name": "Rausgegangen Geheimkonzerte",
+     "url": "https://rausgegangen.de/organizations/rausgegangen-geheimkonzerte/"
+    },
+    {
+     "@type": "Organization",
+     "name": "Rausgegangen Geheimkonzerte Berlin",
+     "url": "https://rausgegangen.de/organizations/rausgegangen-geheimkonzerte-3/"
+    }
+   ],
+   "startDate": "2027-02-12T20:00+0100"
   }
  },
  "https://rausgegangen.de/events/house-of-pride-hop-berlin-the-main-party-of-berlin-pride-0/": {
-  "fetched": "2026-12-17T01:23:04+01:00",
+  "fetched": "2026-12-17T14:31:31+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -504,54 +593,16 @@
   "tickets": "house-of-pride-hop-berlin-the-main-party-of-berlin-pride",
   "tickets_ok": true
  },
- "https://rausgegangen.de/events/jesse-welles-the-kingdom-is-within-you-2027-euuk-tour-0/": {
-  "fetched": "2026-12-17T07:19:46+01:00",
+ "https://rausgegangen.de/events/off-the-rails-dahin-batzoo-0/": {
+  "fetched": "2026-12-17T14:31:31+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Mit der „The Kingdom Is Within You 2027 EU/UK Tour“ kommt der US-amerikanische Singer-Songwriter Jesse Welles im Februar 2027 nach Europa. Die Tour führt ihn auch für drei Konzerte nach Berlin, Hamburg und Köln. Jesse Welles ist aktuell für 5 Grammys nominiert!Jesse Welles schreibt Songs, die sich unmittelbar anfühlen: direkt, pointiert und nah am Leben. Mit Gitarre und Smartphone filmte er seine Auftritte in der Landschaft seiner Heimat Arkansas. Die oft rauen, unverstellten Videos machten Songs wie „War Isn’t Murder“, „The Poor“ und „United Health“ einem großen Publikum bekannt. Seine Musik bewegt sich zwischen Folk, Americana und Rock - mit einer Stimme, die aktuelle Ereignisse ebenso aufgreift wie persönliche Zweifel, Erinnerungen und Hoffnungen. Welles’ Songs wollen keine fertigen Antworten liefern. Sie beobachten, hinterfragen und erzählen, ohne den emotionalen Kern aus dem Blick zu verlieren. Neben seinen viralen Protestliedern zeigt sein aktuelles Album Masks Off auch die nachdenkliche, persönliche Seite seines Songwritings.  In kurzer Zeit hat Jesse Welles eine bemerkenswerte Resonanz erreicht: Er veröffentlichte innerhalb von zwei Jahren acht Alben in voller Länge und zahlreiche weitere Songs, wurde für mehrere Grammys nominiert und trat in The Late Show with Stephen Colbert auf. Zu seinen musikalischen Weggefährtinnen und Weggefährten zählen Joan Baez, Billy Strings, Mt. Joy, Margo Price und Sierra Ferrell. ",
-   "endDate": "2027-02-04T23:00+0100",
+   "description": "D.$ahin wuchs mit traditioneller türkischer Musik auf, BAT ZOO prägte die Plattensammlung seines Vaters. Bei Off the Rails hörst Du beide mit ihren eigenen Songs live 🎟️",
+   "endDate": "2027-02-12T05:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/61ffb39be97946168405a85302e9e913_jesse-welles-credit-hannah-gray-hall.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10967",
-     "streetAddress": "Hasenheide 107"
-    },
-    "name": "Huxleys Neue Welt"
-   },
-   "name": "Jesse Welles | The Kingdom Is Within You 2027 EU/UK Tour",
-   "offers": {
-    "@type": "Offer",
-    "price": "51.75",
-    "priceCurrency": "EUR",
-    "url": "https://www.eventim.de/artist/jesse-welles",
-    "validFrom": "2027-02-04T20:00+0100"
-   },
-   "organizer": {
-    "@type": "Organization",
-    "name": "PRK Dreamhaus",
-    "url": "https://rausgegangen.de/organizations/prk-dreamhaus/"
-   },
-   "startDate": "2027-02-04T20:00+0100"
-  }
- },
- "https://rausgegangen.de/events/sex-mask-5/": {
-  "fetched": "2026-12-17T07:19:46+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Elektronik trifft auf Gitarren mit Punkkante. Das Trio Sex Mask aus Melbourne nennt seinen Sound Vague Pop und bringt ihn für Dich auf die Bühne ⚡",
-   "endDate": "2027-03-09T23:45+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/241c9b300daf436fa1bfcfa95feff94d_sm-fb-cover.png"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/9f70ab42e7e4485f969027789f06fe0e_otr_dsahin-batzoo_horiz_fb.png"
    ],
    "location": {
     "@type": "Place",
@@ -560,88 +611,33 @@
      "addressCountry": "DE",
      "addressLocality": "Berlin",
      "postalCode": "10245",
-     "streetAddress": "Revaler Str. 99"
+     "streetAddress": "Revaler Strasse 99"
     },
-    "name": "Urban Spree"
+    "name": "Badehaus Berlin"
    },
-   "name": "Sex Mask",
+   "name": "Off the Rails: D.$ahin & Bat Zoo",
    "offers": {
     "@type": "Offer",
-    "price": "31.00",
+    "availability": "https://schema.org/InStock",
+    "price": "10.14",
     "priceCurrency": "EUR",
-    "url": "https://link.dice.fm/n4c6dbdc5bb7",
-    "validFrom": "2027-03-09T20:00+0100"
+    "url": "https://t.rausgegangen.de/tickets/off-the-rails-dahin-batzoo",
+    "validFrom": "2026-11-09T11:01+0100"
    },
    "organizer": {
     "@type": "Organization",
-    "name": "Z|ART Agency",
-    "url": "https://rausgegangen.de/organizations/zart-agency-gmbh/"
+    "name": "Off the Rails",
+    "url": "https://rausgegangen.de/organizations/off-the-rails/"
    },
    "performer": {
     "@type": "PerformingGroup",
-    "name": "Sex Mask"
+    "name": "D.$ahin"
    },
-   "startDate": "2027-03-09T20:00+0100"
-  }
- },
- "https://rausgegangen.de/events/skyline-bling-silvester-auf-dem-klunkerkranich-2026-0/": {
-  "fetched": "2026-12-17T07:19:46+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "895 Stufen vor Mitternacht, dann stehst Du zwischen drei Floors und einmal komplett Feuerwerk rundherum. Tickets gibt es nur im Vorverkauf, also kein spontanes Hochlaufen in Glitzer 🪩",
-   "endDate": "2027-01-01T07:30+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/X003uvlQSUpFrX70kn6f_kk-nye26-rausgegangen.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "12043",
-     "streetAddress": "Karl-Marx-Straße 66"
-    },
-    "name": "KLUNKERKRANICH"
-   },
-   "name": "SKYLINE BLING  * Silvester auf dem  Klunkerkranich 2026",
-   "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": null,
-    "lowPrice": null,
-    "offerCount": 3,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Phase 1",
-      "price": "48.30",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Phase 2",
-      "price": "53.60",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Phase 3",
-      "price": "58.90",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
-   },
-   "startDate": "2026-12-31T19:00+0100"
+   "startDate": "2027-02-11T19:00+0100"
   }
  },
  "https://rausgegangen.de/events/sleigh-queens-a-very-christmas-drag-show-0/": {
-  "fetched": "2026-12-17T01:23:04+01:00",
+  "fetched": "2026-12-17T14:31:31+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -678,5 +674,66 @@
    "startDate": "2026-12-19T19:30+0100"
   },
   "seen": "2026-11-15T18:52:24+01:00"
+ },
+ "https://rausgegangen.de/events/speed-dating-berlin-20-35-jahre-2/": {
+  "fetched": "2026-12-17T14:31:31+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Was fragst Du jemanden, den Du gerade erst kennengelernt hast? Bei dieser Ausgabe fürs heterosexuelle Dating bekommst Du Anregungen für die kurzen Gespräche, falls Dir der Einstieg schwerfällt 👀",
+   "endDate": "2027-01-19T23:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/YHsOcABSsCHTKph7xjgw_speeddating260806templatebannerapp-1-1.png"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10625",
+     "streetAddress": "Kantstraße 127"
+    },
+    "name": "Dufte Berlin"
+   },
+   "name": "SPEED DATING Berlin | 20 - 35 Jahre",
+   "offers": {
+    "@type": "AggregateOffer",
+    "highPrice": null,
+    "lowPrice": null,
+    "offerCount": 2,
+    "offers": [
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Ticket | Ich bin ein Mann",
+      "price": "24.90",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Ticket | Ich bin eine Frau",
+      "price": "24.90",
+      "priceCurrency": "EUR"
+     }
+    ],
+    "priceCurrency": "EUR"
+   },
+   "organizer": [
+    {
+     "@type": "Organization",
+     "name": "Rausgegangen Events",
+     "url": "https://rausgegangen.de/organizations/rausgegangen-events/"
+    },
+    {
+     "@type": "Organization",
+     "name": "Speed Dating by Rausgegangen",
+     "url": "https://rausgegangen.de/organizations/speed-dating-by-rausgegangen/"
+    }
+   ],
+   "startDate": "2027-01-19T19:30+0100"
+  }
  }
 }

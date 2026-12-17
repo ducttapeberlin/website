@@ -381,6 +381,39 @@
   "tickets": "duct-tape-11",
   "tickets_ok": false
  },
+ "https://rausgegangen.de/events/hopepunk-0/": {
+  "fetched": "2026-12-17T07:19:46+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Was wäre, wenn Freude unsere stärkste Form des Widerstands wäre? Wenn wir Tanzen nicht trotz, sondern gerade wegen unserer Erschöpfung, unserer Wut und unserer Trauer als Akt radikaler Hoffnung begreifen? In ihrer Performance „Hopepunk“, die im Dezember im Radialsystem Premiere feiert, erkunden die Choreografin Julia B. Laperrière, vier Tänzer*innen und eine Musikerin die Frage, wie sich zunehmender Apathie, Einsamkeit und Angst mit Schweiß, Rhythmus und Verletzlichkeit begegnen lässt: Ein choreografisches Manifest, das Freude als Widerstand feiert.Auf der Bühne treffen Körper aufeinander, die schwitzen, sich im und gegen den Takt bewegen, scheitern und immer wieder nach Verbindungen suchen. Inspiriert von hybriden Bewegungspraktiken aus Clubkultur, Groove und somatischen Ansätzen entfaltet sich ein dynamisches Zusammenspiel zwischen individueller Erfahrung und gemeinsamen Handeln. „Hopepunk“ versteht Tanz als geteilte Ressource und verkörperte Strategie für freudigen Protest und kollektive Fürsorge. Hoffnung wird  damit zu einer aktiven Praxis, die sich miteinander einüben lässt.„Hopepunk“ wird im Rahmen der :LOVE:-Kooperation zwischen der Tanzfabrik Berlin und Radialsystem in den Räumen des Radialsystems gezeigt. Mit der Initiative „Radialsystem ♥ Tanzfabrik“ kooperieren die beiden Institutionen, um gezielt die Präsentationsbedingungen von Tanzschaffenden zu verbessern.",
+   "endDate": "2026-12-18T05:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://rausgegangen.s3.amazonaws.com/wejk7a9bumrw.jpg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10243",
+     "streetAddress": "Holzmarktstr. 33"
+    },
+    "name": "Radialsystem"
+   },
+   "name": "Hopepunk",
+   "offers": {
+    "@type": "Offer",
+    "price": "15.00",
+    "priceCurrency": "EUR",
+    "url": "https://pretix.eu/tanzfabrikberlin/Hopepunk/",
+    "validFrom": "2026-12-17T18:30+0100"
+   },
+   "startDate": "2026-12-17T18:30+0100"
+  }
+ },
  "https://rausgegangen.de/events/house-of-pride-hop-berlin-the-main-party-of-berlin-pride-0/": {
   "fetched": "2026-12-17T01:23:04+01:00",
   "ld": {
@@ -471,16 +504,16 @@
   "tickets": "house-of-pride-hop-berlin-the-main-party-of-berlin-pride",
   "tickets_ok": true
  },
- "https://rausgegangen.de/events/nutcracker-by-berlin-ballet-company-8/": {
-  "fetched": "2026-12-17T01:23:04+01:00",
+ "https://rausgegangen.de/events/jesse-welles-the-kingdom-is-within-you-2027-euuk-tour-0/": {
+  "fetched": "2026-12-17T07:19:46+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Im Babylon verschmilzt klassisches Ballett mit einem faszinierenden Film, der im Stil der 1920er Jahre erzählt wird. Tschaikowskys Nussknacker bekommt hier eine einzigartige Bühne, auf der Tänzer:innen aus der Leinwand treten und den Saal zu Maries zauberhaftem Traum machen 👀",
-   "endDate": "2027-01-02T19:30+0100",
+   "description": "Mit der „The Kingdom Is Within You 2027 EU/UK Tour“ kommt der US-amerikanische Singer-Songwriter Jesse Welles im Februar 2027 nach Europa. Die Tour führt ihn auch für drei Konzerte nach Berlin, Hamburg und Köln. Jesse Welles ist aktuell für 5 Grammys nominiert!Jesse Welles schreibt Songs, die sich unmittelbar anfühlen: direkt, pointiert und nah am Leben. Mit Gitarre und Smartphone filmte er seine Auftritte in der Landschaft seiner Heimat Arkansas. Die oft rauen, unverstellten Videos machten Songs wie „War Isn’t Murder“, „The Poor“ und „United Health“ einem großen Publikum bekannt. Seine Musik bewegt sich zwischen Folk, Americana und Rock - mit einer Stimme, die aktuelle Ereignisse ebenso aufgreift wie persönliche Zweifel, Erinnerungen und Hoffnungen. Welles’ Songs wollen keine fertigen Antworten liefern. Sie beobachten, hinterfragen und erzählen, ohne den emotionalen Kern aus dem Blick zu verlieren. Neben seinen viralen Protestliedern zeigt sein aktuelles Album Masks Off auch die nachdenkliche, persönliche Seite seines Songwritings.  In kurzer Zeit hat Jesse Welles eine bemerkenswerte Resonanz erreicht: Er veröffentlichte innerhalb von zwei Jahren acht Alben in voller Länge und zahlreiche weitere Songs, wurde für mehrere Grammys nominiert und trat in The Late Show with Stephen Colbert auf. Zu seinen musikalischen Weggefährtinnen und Weggefährten zählen Joan Baez, Billy Strings, Mt. Joy, Margo Price und Sierra Ferrell. ",
+   "endDate": "2027-02-04T23:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/V17gUs9qSgmjPkCNoiay_2026berlin-ballet-companyhard-nutrausgegangennew-2.png"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/61ffb39be97946168405a85302e9e913_jesse-welles-credit-hannah-gray-hall.jpg"
    ],
    "location": {
     "@type": "Place",
@@ -488,67 +521,37 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10178",
-     "streetAddress": "Rosa-Luxemburg-Straße 30"
+     "postalCode": "10967",
+     "streetAddress": "Hasenheide 107"
     },
-    "name": "BABYLON"
+    "name": "Huxleys Neue Welt"
    },
-   "name": "Nutcracker by Berlin Ballet Company - der Nussknacker im Kino Babylon",
+   "name": "Jesse Welles | The Kingdom Is Within You 2027 EU/UK Tour",
    "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": "59.00",
-    "lowPrice": "44.00",
-    "offerCount": 4,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Preiskategorie 1",
-      "price": "59.00",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Preiskategorie 2",
-      "price": "49.00",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Preiskategorie 3",
-      "price": "44.00",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Rollstuhlplatz",
-      "price": "44.00",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
+    "@type": "Offer",
+    "price": "51.75",
+    "priceCurrency": "EUR",
+    "url": "https://www.eventim.de/artist/jesse-welles",
+    "validFrom": "2027-02-04T20:00+0100"
    },
    "organizer": {
     "@type": "Organization",
-    "name": "Team - Berlin Ballet Company",
-    "url": "https://rausgegangen.de/organizations/p-team-berlin-ballet-company/"
+    "name": "PRK Dreamhaus",
+    "url": "https://rausgegangen.de/organizations/prk-dreamhaus/"
    },
-   "startDate": "2027-01-02T18:00+0100"
+   "startDate": "2027-02-04T20:00+0100"
   }
  },
- "https://rausgegangen.de/events/paper-art-collage-workshop-1/": {
-  "fetched": "2026-12-17T01:23:04+01:00",
+ "https://rausgegangen.de/events/sex-mask-5/": {
+  "fetched": "2026-12-17T07:19:46+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Workshop: Papier-Collagen  – Kreative Auszeit  Intuitiv und EntschleunigendDu möchtest kreativ werden, eigene Kunstwerke erschaffen und in die Welt der analogen Papierkunst eintauchen? ✂️✨ In diesem praktischen Workshop lernst du, wie aus alten Papieren, feinen Texturen und experimentellen Techniken ausdrucksstarke Collagen entstehen. Egal ob Anfänger:in oder Fortgeschritten – du wirst Schritt für Schritt angeleitet und nimmst am Ende dein ganz persönliches Unikat mit nach Hause! Was dich erwartet:Techniken & Experimente: Einblicke in Materialkunde, Komposition, Papier-CollageKreative Freiheit: Raum zum Experimentieren, Schneiden, Reißen, Drucken und Schichten.Alles inklusive: Sämtliche Materialien (selbstgeschöpftes Papier, Büttenpapier, Farben, Werkzeuge etc.) werden gestellt.Entspannte Atmosphäre: Ein inspirierender Raum, good vibes und Raum zum Durchatmen.Details & Infos:Dauer: 2 StundenMaterialkosten: bereits im Ticketpreis enthalten Mitbringen: Nur dich selbst und Lust am Gestalten! (Gerne auch eigene alte Papiere oder Zeitungen, falls du persönliche Elemente einarbeiten möchtest).Schnapp dir deine Liebsten oder komm alleine vorbei und lerne neue Gleichgesinnte kennen. Die Plätze sind begrenzt – sichere dir jetzt dein Ticket! 🎨  Hands-on Kreativität vor Ort - Anmeldung schnell unter: @mi.m_ltpp   Links: mimltpp.com | Instagram: @mi.m_ltpp @kunstraumheartspace Liebe Grüße!",
-   "endDate": "2026-12-18T18:00+0100",
+   "description": "Elektronik trifft auf Gitarren mit Punkkante. Das Trio Sex Mask aus Melbourne nennt seinen Sound Vague Pop und bringt ihn für Dich auf die Bühne ⚡",
+   "endDate": "2027-03-09T23:45+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/53cc8fe3920d4c32a737295eb40b6718_unnamed.jpg"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/241c9b300daf436fa1bfcfa95feff94d_sm-fb-cover.png"
    ],
    "location": {
     "@type": "Place",
@@ -556,50 +559,85 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10407",
-     "streetAddress": "Danziger Straße 172"
+     "postalCode": "10245",
+     "streetAddress": "Revaler Str. 99"
     },
-    "name": "Kunstraum Heartspace"
+    "name": "Urban Spree"
    },
-   "name": "Paper Art Collage WORKSHOP",
+   "name": "Sex Mask",
+   "offers": {
+    "@type": "Offer",
+    "price": "31.00",
+    "priceCurrency": "EUR",
+    "url": "https://link.dice.fm/n4c6dbdc5bb7",
+    "validFrom": "2027-03-09T20:00+0100"
+   },
+   "organizer": {
+    "@type": "Organization",
+    "name": "Z|ART Agency",
+    "url": "https://rausgegangen.de/organizations/zart-agency-gmbh/"
+   },
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "Sex Mask"
+   },
+   "startDate": "2027-03-09T20:00+0100"
+  }
+ },
+ "https://rausgegangen.de/events/skyline-bling-silvester-auf-dem-klunkerkranich-2026-0/": {
+  "fetched": "2026-12-17T07:19:46+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "895 Stufen vor Mitternacht, dann stehst Du zwischen drei Floors und einmal komplett Feuerwerk rundherum. Tickets gibt es nur im Vorverkauf, also kein spontanes Hochlaufen in Glitzer 🪩",
+   "endDate": "2027-01-01T07:30+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/X003uvlQSUpFrX70kn6f_kk-nye26-rausgegangen.jpg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "12043",
+     "streetAddress": "Karl-Marx-Straße 66"
+    },
+    "name": "KLUNKERKRANICH"
+   },
+   "name": "SKYLINE BLING  * Silvester auf dem  Klunkerkranich 2026",
    "offers": {
     "@type": "AggregateOffer",
     "highPrice": null,
     "lowPrice": null,
-    "offerCount": 4,
+    "offerCount": 3,
     "offers": [
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
-      "name": "Regulär",
-      "price": "27.10",
+      "name": "Phase 1",
+      "price": "48.30",
       "priceCurrency": "EUR"
      },
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
-      "name": "Ermäßigt",
-      "price": "20.21",
+      "name": "Phase 2",
+      "price": "53.60",
       "priceCurrency": "EUR"
      },
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
-      "name": "Patron-Ticket / Förderer-Ticket",
-      "price": "35.05",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "mit Rabattcode",
-      "price": "20.00",
+      "name": "Phase 3",
+      "price": "58.90",
       "priceCurrency": "EUR"
      }
     ],
     "priceCurrency": "EUR"
    },
-   "startDate": "2026-12-18T16:00+0100"
+   "startDate": "2026-12-31T19:00+0100"
   }
  },
  "https://rausgegangen.de/events/sleigh-queens-a-very-christmas-drag-show-0/": {

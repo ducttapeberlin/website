@@ -130,7 +130,7 @@ section { padding: clamp(56px, 8vw, 104px) 0; border-bottom: 1px solid var(--lin
 .event-date small { line-height: 1.5; }
 .event-date small span { display: block; }
 .event-date small .event-doors { opacity: 1; }
-.event-tag { display: inline-block; font-size: 12px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--black); background: var(--yellow); padding: 3px 9px; border-radius: 4px; margin-bottom: 8px; }
+.event-tag { display: inline-block; font-size: 12px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--black); background: var(--yellow); padding: 5px 10px; min-height: 26px; line-height: 16px; border-radius: 4px; margin-bottom: 8px; }
 .event p { margin: 6px 0 0; color: #BDBDB7; }
 .event h3 a { text-decoration: none; transition: color .2s ease; }
 .event h3 a:hover { color: var(--yellow); }
@@ -335,7 +335,7 @@ section { padding: clamp(56px, 8vw, 104px) 0; border-bottom: 1px solid var(--lin
 /* Footer */
 footer { padding: 48px 0 64px; color: var(--grey); font-size: 14px; }
 footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 20px; }
-footer a { color: #CFCFCA; text-decoration: none; margin-right: 20px; }
+footer a { color: #CFCFCA; text-decoration: none; margin-right: 20px; display: inline-block; padding-block: 6px; }
 footer a:hover { color: var(--yellow); }
 
 /* Legal pages */
@@ -615,7 +615,7 @@ sup.reg { font-size: .6em; vertical-align: super; line-height: 0; margin-left: 1
 .q-vid, .q-fig { margin: 0; }
 .q-vid video { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; border-radius: 0; background: #000; }
 .q-vid figcaption, .q-fig figcaption { margin-top: 8px; font-size: 13px; line-height: 1.4; color: #A5A59E; }
-.q-credit { display: block; opacity: .55; }
+.q-credit { display: block; opacity: .75; }
 .q-ph { aspect-ratio: 4 / 5; border: 1px dashed var(--line); border-radius: 0; display: grid; place-items: center; color: #77776F; font-size: 14px; letter-spacing: .1em; text-transform: uppercase; }
 .q-cta { padding: clamp(56px, 8vw, 104px) 0 clamp(64px, 9vw, 120px); }
 .q-cta-box { background: var(--yellow); color: var(--black); border-radius: 0; padding: clamp(28px, 5vw, 56px); margin-bottom: 48px; }

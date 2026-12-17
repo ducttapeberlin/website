@@ -155,20 +155,31 @@ if (strip) {
   }
 }
 
+// Slideshow-Bilder (außer dem ersten) erst laden, wenn die Kachel nahe am sichtbaren Bereich ist: spart beim Seitenaufruf mehrere MB
+function lazySlides(tile, imgs) {
+  const load = () => imgs.forEach(img => { if (img.dataset.src) { img.src = img.dataset.src; delete img.dataset.src; } });
+  if (!('IntersectionObserver' in window)) return load();
+  const io = new IntersectionObserver(([e]) => { if (e.isIntersecting) { load(); io.disconnect(); } }, { rootMargin: '300px 0px' });
+  io.observe(tile);
+  tile.addEventListener('mouseenter', load, { once: true });
+}
+
 // Leistungs-Kacheln: Bilder aus data-images laden, beim Hover (Handy: wenn sichtbar) als Slideshow abspielen
 const touch = window.matchMedia('(hover: none)').matches;
 document.querySelectorAll('.service[data-images]').forEach(tile => {
   const srcs = tile.dataset.images.split(',').map(s => s.trim()).filter(Boolean);
   if (!srcs.length) return;
   const media = tile.querySelector('.service-media');
-  const imgs = srcs.map(entry => {
+  const imgs = srcs.map((entry, n) => {
     const [src, pos] = entry.split('@').map(s => s.trim());
     const img = document.createElement('img');
-    img.src = src; img.alt = ''; img.loading = 'lazy';
+    img.alt = ''; img.loading = 'lazy';
+    if (n) img.dataset.src = src; else img.src = src;  // weitere Bilder erst laden, wenn die Kachel in die Nähe kommt
     if (pos) img.style.objectPosition = pos;
     media.appendChild(img);
     return img;
   });
+  lazySlides(tile, imgs);
   let i = 0, timer = null;
   imgs[0].classList.add('on');
   const step = () => { imgs[i].classList.remove('on'); i = (i + 1) % imgs.length; imgs[i].classList.add('on'); };
@@ -189,12 +200,13 @@ document.querySelectorAll('.offer[data-images]').forEach(tile => {
   const imgs = [first, ...tile.dataset.images.split(',').map(s => s.trim()).filter(Boolean).slice(1).map(entry => {
     const [src, pos] = entry.split('@').map(s => s.trim());
     const img = document.createElement('img');
-    img.src = src; img.alt = ''; img.loading = 'lazy';
+    img.dataset.src = src; img.alt = ''; img.loading = 'lazy';
     if (pos) img.style.objectPosition = pos;
     media.appendChild(img);
     return img;
   })];
   if (imgs.length < 2) return;
+  lazySlides(tile, imgs);
   tile.classList.add('slides');
   let i = 0, timer = null;
   first.classList.add('on');
@@ -249,7 +261,7 @@ document.querySelectorAll('.xs-card').forEach(card => {
     buy.dataset.text ??= buy.textContent;
     buy.textContent = sold ? (document.documentElement.lang === 'en' ? 'Sold out' : 'Ausverkauft') : buy.dataset.text;
     buy.classList.toggle('is-soldout', sold);
-    if (sold) { buy.removeAttribute('href'); buy.setAttribute('aria-disabled', 'true'); } else buy.removeAttribute('aria-disabled');
+    if (sold) { buy.setAttribute('aria-disabled', 'true'); buy.tabIndex = -1; } else { buy.removeAttribute('aria-disabled'); buy.removeAttribute('tabindex'); }
   };
   card.querySelectorAll('.xs-date').forEach(b => b.addEventListener('click', () => pick(b)));
   const tag = new URLSearchParams(location.search).get('tag');

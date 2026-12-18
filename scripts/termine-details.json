@@ -1,6 +1,6 @@
 {
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-0/": {
-  "fetched": "2026-12-17T23:55:40+01:00",
+  "fetched": "2026-12-18T10:52:57+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -38,7 +38,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-17T23:55:40+01:00",
+  "fetched": "2026-12-18T10:52:57+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -76,7 +76,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-17T23:55:40+01:00",
+  "fetched": "2026-12-18T10:52:57+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -114,7 +114,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-17T23:55:40+01:00",
+  "fetched": "2026-12-18T10:52:57+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -152,7 +152,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-17T23:55:40+01:00",
+  "fetched": "2026-12-18T10:52:57+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -190,7 +190,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-17T23:55:40+01:00",
+  "fetched": "2026-12-18T10:52:57+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -228,7 +228,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-17T23:55:40+01:00",
+  "fetched": "2026-12-18T10:52:57+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -266,7 +266,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-4/": {
-  "fetched": "2026-12-17T23:55:40+01:00",
+  "fetched": "2026-12-18T10:52:57+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -304,7 +304,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-5/": {
-  "fetched": "2026-12-17T23:55:40+01:00",
+  "fetched": "2026-12-18T10:52:57+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -342,7 +342,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/duct-tape-11/": {
-  "fetched": "2026-12-17T23:55:40+01:00",
+  "fetched": "2026-12-18T10:52:57+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -381,88 +381,46 @@
   "tickets": "duct-tape-11",
   "tickets_ok": false
  },
- "https://rausgegangen.de/events/geheimkonzert-berlin-25-by-rausgegangen-0/": {
-  "fetched": "2026-12-17T23:55:40+01:00",
+ "https://rausgegangen.de/events/esther-graf-wofur-es-sich-zu-leben-lohnt-tour-2027-10/": {
+  "fetched": "2026-12-18T10:52:57+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Na Hallo! Es ist wieder so weit: Ein Abend voller Überraschung - denn wer auf der Bühne steht, bleibt bis zum ersten Ton geheim. Wir hatten schon Blond, Berq, Ennio, Futurebae, Jassin, Anais, Katha Pauer & viele mehr zu Gast – und das schon bevor sie die großen Bühnen der Nation gestürmt haben. Also entdecke die Stars von morgen bei unseren Geheimkonzerten. 🪩",
-   "endDate": "2027-02-12T22:15+0100",
+   "description": "Pop und Rock stehen bei Esther Graf nicht auf getrennten Seiten. Auf ihrer Tour kannst Du Songs aus ihrem neuen Album „wofür es sich zu leben lohnt“ live hören 🎟️",
+   "endDate": "2027-11-25T22:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/fa5397f4d47c4712bb1c0e6db81ca744_geheimkonzert-kv-hiphop-und-rap-edition-oval.png"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/911b4a4324ee4c80b76139481ef014fa_esther-graf_tour2027_ticket.jpg"
    ],
    "location": {
     "@type": "Place",
     "address": {
      "@type": "PostalAddress",
      "addressCountry": "DE",
-     "addressLocality": "Berlin"
+     "addressLocality": "Berlin",
+     "postalCode": "10245",
+     "streetAddress": "Revaler Straße 99"
     },
-    "name": "Secret location"
+    "name": "Astra Kulturhaus"
    },
-   "name": "Geheimkonzert Berlin | Rap & HipHop Edition",
+   "name": "Esther Graf | wofür es sich zu leben lohnt Tour 2027",
    "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": "27.90",
-    "lowPrice": "19.43",
-    "offerCount": 5,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "EARLY BIRD",
-      "price": "21.90",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "REGULAR",
-      "price": "25.90",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "4er FRIENDS BUNDLE",
-      "price": "19.43",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "LAST MINUTE",
-      "price": "27.90",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Mitgegangen",
-      "price": "3.80",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
+    "@type": "Offer",
+    "price": 0,
+    "priceCurrency": "EUR",
+    "url": "https://www.prk-dreamhaus.com/talent/esther-graf",
+    "validFrom": "2027-11-25T19:00+0100"
    },
-   "organizer": [
-    {
-     "@type": "Organization",
-     "name": "Rausgegangen Geheimkonzerte",
-     "url": "https://rausgegangen.de/organizations/rausgegangen-geheimkonzerte/"
-    },
-    {
-     "@type": "Organization",
-     "name": "Rausgegangen Geheimkonzerte Berlin",
-     "url": "https://rausgegangen.de/organizations/rausgegangen-geheimkonzerte-3/"
-    }
-   ],
-   "startDate": "2027-02-12T20:00+0100"
+   "organizer": {
+    "@type": "Organization",
+    "name": "PRK Dreamhaus",
+    "url": "https://rausgegangen.de/organizations/prk-dreamhaus/"
+   },
+   "startDate": "2027-11-25T19:00+0100"
   }
  },
  "https://rausgegangen.de/events/house-of-pride-hop-berlin-the-main-party-of-berlin-pride-0/": {
-  "fetched": "2026-12-17T23:55:40+01:00",
+  "fetched": "2026-12-18T10:52:57+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -551,16 +509,16 @@
   "tickets": "house-of-pride-hop-berlin-the-main-party-of-berlin-pride",
   "tickets_ok": true
  },
- "https://rausgegangen.de/events/nutcracker-by-berlin-ballet-company-8/": {
-  "fetched": "2026-12-18T03:31:26+01:00",
+ "https://rausgegangen.de/events/jesse-welles-the-kingdom-is-within-you-2027-euuk-tour-0/": {
+  "fetched": "2026-12-18T10:52:57+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Im Babylon verschmilzt klassisches Ballett mit einem faszinierenden Film, der im Stil der 1920er Jahre erzählt wird. Tschaikowskys Nussknacker bekommt hier eine einzigartige Bühne, auf der Tänzer:innen aus der Leinwand treten und den Saal zu Maries zauberhaftem Traum machen 👀",
-   "endDate": "2027-01-02T19:30+0100",
+   "description": "Mit der „The Kingdom Is Within You 2027 EU/UK Tour“ kommt der US-amerikanische Singer-Songwriter Jesse Welles im Februar 2027 nach Europa. Die Tour führt ihn auch für drei Konzerte nach Berlin, Hamburg und Köln. Jesse Welles ist aktuell für 5 Grammys nominiert!Jesse Welles schreibt Songs, die sich unmittelbar anfühlen: direkt, pointiert und nah am Leben. Mit Gitarre und Smartphone filmte er seine Auftritte in der Landschaft seiner Heimat Arkansas. Die oft rauen, unverstellten Videos machten Songs wie „War Isn’t Murder“, „The Poor“ und „United Health“ einem großen Publikum bekannt. Seine Musik bewegt sich zwischen Folk, Americana und Rock - mit einer Stimme, die aktuelle Ereignisse ebenso aufgreift wie persönliche Zweifel, Erinnerungen und Hoffnungen. Welles’ Songs wollen keine fertigen Antworten liefern. Sie beobachten, hinterfragen und erzählen, ohne den emotionalen Kern aus dem Blick zu verlieren. Neben seinen viralen Protestliedern zeigt sein aktuelles Album Masks Off auch die nachdenkliche, persönliche Seite seines Songwritings.  In kurzer Zeit hat Jesse Welles eine bemerkenswerte Resonanz erreicht: Er veröffentlichte innerhalb von zwei Jahren acht Alben in voller Länge und zahlreiche weitere Songs, wurde für mehrere Grammys nominiert und trat in The Late Show with Stephen Colbert auf. Zu seinen musikalischen Weggefährtinnen und Weggefährten zählen Joan Baez, Billy Strings, Mt. Joy, Margo Price und Sierra Ferrell. ",
+   "endDate": "2027-02-04T23:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/V17gUs9qSgmjPkCNoiay_2026berlin-ballet-companyhard-nutrausgegangennew-2.png"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/61ffb39be97946168405a85302e9e913_jesse-welles-credit-hannah-gray-hall.jpg"
    ],
    "location": {
     "@type": "Place",
@@ -568,67 +526,79 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10178",
-     "streetAddress": "Rosa-Luxemburg-Straße 30"
+     "postalCode": "10967",
+     "streetAddress": "Hasenheide 107"
     },
-    "name": "BABYLON"
+    "name": "Huxleys Neue Welt"
    },
-   "name": "Nutcracker by Berlin Ballet Company - der Nussknacker im Kino Babylon",
+   "name": "Jesse Welles | The Kingdom Is Within You 2027 EU/UK Tour",
    "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": "59.00",
-    "lowPrice": "44.00",
-    "offerCount": 4,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Preiskategorie 1",
-      "price": "59.00",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Preiskategorie 2",
-      "price": "49.00",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Preiskategorie 3",
-      "price": "44.00",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Rollstuhlplatz",
-      "price": "44.00",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
+    "@type": "Offer",
+    "price": "51.75",
+    "priceCurrency": "EUR",
+    "url": "https://www.eventim.de/artist/jesse-welles",
+    "validFrom": "2027-02-04T20:00+0100"
    },
    "organizer": {
     "@type": "Organization",
-    "name": "Team - Berlin Ballet Company",
-    "url": "https://rausgegangen.de/organizations/p-team-berlin-ballet-company/"
+    "name": "PRK Dreamhaus",
+    "url": "https://rausgegangen.de/organizations/prk-dreamhaus/"
    },
-   "startDate": "2027-01-02T18:00+0100"
+   "startDate": "2027-02-04T20:00+0100"
   }
  },
- "https://rausgegangen.de/events/off-the-rails-dahin-batzoo-0/": {
-  "fetched": "2026-12-18T03:31:26+01:00",
+ "https://rausgegangen.de/events/mon-laferte-femme-fatale-tour-berlin-0/": {
+  "fetched": "2026-12-18T10:52:57+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "D.$ahin wuchs mit traditioneller türkischer Musik auf, BAT ZOO prägte die Plattensammlung seines Vaters. Bei Off the Rails hörst Du beide mit ihren eigenen Songs live 🎟️",
-   "endDate": "2027-02-12T05:00+0100",
+   "description": "Mon Laferte hält Widersprüche ziemlich locker zusammen: Bolero, Blues und Alternative Rock stehen bei ihr einfach nebeneinander. Für Deutschland bleibt es bei einem einzigen Termin, also eher seltene Gelegenheit als Routine 🎟️",
+   "endDate": "2027-01-24T23:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/9f70ab42e7e4485f969027789f06fe0e_otr_dsahin-batzoo_horiz_fb.png"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/vtallFEmTN2k2yw8a3RC_rbk-laferte-fb-eventheader10-30.jpg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10243",
+     "streetAddress": "Uber-Platz"
+    },
+    "name": "Uber Eats Music Hall"
+   },
+   "name": "MON LAFERTE // FEMME FATALE TOUR // BERLIN",
+   "offers": {
+    "@type": "Offer",
+    "price": "60.00",
+    "priceCurrency": "EUR",
+    "url": "https://www.reservix.de/tickets-mon-laferte/bedd06484-a5ae-48c6-aceb-45c84144ef7d",
+    "validFrom": "2027-01-24T20:00+0100"
+   },
+   "organizer": {
+    "@type": "Organization",
+    "name": "RBK Fusion",
+    "url": "https://rausgegangen.de/organizations/rbk-fusion/"
+   },
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "Mon Laferte"
+   },
+   "startDate": "2027-01-24T20:00+0100"
+  }
+ },
+ "https://rausgegangen.de/events/off-the-rails-av-freya-vega-vi-0/": {
+  "fetched": "2026-12-18T10:52:57+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Zwei Berliner Künstler:innen und Produzentinnen teilen sich den Abend und zeigen, wie nah Pop und elektronische Brüche beieinanderliegen. AV Freya und Vega Vi bauen daraus Songs, die zwischen Melancholie und Bewegung kippen 👀",
+   "endDate": "2027-01-29T05:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/d0750455f81d4747b8c0662057d64059_otr_vegavi-avfreya_horiz_fb-1.png"
    ],
    "location": {
     "@type": "Place",
@@ -641,37 +611,32 @@
     },
     "name": "Badehaus Berlin"
    },
-   "name": "Off the Rails: D.$ahin & Bat Zoo",
+   "name": "Off the Rails: Av Freya & Vega Vi",
    "offers": {
     "@type": "Offer",
     "availability": "https://schema.org/InStock",
     "price": "10.14",
     "priceCurrency": "EUR",
-    "url": "https://t.rausgegangen.de/tickets/off-the-rails-dahin-batzoo",
-    "validFrom": "2026-11-09T11:01+0100"
-   },
-   "organizer": {
-    "@type": "Organization",
-    "name": "Off the Rails",
-    "url": "https://rausgegangen.de/organizations/off-the-rails/"
+    "url": "https://t.rausgegangen.de/tickets/off-the-rails-av-freya-vega-vi",
+    "validFrom": "2026-11-06T13:45+0100"
    },
    "performer": {
     "@type": "PerformingGroup",
-    "name": "D.$ahin"
+    "name": "VEGA VI"
    },
-   "startDate": "2027-02-11T19:00+0100"
+   "startDate": "2027-01-28T19:00+0100"
   }
  },
- "https://rausgegangen.de/events/paper-art-collage-workshop-1/": {
-  "fetched": "2026-12-18T03:31:26+01:00",
+ "https://rausgegangen.de/events/off-the-rails-floppy-disk-lore-vain-0/": {
+  "fetched": "2026-12-18T10:52:57+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Workshop: Papier-Collagen  – Kreative Auszeit  Intuitiv und EntschleunigendDu möchtest kreativ werden, eigene Kunstwerke erschaffen und in die Welt der analogen Papierkunst eintauchen? ✂️✨ In diesem praktischen Workshop lernst du, wie aus alten Papieren, feinen Texturen und experimentellen Techniken ausdrucksstarke Collagen entstehen. Egal ob Anfänger:in oder Fortgeschritten – du wirst Schritt für Schritt angeleitet und nimmst am Ende dein ganz persönliches Unikat mit nach Hause! Was dich erwartet:Techniken & Experimente: Einblicke in Materialkunde, Komposition, Papier-CollageKreative Freiheit: Raum zum Experimentieren, Schneiden, Reißen, Drucken und Schichten.Alles inklusive: Sämtliche Materialien (selbstgeschöpftes Papier, Büttenpapier, Farben, Werkzeuge etc.) werden gestellt.Entspannte Atmosphäre: Ein inspirierender Raum, good vibes und Raum zum Durchatmen.Details & Infos:Dauer: 2 StundenMaterialkosten: bereits im Ticketpreis enthalten Mitbringen: Nur dich selbst und Lust am Gestalten! (Gerne auch eigene alte Papiere oder Zeitungen, falls du persönliche Elemente einarbeiten möchtest).Schnapp dir deine Liebsten oder komm alleine vorbei und lerne neue Gleichgesinnte kennen. Die Plätze sind begrenzt – sichere dir jetzt dein Ticket! 🎨  Hands-on Kreativität vor Ort - Anmeldung schnell unter: @mi.m_ltpp   Links: mimltpp.com | Instagram: @mi.m_ltpp @kunstraumheartspace Liebe Grüße!",
-   "endDate": "2026-12-18T18:00+0100",
+   "description": "21.01.2027 Badehaus Berlin Einlass 19:00 Präsentiert von RausgegangenOff the Rails: FLOPPY DISK x LORE VAINAm 21. Januar wird es gitarrenlastig: FLOPPY DISK und LORE VAIN teilen sich die Badehaus-Bühne. Zwei Berliner Bands, die mit unterschiedlichen Mitteln ordentlich Druck machen: große Refrains und Punk-Attitüde treffen auf elektronische Texturen und dunkle Romantik.FLOPPY DISKFLOPPY DISK verbinden energiegeladenen Alternative Rock mit dreckigen Gitarren, großen Melodien und einer ordentlichen Portion Punk-Attitüde. Die Berliner Band um Sänger, Gitarrist und Songwriter René Billotin und Drummer Lukas Handlbauer dürfte bei Fans von Foo Fighters, Queens of the Stone Age, IDLES und Fontaines D.C. schnell auf offene Ohren stoßen.Humor und Selbstironie gehören dabei genauso dazu wie die aufgedrehten Verstärker. Live wird mit dem Publikum gefeiert, gepöbelt und gelacht. Die Crowd ist Teil der Show, und die Refrains sind dafür gemacht, gemeinsam gesungen zu werden. Schweißtreibende Konzerte, nach denen man am nächsten Morgen vielleicht heiser ist, aber gerne wiederkommen würde.LORE VAINLORE VAIN verbinden die rohe Energie von Indie und Punk mit elektronischen Texturen und poetischen Texten. Der Sound des Berliner Duos bewegt sich zwischen rauer Intimität und raumfüllender Verzerrung, getragen von einer DIY-Haltung und einem Hang zur dunklen Romantik.Live erweitert sich das Duo um wechselnde Musiker*innen. Aus den Songs werden intensive Performances voller Schweiß, Feedback und Gefühl. Wer Wolf Alice, Savages, Dream Wife oder The Kills hört, findet hier einige musikalische Anknüpfungspunkte.  -- Off the Rails ist unser Love Letter an Berlins lokale Musikszene. In einer Musikindustrie, die immer größere Produktionen, größere Namen und größere Budgets belohnt, wollten wir wieder Platz für Artists schaffen, die direkt hier aus der Stadt kommen. Rohe Liveshows, bezahlbare Tickets und lokale Artists auf der Badehaus-Bühne. Berlin für Berlin.",
+   "endDate": "2027-01-22T05:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/53cc8fe3920d4c32a737295eb40b6718_unnamed.jpg"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/77d816f5cdab4593aa8db0eecb9c0806_otr_floppydisk-lorevain_horiz_fb.png"
    ],
    "location": {
     "@type": "Place",
@@ -679,54 +644,30 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10407",
-     "streetAddress": "Danziger Straße 172"
+     "postalCode": "10245",
+     "streetAddress": "Revaler Strasse 99"
     },
-    "name": "Kunstraum Heartspace"
+    "name": "Badehaus Berlin"
    },
-   "name": "Paper Art Collage WORKSHOP",
+   "name": "Off the Rails: Floppy Disk & Lore Vain",
    "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": null,
-    "lowPrice": null,
-    "offerCount": 4,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Regulär",
-      "price": "27.10",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Ermäßigt",
-      "price": "20.21",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Patron-Ticket / Förderer-Ticket",
-      "price": "35.05",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "mit Rabattcode",
-      "price": "20.00",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
+    "@type": "Offer",
+    "availability": "https://schema.org/InStock",
+    "price": "10.14",
+    "priceCurrency": "EUR",
+    "url": "https://t.rausgegangen.de/tickets/off-the-rails-floppy-disk-lore-vain",
+    "validFrom": "2026-12-01T10:52+0100"
    },
-   "startDate": "2026-12-18T16:00+0100"
+   "organizer": {
+    "@type": "Organization",
+    "name": "Off the Rails",
+    "url": "https://rausgegangen.de/organizations/off-the-rails/"
+   },
+   "startDate": "2027-01-21T19:00+0100"
   }
  },
  "https://rausgegangen.de/events/rockfrannz-7/": {
-  "fetched": "2026-12-18T03:31:26+01:00",
+  "fetched": "2026-12-18T10:52:57+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -759,7 +700,7 @@
   }
  },
  "https://rausgegangen.de/events/sex-mask-5/": {
-  "fetched": "2026-12-18T03:31:26+01:00",
+  "fetched": "2026-12-18T10:52:57+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -801,7 +742,7 @@
   }
  },
  "https://rausgegangen.de/events/sleigh-queens-a-very-christmas-drag-show-0/": {
-  "fetched": "2026-12-17T23:55:40+01:00",
+  "fetched": "2026-12-18T10:52:57+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -839,16 +780,16 @@
   },
   "seen": "2026-11-15T18:52:24+01:00"
  },
- "https://rausgegangen.de/events/speed-dating-berlin-20-35-jahre-2/": {
-  "fetched": "2026-12-18T03:31:26+01:00",
+ "https://rausgegangen.de/events/synth-pop-troubadour-friends-1/": {
+  "fetched": "2026-12-18T10:52:57+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Was fragst Du jemanden, den Du gerade erst kennengelernt hast? Bei dieser Ausgabe fürs heterosexuelle Dating bekommst Du Anregungen für die kurzen Gespräche, falls Dir der Einstieg schwerfällt 👀",
-   "endDate": "2027-01-19T23:00+0100",
+   "description": "Am 18. Dezember spielt SynthPopTroubadour ein besonderes Live-Konzert in der Jockel Event Hall!  Der international aufgetretene Künstler verbindet Synth-Pop, Disco-Funk und elektronische Musik mit Humor, Charisma und einer unverwechselbaren Bühnenpräsenz. Bekannt für virale Songs wie „Genau“ und „Ohrwurm“, bringt er seine Musik mit einer mitreißenden Live-Performance auf die Bühne.  Ein besonderes Highlight des Abends: Die Drugstore Beatles feiern die Veröffentlichung ihrer neuen EP und präsentieren ihre neuen Songs als Special Guests.  Freut euch auf einen Abend voller Beats, Melodien und außergewöhnlicher Live-Energie!",
+   "endDate": "2026-12-19T00:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/YHsOcABSsCHTKph7xjgw_speeddating260806templatebannerapp-1-1.png"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/f20c72a6d5e54fa0a246edb7f5be4e92_spt-december-show-online-image.jpg"
    ],
    "location": {
     "@type": "Place",
@@ -856,48 +797,20 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10625",
-     "streetAddress": "Kantstraße 127"
+     "postalCode": "10999",
+     "streetAddress": "Ratiborstraße 14c, 10999 Berlin"
     },
-    "name": "Dufte Berlin"
+    "name": "Jockel Biergarten"
    },
-   "name": "SPEED DATING Berlin | 20 - 35 Jahre",
+   "name": "Synth Pop Troubadour & Friends",
    "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": null,
-    "lowPrice": null,
-    "offerCount": 2,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Ticket | Ich bin ein Mann",
-      "price": "24.90",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Ticket | Ich bin eine Frau",
-      "price": "24.90",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
+    "@type": "Offer",
+    "price": "18.00",
+    "priceCurrency": "EUR",
+    "url": "https://knab-konzerte.ticket.io/7w9oOQnV",
+    "validFrom": "2026-12-18T19:00+0100"
    },
-   "organizer": [
-    {
-     "@type": "Organization",
-     "name": "Rausgegangen Events",
-     "url": "https://rausgegangen.de/organizations/rausgegangen-events/"
-    },
-    {
-     "@type": "Organization",
-     "name": "Speed Dating by Rausgegangen",
-     "url": "https://rausgegangen.de/organizations/speed-dating-by-rausgegangen/"
-    }
-   ],
-   "startDate": "2027-01-19T19:30+0100"
+   "startDate": "2026-12-18T19:00+0100"
   }
  }
 }

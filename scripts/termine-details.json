@@ -1,6 +1,6 @@
 {
  "https://rausgegangen.de/events/bruchbude-bis-keiner-mehr-kann-tour-2027-2/": {
-  "fetched": "2026-12-18T21:42:22+01:00",
+  "fetched": "2026-12-19T07:31:24+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -423,86 +423,6 @@
   "tickets": "duct-tape-11",
   "tickets_ok": false
  },
- "https://rausgegangen.de/events/geheimkonzert-berlin-25-by-rausgegangen-0/": {
-  "fetched": "2026-12-19T01:44:15+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Na Hallo! Es ist wieder so weit: Ein Abend voller Überraschung - denn wer auf der Bühne steht, bleibt bis zum ersten Ton geheim. Wir hatten schon Blond, Berq, Ennio, Futurebae, Jassin, Anais, Katha Pauer & viele mehr zu Gast – und das schon bevor sie die großen Bühnen der Nation gestürmt haben. Also entdecke die Stars von morgen bei unseren Geheimkonzerten. 🪩",
-   "endDate": "2027-02-12T22:15+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/fa5397f4d47c4712bb1c0e6db81ca744_geheimkonzert-kv-hiphop-und-rap-edition-oval.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin"
-    },
-    "name": "Secret location"
-   },
-   "name": "Geheimkonzert Berlin | Rap & HipHop Edition",
-   "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": "27.90",
-    "lowPrice": "19.43",
-    "offerCount": 5,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "EARLY BIRD",
-      "price": "21.90",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "REGULAR",
-      "price": "25.90",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "4er FRIENDS BUNDLE",
-      "price": "19.43",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "LAST MINUTE",
-      "price": "27.90",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Mitgegangen",
-      "price": "3.80",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
-   },
-   "organizer": [
-    {
-     "@type": "Organization",
-     "name": "Rausgegangen Geheimkonzerte",
-     "url": "https://rausgegangen.de/organizations/rausgegangen-geheimkonzerte/"
-    },
-    {
-     "@type": "Organization",
-     "name": "Rausgegangen Geheimkonzerte Berlin",
-     "url": "https://rausgegangen.de/organizations/rausgegangen-geheimkonzerte-3/"
-    }
-   ],
-   "startDate": "2027-02-12T20:00+0100"
-  }
- },
  "https://rausgegangen.de/events/house-of-pride-hop-berlin-the-main-party-of-berlin-pride-0/": {
   "fetched": "2026-12-19T01:44:15+01:00",
   "ld": {
@@ -675,166 +595,16 @@
    "startDate": "2027-02-18T19:00+0100"
   }
  },
- "https://rausgegangen.de/events/nutcracker-by-berlin-ballet-company-8/": {
-  "fetched": "2026-12-19T01:44:15+01:00",
+ "https://rausgegangen.de/events/off-the-rails-dahin-batzoo-0/": {
+  "fetched": "2026-12-19T07:31:24+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Im Babylon verschmilzt klassisches Ballett mit einem faszinierenden Film, der im Stil der 1920er Jahre erzählt wird. Tschaikowskys Nussknacker bekommt hier eine einzigartige Bühne, auf der Tänzer:innen aus der Leinwand treten und den Saal zu Maries zauberhaftem Traum machen 👀",
-   "endDate": "2027-01-02T19:30+0100",
+   "description": "D.$ahin wuchs mit traditioneller türkischer Musik auf, BAT ZOO prägte die Plattensammlung seines Vaters. Bei Off the Rails hörst Du beide mit ihren eigenen Songs live 🎟️",
+   "endDate": "2027-02-12T05:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/V17gUs9qSgmjPkCNoiay_2026berlin-ballet-companyhard-nutrausgegangennew-2.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10178",
-     "streetAddress": "Rosa-Luxemburg-Straße 30"
-    },
-    "name": "BABYLON"
-   },
-   "name": "Nutcracker by Berlin Ballet Company - der Nussknacker im Kino Babylon",
-   "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": "59.00",
-    "lowPrice": "44.00",
-    "offerCount": 4,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Preiskategorie 1",
-      "price": "59.00",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Preiskategorie 2",
-      "price": "49.00",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Preiskategorie 3",
-      "price": "44.00",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Rollstuhlplatz",
-      "price": "44.00",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
-   },
-   "organizer": {
-    "@type": "Organization",
-    "name": "Team - Berlin Ballet Company",
-    "url": "https://rausgegangen.de/organizations/p-team-berlin-ballet-company/"
-   },
-   "startDate": "2027-01-02T18:00+0100"
-  }
- },
- "https://rausgegangen.de/events/nye-2027-skyline-at-kotti-0/": {
-  "fetched": "2026-12-19T01:44:15+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "LIVE MUSIC. JAM SESSION. DJ SETS & FIREWORKS. ALL NIGHT LONG.Forget the usual New Year’s Eve routine. We’re taking over Kotti for one night to remember.‍Before our venue closes its doors for a major renovation, we want to celebrate with You one last time & make it a night to remember.SPECIAL DRESSCODE: Fancy CASINO Royal.Welcome 2027 right in the heart of Berlin, overlooking Kottbusser Tor from its biggest terrace – the perfect spot to enjoy the city's spectacular New Year's Eve fireworks.We start at 7 pm with free Welcome Drinks for Everyone and a free Flying Buffet throughout the night, setting the scene for an unforgettable celebration filled with live music, unexpected surprises, beautiful people & magical moments.‍THE EXPERIENCE:7 pm – Doors Open & Welcome Prosecco - Arrive, get Your glass & settle into the New Year's Eve atmosphere.7.30 – 11.30 pm – LIVE MUSIC & JAM SESSION - An evening powered by the finest musicians, bringing live performances, spontaneous collaborations and the unmistakable energy of a real jam session.From 11.30 pm – DJ SETS UNTIL 5 am - Keep the energy going, dance into the new year & celebrate until the early morning.WHAT'S INCLUDED:Welcome Drinks for EveryoneFree flying buffet throughout the nightSurprises, little treats & unexpected momentsLive music, spontaneous Jam Sessions & DJ setsA huge outdoor terrace with a fantastic fireworks viewTarot Readings, Photo Wall & Local Pop-ups‍TICKETS:FREE for DNA. Members - guests of DNA. Members pay regular€15 – Artists & Musicians Box Office - incl. Welcome Drink€28 – Regular Ticket online  - incl. Welcome Drink + 1 Drink of Your choice€35 - Regular Box Office / with Sign up (here) * incl. Welcome Drink + 1 Drink of Your choice‍SIGN UP & RSVP:‍Registration needed. Sign up here & pay at the doors:ABOUT THE LOCATION:‍This Event takes place at our new DNA. ART CLUB in the heart of Kreuzberg, right at Kottbusser Tor. With a spacious indoor area, a large dance floor, a stage to express Yourself & a huge open-air terrace overlooking Kotti - the space creates the perfect setting to get creative.HOW TO FIND US: ‍Adalbertstr. 98 (Entry via Xara Beach) If You stand in front of Rossman, it’s in the tunnel on the right side. Ring at DNA. (1st Floor)ONE LAST NIGHT.  A BRAND-NEW YEAR.  A WHOLE LOT OF LIVE MUSIC.See You Soon :) Love. DNA.",
-   "endDate": "2027-01-01T05:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/ed2786538c7b4dcfb2c204b7be2061fc_whatsapp-image-2026-12-09-at-132824.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10999",
-     "streetAddress": "Adalbertstraße 98"
-    },
-    "name": "DNA. CLUB"
-   },
-   "name": "Party of the Year - NYE 2027 - Live Music, DJs & the biggest ROOFTOP at Kottbusser Tor",
-   "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": null,
-    "lowPrice": null,
-    "offerCount": 2,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Regulär",
-      "price": "31.50",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Musicians",
-      "price": "17.20",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
-   },
-   "startDate": "2026-12-31T18:00+0100"
-  }
- },
- "https://rausgegangen.de/events/rachel-intervention-rachel-hat-talent-25/": {
-  "fetched": "2026-12-18T21:42:22+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "RACHEL HAT TALENT ist eine musikalische Drag-Supershow mit klassischen Rachel-Lipsync Performances, Comedy und exklusiven Livesongs – alles aus der Feder von Rachel Intervention.Es geht um nicht weniger als die große Frage nach dem Künstlerdasein, den steinigen Weg zum Erfolg und um Gewissensbisse:Rachel hat zwar Talent, aber die Karriere kommt einfach nicht richtig in Fahrt. Da kommt der jungen Künstlerin ein Aufruf zu einem Talent-Casting zu Ohren und gerade recht. Rachel nimmt teil und hofft auf ihren großen Durchbruch zum Superstar.Kann die Drag Queen sich durchsetzen und das Casting für sich entscheiden?",
-   "endDate": "2027-01-15T05:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/TLiSSACMS6GiAFOd5iSh_rachel-hat-talent-foto-julian-krissel-16-9.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10961",
-     "streetAddress": "Mehringdamm 34"
-    },
-    "name": "BKA Theater"
-   },
-   "name": "Rachel Intervention: RACHEL HAT TALENT",
-   "offers": {
-    "@type": "Offer",
-    "price": 0,
-    "priceCurrency": "EUR",
-    "url": "https://bka-theater-webshop.comfortticket.de/de/produktion/0d60aa6d-479d-4320-8251-af131be95f9c/432",
-    "validFrom": "2027-01-14T20:00+0100"
-   },
-   "startDate": "2027-01-14T20:00+0100"
-  }
- },
- "https://rausgegangen.de/events/sex-mask-5/": {
-  "fetched": "2026-12-19T01:44:15+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Elektronik trifft auf Gitarren mit Punkkante. Das Trio Sex Mask aus Melbourne nennt seinen Sound Vague Pop und bringt ihn für Dich auf die Bühne ⚡",
-   "endDate": "2027-03-09T23:45+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/241c9b300daf436fa1bfcfa95feff94d_sm-fb-cover.png"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/9f70ab42e7e4485f969027789f06fe0e_otr_dsahin-batzoo_horiz_fb.png"
    ],
    "location": {
     "@type": "Place",
@@ -843,84 +613,29 @@
      "addressCountry": "DE",
      "addressLocality": "Berlin",
      "postalCode": "10245",
-     "streetAddress": "Revaler Str. 99"
+     "streetAddress": "Revaler Strasse 99"
     },
-    "name": "Urban Spree"
+    "name": "Badehaus Berlin"
    },
-   "name": "Sex Mask",
+   "name": "Off the Rails: D.$ahin & Bat Zoo",
    "offers": {
     "@type": "Offer",
-    "price": "31.00",
+    "availability": "https://schema.org/InStock",
+    "price": "10.14",
     "priceCurrency": "EUR",
-    "url": "https://link.dice.fm/n4c6dbdc5bb7",
-    "validFrom": "2027-03-09T20:00+0100"
+    "url": "https://t.rausgegangen.de/tickets/off-the-rails-dahin-batzoo",
+    "validFrom": "2026-11-09T11:01+0100"
    },
    "organizer": {
     "@type": "Organization",
-    "name": "Z|ART Agency",
-    "url": "https://rausgegangen.de/organizations/zart-agency-gmbh/"
+    "name": "Off the Rails",
+    "url": "https://rausgegangen.de/organizations/off-the-rails/"
    },
    "performer": {
     "@type": "PerformingGroup",
-    "name": "Sex Mask"
+    "name": "D.$ahin"
    },
-   "startDate": "2027-03-09T20:00+0100"
-  }
- },
- "https://rausgegangen.de/events/skyline-bling-silvester-auf-dem-klunkerkranich-2026-0/": {
-  "fetched": "2026-12-19T01:44:15+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "895 Stufen vor Mitternacht, dann stehst Du zwischen drei Floors und einmal komplett Feuerwerk rundherum. Tickets gibt es nur im Vorverkauf, also kein spontanes Hochlaufen in Glitzer 🪩",
-   "endDate": "2027-01-01T07:30+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/X003uvlQSUpFrX70kn6f_kk-nye26-rausgegangen.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "12043",
-     "streetAddress": "Karl-Marx-Straße 66"
-    },
-    "name": "KLUNKERKRANICH"
-   },
-   "name": "SKYLINE BLING  * Silvester auf dem  Klunkerkranich 2026",
-   "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": null,
-    "lowPrice": null,
-    "offerCount": 3,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Phase 1",
-      "price": "48.30",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Phase 2",
-      "price": "53.60",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Phase 3",
-      "price": "58.90",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
-   },
-   "startDate": "2026-12-31T19:00+0100"
+   "startDate": "2027-02-11T19:00+0100"
   }
  },
  "https://rausgegangen.de/events/sleigh-queens-a-very-christmas-drag-show-0/": {
@@ -961,66 +676,5 @@
    "startDate": "2026-12-19T19:30+0100"
   },
   "seen": "2026-11-15T18:52:24+01:00"
- },
- "https://rausgegangen.de/events/speed-dating-berlin-20-35-jahre-2/": {
-  "fetched": "2026-12-18T21:42:22+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Was fragst Du jemanden, den Du gerade erst kennengelernt hast? Bei dieser Ausgabe fürs heterosexuelle Dating bekommst Du Anregungen für die kurzen Gespräche, falls Dir der Einstieg schwerfällt 👀",
-   "endDate": "2027-01-19T23:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/YHsOcABSsCHTKph7xjgw_speeddating260806templatebannerapp-1-1.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10625",
-     "streetAddress": "Kantstraße 127"
-    },
-    "name": "Dufte Berlin"
-   },
-   "name": "SPEED DATING Berlin | 20 - 35 Jahre",
-   "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": null,
-    "lowPrice": null,
-    "offerCount": 2,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Ticket | Ich bin ein Mann",
-      "price": "24.90",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Ticket | Ich bin eine Frau",
-      "price": "24.90",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
-   },
-   "organizer": [
-    {
-     "@type": "Organization",
-     "name": "Rausgegangen Events",
-     "url": "https://rausgegangen.de/organizations/rausgegangen-events/"
-    },
-    {
-     "@type": "Organization",
-     "name": "Speed Dating by Rausgegangen",
-     "url": "https://rausgegangen.de/organizations/speed-dating-by-rausgegangen/"
-    }
-   ],
-   "startDate": "2027-01-19T19:30+0100"
-  }
  }
 }

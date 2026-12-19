@@ -1,48 +1,6 @@
 {
- "https://rausgegangen.de/events/bruchbude-bis-keiner-mehr-kann-tour-2027-2/": {
-  "fetched": "2026-12-19T07:31:24+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Bevor BRUCHBUDE eine Band waren, machten die Zwillinge Finn und Jonas als Duo Musik. Auf der Bühne hörst Du sie jetzt mit Gitarren, die ordentlich knistern ⚡",
-   "endDate": "2027-10-25T23:00+0200",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/a36d1c51f9934950b0483b34ccbc3e06_facebook-event-header-bruchbude-bis-keiner-mehr-kann-tour-2027-1.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10997",
-     "streetAddress": "Cuvrystr. 7"
-    },
-    "name": "Lido"
-   },
-   "name": "BRUCHBUDE • BIS KEINER MEHR KANN TOUR 2027",
-   "offers": {
-    "@type": "Offer",
-    "price": "35.10",
-    "priceCurrency": "EUR",
-    "url": "https://bruchbude.krasserstoff.com",
-    "validFrom": "2027-10-25T19:00+0200"
-   },
-   "organizer": {
-    "@type": "Organization",
-    "name": "LANDSTREICHER BOOKING",
-    "url": "https://rausgegangen.de/organizations/landstreicher-booking-ah-fk3y/"
-   },
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "BRUCHBUDE"
-   },
-   "startDate": "2027-10-25T19:00+0200"
-  }
- },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-0/": {
-  "fetched": "2026-12-19T01:44:15+01:00",
+  "fetched": "2026-12-19T14:24:57+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -80,7 +38,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-19T01:44:15+01:00",
+  "fetched": "2026-12-19T14:24:57+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -118,7 +76,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-19T01:44:15+01:00",
+  "fetched": "2026-12-19T14:24:57+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -156,7 +114,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-19T01:44:15+01:00",
+  "fetched": "2026-12-19T14:24:57+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -194,7 +152,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-19T01:44:15+01:00",
+  "fetched": "2026-12-19T14:24:57+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -232,7 +190,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-19T01:44:15+01:00",
+  "fetched": "2026-12-19T14:24:57+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -270,7 +228,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-19T01:44:15+01:00",
+  "fetched": "2026-12-19T14:24:57+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -308,7 +266,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-4/": {
-  "fetched": "2026-12-19T01:44:15+01:00",
+  "fetched": "2026-12-19T14:24:57+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -346,7 +304,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-5/": {
-  "fetched": "2026-12-19T01:44:15+01:00",
+  "fetched": "2026-12-19T14:24:57+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -384,7 +342,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/duct-tape-11/": {
-  "fetched": "2026-12-19T01:44:15+01:00",
+  "fetched": "2026-12-19T14:24:57+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -424,7 +382,7 @@
   "tickets_ok": false
  },
  "https://rausgegangen.de/events/house-of-pride-hop-berlin-the-main-party-of-berlin-pride-0/": {
-  "fetched": "2026-12-19T01:44:15+01:00",
+  "fetched": "2026-12-19T14:24:57+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -513,16 +471,16 @@
   "tickets": "house-of-pride-hop-berlin-the-main-party-of-berlin-pride",
   "tickets_ok": true
  },
- "https://rausgegangen.de/events/love-at-first-slide-berlin-power-point-dating-by-rausgegange-15/": {
-  "fetched": "2026-12-19T01:44:15+01:00",
+ "https://rausgegangen.de/events/maliiik-friends-0/": {
+  "fetched": "2026-12-19T14:24:57+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Wir bringen mit LOVE AT FIRST SLIDE Dating auf die Bühne: Freund:innen stellen in kurzen Power Point Präsentationen ihre Lieblingssingle vor – charmant, humorvoll und ganz ohne Swipe. Nach den witzigen Pitches kannst du bei Speed-Dating und Barabend neue Begegnungen entdecken. 💘🎤💫",
-   "endDate": "2027-02-18T23:00+0100",
+   "description": "Rap und Bass gehören bei *maliiik zusammen. Der Berliner Musiker hat mit anderen Künstler:innen das Kollektiv GOODCOMPANY. gegründet, bei *maliiik & Friends kannst Du ihn live erleben 👀",
+   "endDate": "2027-04-02T22:00+0200",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/G4DW5S6EQHOrXfM562GP_lafsbannerappstraight-2-5.png"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/1bd6363e66f349dd9047627c7edc4e5c_maliiik_smile2_sl3py_boy.png"
    ],
    "location": {
     "@type": "Place",
@@ -530,51 +488,128 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10625",
-     "streetAddress": "Kantstraße 127"
+     "postalCode": "10243",
+     "streetAddress": "Am Wriezener Bahnhof"
     },
-    "name": "Dufte Berlin"
+    "name": "Kantine am Berghain Berlin"
    },
-   "name": "LOVE AT FIRST SLIDE Berlin | Power Point Dating by Rausgegangen 💖",
+   "name": "*maliiik & Friends",
+   "offers": {
+    "@type": "Offer",
+    "price": "27.50",
+    "priceCurrency": "EUR",
+    "url": "https://chimperator-tickets.de/maliiik",
+    "validFrom": "2027-04-02T19:00+0200"
+   },
+   "organizer": {
+    "@type": "Organization",
+    "name": "Chimperator Live GmbH - Touring",
+    "url": "https://rausgegangen.de/organizations/chimperator-live-gmbh-touring/"
+   },
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "*maliiik"
+   },
+   "startDate": "2027-04-02T19:00+0200"
+  }
+ },
+ "https://rausgegangen.de/events/mon-laferte-femme-fatale-tour-berlin-0/": {
+  "fetched": "2026-12-19T14:24:57+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Mon Laferte hält Widersprüche ziemlich locker zusammen: Bolero, Blues und Alternative Rock stehen bei ihr einfach nebeneinander. Für Deutschland bleibt es bei einem einzigen Termin, also eher seltene Gelegenheit als Routine 🎟️",
+   "endDate": "2027-01-24T23:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/vtallFEmTN2k2yw8a3RC_rbk-laferte-fb-eventheader10-30.jpg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10243",
+     "streetAddress": "Uber-Platz"
+    },
+    "name": "Uber Eats Music Hall"
+   },
+   "name": "MON LAFERTE // FEMME FATALE TOUR // BERLIN",
+   "offers": {
+    "@type": "Offer",
+    "price": "60.00",
+    "priceCurrency": "EUR",
+    "url": "https://www.reservix.de/tickets-mon-laferte/bedd06484-a5ae-48c6-aceb-45c84144ef7d",
+    "validFrom": "2027-01-24T20:00+0100"
+   },
+   "organizer": {
+    "@type": "Organization",
+    "name": "RBK Fusion",
+    "url": "https://rausgegangen.de/organizations/rbk-fusion/"
+   },
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "Mon Laferte"
+   },
+   "startDate": "2027-01-24T20:00+0100"
+  }
+ },
+ "https://rausgegangen.de/events/movie2menu-presents-kevin-allein-zu-haus-24/": {
+  "fetched": "2026-12-19T14:24:57+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Zwischen Kindheitserinnerung und Menüfolge läuft Kevin wieder durchs Haus, und die Teller kommen passend zur Szene an Deinen Platz. Kein normaler Kinoabend, eher ein Weihnachtsfilm mit Gängen und feuchter Banditenenergie 🍿",
+   "endDate": "2026-12-23T05:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/PLKz2h38RG6t1kk16zU0_titelbildneueslogo.png"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "12043",
+     "streetAddress": "Ganghoferstraße 10"
+    },
+    "name": "Cherry on Top"
+   },
+   "name": "Movie2Menu presents: Kevin - Allein zu Haus",
    "offers": {
     "@type": "AggregateOffer",
-    "highPrice": "19.50",
-    "lowPrice": "10.00",
-    "offerCount": 5,
+    "highPrice": null,
+    "lowPrice": null,
+    "offerCount": 4,
     "offers": [
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
-      "name": "Presenterticket",
-      "price": "10.00",
+      "name": "Plant Based + Mit Alkohol",
+      "price": "158.54",
       "priceCurrency": "EUR"
      },
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
-      "name": "Publikum Ticket | Ich bin eine hetero Frau",
-      "price": "19.50",
+      "name": "Plant Based + Ohne Alkohol",
+      "price": "158.54",
       "priceCurrency": "EUR"
      },
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
-      "name": "Publikum Ticket | Ich bin ein hetero Mann",
-      "price": "19.50",
+      "name": "Mit Alkohol",
+      "price": "158.54",
       "priceCurrency": "EUR"
      },
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
-      "name": "Publikum Ticket | Ich bin queer",
-      "price": "19.50",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Mitgegangen",
-      "price": "3.80",
+      "name": "Ohne Alkohol",
+      "price": "158.54",
       "priceCurrency": "EUR"
      }
     ],
@@ -583,20 +618,88 @@
    "organizer": [
     {
      "@type": "Organization",
-     "name": "LOVE AT FIRST SLIDE BERLIN by Rausgegangen",
-     "url": "https://rausgegangen.de/organizations/love-at-first-slide-berlin-by-rausgegangen/"
+     "name": "Movie2Menu",
+     "url": "https://rausgegangen.de/organizations/movie2menu/"
     },
     {
      "@type": "Organization",
-     "name": "LOVE AT FIRST SLIDE by Rausgegangen",
-     "url": "https://rausgegangen.de/organizations/love-at-first-slide-by-rausgegangen/"
+     "name": "Team - Movie2Menu GmbH",
+     "url": "https://rausgegangen.de/organizations/p-team-movie2menu-gmbh/"
     }
    ],
-   "startDate": "2027-02-18T19:00+0100"
+   "startDate": "2026-12-22T18:30+0100"
+  }
+ },
+ "https://rausgegangen.de/events/nutcracker-by-berlin-ballet-company-8/": {
+  "fetched": "2026-12-19T14:24:57+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Im Babylon verschmilzt klassisches Ballett mit einem faszinierenden Film, der im Stil der 1920er Jahre erzählt wird. Tschaikowskys Nussknacker bekommt hier eine einzigartige Bühne, auf der Tänzer:innen aus der Leinwand treten und den Saal zu Maries zauberhaftem Traum machen 👀",
+   "endDate": "2027-01-02T19:30+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/V17gUs9qSgmjPkCNoiay_2026berlin-ballet-companyhard-nutrausgegangennew-2.png"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10178",
+     "streetAddress": "Rosa-Luxemburg-Straße 30"
+    },
+    "name": "BABYLON"
+   },
+   "name": "Nutcracker by Berlin Ballet Company - der Nussknacker im Kino Babylon",
+   "offers": {
+    "@type": "AggregateOffer",
+    "highPrice": "59.00",
+    "lowPrice": "44.00",
+    "offerCount": 4,
+    "offers": [
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Preiskategorie 1",
+      "price": "59.00",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Preiskategorie 2",
+      "price": "49.00",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Preiskategorie 3",
+      "price": "44.00",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Rollstuhlplatz",
+      "price": "44.00",
+      "priceCurrency": "EUR"
+     }
+    ],
+    "priceCurrency": "EUR"
+   },
+   "organizer": {
+    "@type": "Organization",
+    "name": "Team - Berlin Ballet Company",
+    "url": "https://rausgegangen.de/organizations/p-team-berlin-ballet-company/"
+   },
+   "startDate": "2027-01-02T18:00+0100"
   }
  },
  "https://rausgegangen.de/events/off-the-rails-dahin-batzoo-0/": {
-  "fetched": "2026-12-19T07:31:24+01:00",
+  "fetched": "2026-12-19T14:24:57+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -638,8 +741,47 @@
    "startDate": "2027-02-11T19:00+0100"
   }
  },
+ "https://rausgegangen.de/events/off-the-rails-zum-zum-special-edu-lobo-0/": {
+  "fetched": "2026-12-19T14:24:57+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Brasilianische Rhythmen treffen auf Dub und Drum & Bass, aber gespielt von einem Berliner Liveprojekt statt aus der Konserve. Diesmal nimmt sich ZumZum die Songs von Edu Lobo vor und stellt sie mit vier Musiker:innen neu auf die Bühne 👀",
+   "endDate": "2027-01-15T05:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/ytEREV4lQ4GXr9zWsfMq_otrzumzumhorizfb.png"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10245",
+     "streetAddress": "Revaler Strasse 99"
+    },
+    "name": "Badehaus Berlin"
+   },
+   "name": "Off the Rails: ZumZum • Special Edu Lobo",
+   "offers": {
+    "@type": "Offer",
+    "availability": "https://schema.org/InStock",
+    "price": "10.14",
+    "priceCurrency": "EUR",
+    "url": "https://t.rausgegangen.de/tickets/off-the-rails-zum-zum-special-edu-lobo",
+    "validFrom": "2026-11-06T14:27+0100"
+   },
+   "organizer": {
+    "@type": "Organization",
+    "name": "Off the Rails",
+    "url": "https://rausgegangen.de/organizations/off-the-rails/"
+   },
+   "startDate": "2027-01-14T19:00+0100"
+  }
+ },
  "https://rausgegangen.de/events/sleigh-queens-a-very-christmas-drag-show-0/": {
-  "fetched": "2026-12-19T01:44:15+01:00",
+  "fetched": "2026-12-19T14:24:57+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -676,5 +818,47 @@
    "startDate": "2026-12-19T19:30+0100"
   },
   "seen": "2026-11-15T18:52:24+01:00"
+ },
+ "https://rausgegangen.de/events/tosha-offscript-show-0/": {
+  "fetched": "2026-12-19T14:24:57+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Toshas Stimme pendelt zwischen Autotune und trockenem Flow. Bei ihrer ersten eigenen Show als Hauptact in Berlin kannst Du hören, wie sie das mit melodischem Trap verbindet 🎟️",
+   "endDate": "2027-04-29T06:00+0200",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/1ec8f2316de54f23aa9b105f4d70ba91_01_credit_keabartsch.jpg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10999",
+     "streetAddress": "Skalitzer Str. 134"
+    },
+    "name": "Monarch"
+   },
+   "name": "tosha - OFFSCRIPT SHOW",
+   "offers": {
+    "@type": "Offer",
+    "price": "25.20",
+    "priceCurrency": "EUR",
+    "url": "https://vvk.link/4tgvt4g",
+    "validFrom": "2027-04-28T20:00+0200"
+   },
+   "organizer": {
+    "@type": "Organization",
+    "name": "eskapaden booking",
+    "url": "https://rausgegangen.de/organizations/page-for-team-eskapaden-booking-1/"
+   },
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "tosha"
+   },
+   "startDate": "2027-04-28T20:00+0200"
+  }
  }
 }

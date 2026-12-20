@@ -1,37 +1,4 @@
 {
- "https://rausgegangen.de/events/das-blaue-licht-er-i-das-blaue-licht-sie-0/": {
-  "fetched": "2026-12-19T23:22:15+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Das blaue LichtDas Hexenberg Ensemble zeigt an einem einzigen Abend zweimal dasselbe Märchen: einmal aus der Perspektive eines Mannes, einmal aus der Perspektive einer Frau. Zwei Solo-Inszenierungen von je rund 30 Minuten, zwei radikal verschiedene Erzählweisen – und am Ende entscheidet das Publikum.Ein entlassener Soldat, ein magisches Licht, eine Königstochter, die Nacht für Nacht entführt wird. Das Märchen, das die Brüder Grimm als „Das blaue Licht“ und Hans Christian Andersen als „Das Feuerzeug“ erzählt haben, handelt von einem Mann, dem Unrecht geschieht – und der, kaum dass er Macht besitzt, selbst Unrecht tut. Ist er Opfer, Täter oder beides? Das Hexenberg Ensemble stellt diese Frage gleich zweimal. Der Prozess – mit Vlad Chiriac: In der ersten Fassung steht Vlad Chiriac allein auf der Bühne. Der Abend ist ein Flashback innerhalb eines Gerichtsverfahrens: Der Soldat sitzt in seiner Zelle, wird verhört, live sind die Stimmen der Zeug*innen zu hören. Schritt für Schritt setzt sich zusammen, was er getan hat. Das Stück formt kein Urteil vor – es legt die Taten offen.Das Publikum stimmt selbst ab: Wird der Soldat freigesprochen – oder landet er am Galgen?Die Nacht vor dem Urteil – mit Samia Chancrin: In der zweiten Fassung erzählt Samia Chancrin dieselbe Geschichte – als Schauspielerin, Sängerin und DJane. Sie spielt alle Figuren, allen voran den Soldaten, und erzeugt den Sound des Abends live: mit Loops, vertonten Passagen aus dem Originaltext des Märchens, eigenen Texten und Liedern. Es entsteht ein neues Format zwischen Konzert, Performance und Monolog.Ihre Fassung rückt in den Mittelpunkt, was in der Märchentradition oft unsichtbar bleibt: männlichen Übergriffe und die Verletzungen der Frauen. Sie fragt, was ein verletzter Mann mit seinem Schmerz tut, sobald er Macht hat. Gibt er ihn als Rache weiter – oder kann er ihn annehmen und die Kette durchbrechen?»Das blaue Licht« macht das Theater zum Gerichtssaal und die Zuschauer*innen zu Geschworenen – ein einmaliges Theatererlebnis über Schuld, Macht und Verantwortung.  -----Nur für Erwachsene – Zutritt ab 14 Jahren",
-   "endDate": "2027-01-16T05:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://rausgegangen.s3.amazonaws.com/uywgxanzfhiy.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10119",
-     "streetAddress": "Schönhauser Allee 176"
-    },
-    "name": "Pfefferberg Theater"
-   },
-   "name": "Das blaue Licht * ER  I Das blaue Licht * SIE",
-   "offers": {
-    "@type": "Offer",
-    "price": 0,
-    "priceCurrency": "EUR",
-    "url": "https://pfefferberg.billeto.net/basket/event/39/2038309121",
-    "validFrom": "2027-01-15T19:30+0100"
-   },
-   "startDate": "2027-01-15T19:30+0100"
-  }
- },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-0/": {
   "fetched": "2026-12-19T23:22:15+01:00",
   "ld": {
@@ -453,7 +420,7 @@
   }
  },
  "https://rausgegangen.de/events/geheimkonzert-berlin-25-by-rausgegangen-0/": {
-  "fetched": "2026-12-19T19:37:17+01:00",
+  "fetched": "2026-12-20T02:14:07+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -655,84 +622,16 @@
    "startDate": "2027-01-10T19:00+0100"
   }
  },
- "https://rausgegangen.de/events/nutcracker-by-berlin-ballet-company-8/": {
-  "fetched": "2026-12-19T23:22:15+01:00",
+ "https://rausgegangen.de/events/off-the-rails-av-freya-vega-vi-0/": {
+  "fetched": "2026-12-20T02:14:07+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Im Babylon verschmilzt klassisches Ballett mit einem faszinierenden Film, der im Stil der 1920er Jahre erzählt wird. Tschaikowskys Nussknacker bekommt hier eine einzigartige Bühne, auf der Tänzer:innen aus der Leinwand treten und den Saal zu Maries zauberhaftem Traum machen 👀",
-   "endDate": "2027-01-02T19:30+0100",
+   "description": "Zwei Berliner Künstler:innen und Produzentinnen teilen sich den Abend und zeigen, wie nah Pop und elektronische Brüche beieinanderliegen. AV Freya und Vega Vi bauen daraus Songs, die zwischen Melancholie und Bewegung kippen 👀",
+   "endDate": "2027-01-29T05:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/V17gUs9qSgmjPkCNoiay_2026berlin-ballet-companyhard-nutrausgegangennew-2.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10178",
-     "streetAddress": "Rosa-Luxemburg-Straße 30"
-    },
-    "name": "BABYLON"
-   },
-   "name": "Nutcracker by Berlin Ballet Company - der Nussknacker im Kino Babylon",
-   "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": "59.00",
-    "lowPrice": "44.00",
-    "offerCount": 4,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Preiskategorie 1",
-      "price": "59.00",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Preiskategorie 2",
-      "price": "49.00",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Preiskategorie 3",
-      "price": "44.00",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Rollstuhlplatz",
-      "price": "44.00",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
-   },
-   "organizer": {
-    "@type": "Organization",
-    "name": "Team - Berlin Ballet Company",
-    "url": "https://rausgegangen.de/organizations/p-team-berlin-ballet-company/"
-   },
-   "startDate": "2027-01-02T18:00+0100"
-  }
- },
- "https://rausgegangen.de/events/off-the-rails-floppy-disk-lore-vain-0/": {
-  "fetched": "2026-12-19T23:22:15+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "21.01.2027 Badehaus Berlin Einlass 19:00 Präsentiert von RausgegangenOff the Rails: FLOPPY DISK x LORE VAINAm 21. Januar wird es gitarrenlastig: FLOPPY DISK und LORE VAIN teilen sich die Badehaus-Bühne. Zwei Berliner Bands, die mit unterschiedlichen Mitteln ordentlich Druck machen: große Refrains und Punk-Attitüde treffen auf elektronische Texturen und dunkle Romantik.FLOPPY DISKFLOPPY DISK verbinden energiegeladenen Alternative Rock mit dreckigen Gitarren, großen Melodien und einer ordentlichen Portion Punk-Attitüde. Die Berliner Band um Sänger, Gitarrist und Songwriter René Billotin und Drummer Lukas Handlbauer dürfte bei Fans von Foo Fighters, Queens of the Stone Age, IDLES und Fontaines D.C. schnell auf offene Ohren stoßen.Humor und Selbstironie gehören dabei genauso dazu wie die aufgedrehten Verstärker. Live wird mit dem Publikum gefeiert, gepöbelt und gelacht. Die Crowd ist Teil der Show, und die Refrains sind dafür gemacht, gemeinsam gesungen zu werden. Schweißtreibende Konzerte, nach denen man am nächsten Morgen vielleicht heiser ist, aber gerne wiederkommen würde.LORE VAINLORE VAIN verbinden die rohe Energie von Indie und Punk mit elektronischen Texturen und poetischen Texten. Der Sound des Berliner Duos bewegt sich zwischen rauer Intimität und raumfüllender Verzerrung, getragen von einer DIY-Haltung und einem Hang zur dunklen Romantik.Live erweitert sich das Duo um wechselnde Musiker*innen. Aus den Songs werden intensive Performances voller Schweiß, Feedback und Gefühl. Wer Wolf Alice, Savages, Dream Wife oder The Kills hört, findet hier einige musikalische Anknüpfungspunkte.  -- Off the Rails ist unser Love Letter an Berlins lokale Musikszene. In einer Musikindustrie, die immer größere Produktionen, größere Namen und größere Budgets belohnt, wollten wir wieder Platz für Artists schaffen, die direkt hier aus der Stadt kommen. Rohe Liveshows, bezahlbare Tickets und lokale Artists auf der Badehaus-Bühne. Berlin für Berlin.",
-   "endDate": "2027-01-22T05:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/77d816f5cdab4593aa8db0eecb9c0806_otr_floppydisk-lorevain_horiz_fb.png"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/d0750455f81d4747b8c0662057d64059_otr_vegavi-avfreya_horiz_fb-1.png"
    ],
    "location": {
     "@type": "Place",
@@ -745,21 +644,63 @@
     },
     "name": "Badehaus Berlin"
    },
-   "name": "Off the Rails: Floppy Disk & Lore Vain",
+   "name": "Off the Rails: Av Freya & Vega Vi",
    "offers": {
     "@type": "Offer",
     "availability": "https://schema.org/InStock",
     "price": "10.14",
     "priceCurrency": "EUR",
-    "url": "https://t.rausgegangen.de/tickets/off-the-rails-floppy-disk-lore-vain",
-    "validFrom": "2026-12-01T10:52+0100"
+    "url": "https://t.rausgegangen.de/tickets/off-the-rails-av-freya-vega-vi",
+    "validFrom": "2026-11-06T13:45+0100"
+   },
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "VEGA VI"
+   },
+   "startDate": "2027-01-28T19:00+0100"
+  }
+ },
+ "https://rausgegangen.de/events/off-the-rails-dahin-batzoo-0/": {
+  "fetched": "2026-12-20T02:14:07+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "D.$ahin wuchs mit traditioneller türkischer Musik auf, BAT ZOO prägte die Plattensammlung seines Vaters. Bei Off the Rails hörst Du beide mit ihren eigenen Songs live 🎟️",
+   "endDate": "2027-02-12T05:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/9f70ab42e7e4485f969027789f06fe0e_otr_dsahin-batzoo_horiz_fb.png"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10245",
+     "streetAddress": "Revaler Strasse 99"
+    },
+    "name": "Badehaus Berlin"
+   },
+   "name": "Off the Rails: D.$ahin & Bat Zoo",
+   "offers": {
+    "@type": "Offer",
+    "availability": "https://schema.org/InStock",
+    "price": "10.14",
+    "priceCurrency": "EUR",
+    "url": "https://t.rausgegangen.de/tickets/off-the-rails-dahin-batzoo",
+    "validFrom": "2026-11-09T11:01+0100"
    },
    "organizer": {
     "@type": "Organization",
     "name": "Off the Rails",
     "url": "https://rausgegangen.de/organizations/off-the-rails/"
    },
-   "startDate": "2027-01-21T19:00+0100"
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "D.$ahin"
+   },
+   "startDate": "2027-02-11T19:00+0100"
   }
  },
  "https://rausgegangen.de/events/rachel-intervention-rachel-hat-talent-25/": {
@@ -793,192 +734,6 @@
     "validFrom": "2027-01-14T20:00+0100"
    },
    "startDate": "2027-01-14T20:00+0100"
-  }
- },
- "https://rausgegangen.de/events/sex-mask-5/": {
-  "fetched": "2026-12-19T23:22:15+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Elektronik trifft auf Gitarren mit Punkkante. Das Trio Sex Mask aus Melbourne nennt seinen Sound Vague Pop und bringt ihn für Dich auf die Bühne ⚡",
-   "endDate": "2027-03-09T23:45+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/241c9b300daf436fa1bfcfa95feff94d_sm-fb-cover.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10245",
-     "streetAddress": "Revaler Str. 99"
-    },
-    "name": "Urban Spree"
-   },
-   "name": "Sex Mask",
-   "offers": {
-    "@type": "Offer",
-    "price": "31.00",
-    "priceCurrency": "EUR",
-    "url": "https://link.dice.fm/n4c6dbdc5bb7",
-    "validFrom": "2027-03-09T20:00+0100"
-   },
-   "organizer": {
-    "@type": "Organization",
-    "name": "Z|ART Agency",
-    "url": "https://rausgegangen.de/organizations/zart-agency-gmbh/"
-   },
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "Sex Mask"
-   },
-   "startDate": "2027-03-09T20:00+0100"
-  }
- },
- "https://rausgegangen.de/events/skyline-bling-silvester-auf-dem-klunkerkranich-2026-0/": {
-  "fetched": "2026-12-19T23:22:15+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "895 Stufen vor Mitternacht, dann stehst Du zwischen drei Floors und einmal komplett Feuerwerk rundherum. Tickets gibt es nur im Vorverkauf, also kein spontanes Hochlaufen in Glitzer 🪩",
-   "endDate": "2027-01-01T07:30+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/X003uvlQSUpFrX70kn6f_kk-nye26-rausgegangen.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "12043",
-     "streetAddress": "Karl-Marx-Straße 66"
-    },
-    "name": "KLUNKERKRANICH"
-   },
-   "name": "SKYLINE BLING  * Silvester auf dem  Klunkerkranich 2026",
-   "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": null,
-    "lowPrice": null,
-    "offerCount": 3,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Phase 1",
-      "price": "48.30",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Phase 2",
-      "price": "53.60",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Phase 3",
-      "price": "58.90",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
-   },
-   "startDate": "2026-12-31T19:00+0100"
-  }
- },
- "https://rausgegangen.de/events/sleigh-queens-a-very-christmas-drag-show-0/": {
-  "fetched": "2026-12-19T23:22:15+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Tipsy Bear presents: Sleigh Queens! 🛷👑Just before Christmas, Tipsy turns into a glittering winter wonderland for one very special night of drag. ❄️Sleigh Queens is a holiday-themed Christmas show with a festive Berlin lineup: expect lip syncs, live performances, camp comedy and an ugly christmas sweater contest. Set to all the Christmas bangers you love (to hate). 🎄Your host EMI guides you through the night, joined by Konfetti N. D. Sky, Maximalismus and Clara Unique. 💅UGLY CHRISTMAS SWEATER CONTEST 🧶 Dig out the most hideous, tacky, blinking, bauble-covered sweater you can find. The queens will crown the ugliest Christmas sweater of the night!Come early for happy hour, bring your friends and stay to party: after the show our DJ keeps the sleigh ride going until late. 🪩📅 Saturday, 19 December 2026 ⏰ Show: 19:30 - 22:00 📍 Tipsy Bear Berlin, Eberswalder Str. 21, 10437 Berlin 🎟️ Tickets: 15 € / 10 € reduced  ",
-   "endDate": "2026-12-19T22:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/cVhXI22ySQaQIMsc06xS_sleigh-queens-banner-no-text.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10437",
-     "streetAddress": "Eberswalder Straße 21"
-    },
-    "name": "Tipsy Bear Berlin"
-   },
-   "name": "Sleigh Queens - A Christmas Drag Show",
-   "offers": {
-    "@type": "Offer",
-    "price": "15.00",
-    "priceCurrency": "EUR",
-    "url": "https://www.eventbrite.de/e/sleigh-queens-by-emi-tickets-2004003535521?aff=oddtdtcreator",
-    "validFrom": "2026-12-19T19:30+0100"
-   },
-   "organizer": {
-    "@type": "Organization",
-    "name": "DUCT TAPE",
-    "url": "https://rausgegangen.de/organizations/duct-tape/"
-   },
-   "startDate": "2026-12-19T19:30+0100"
-  },
-  "seen": "2026-11-15T18:52:24+01:00"
- },
- "https://rausgegangen.de/events/tati-comedy---die-stand-up-comedy-show-128/": {
-  "fetched": "2026-12-19T23:22:15+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "LIVE Stand Up Comedy in der schönsten Ecke Berlins - dem Prenzlauer Berg.Wir präsentieren euch einen Mix aus erfahrenen Profi-Comedians und den heißesten Newcomern der Berliner Comedy-Szene.Das Ticket muss nicht ausgedruckt werden.Egal wer an diesem Abend auf der Bühne steht - euch erwartet absolut authentische Stand Up Comedy nach amerikanischem Vorbild!Der Einlass wird bis 5 Minuten nach Showbeginn gewährt.--Location--Der \"Comedyflash - Club\" in der Metzer Str. 2 im Prenzlauer Berg ist zwei Fußminuten entfernt von der U2 Station “Senefelder Platz”. Die Bar bietet die perfekte Atmosphäre für einen gelungenen Comedyabend. Eine gemütliche Einrichtung, freundliches Personal und gute Getränke runden dieses besondere Comedyevent für dich ab.Comedyflash - Der Standup ClubMetzer Str. 2, 10405 Berlin",
-   "endDate": "2026-12-26T22:30+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/gqlLXG8iSYKiUDo8pXMy_tati-comedy-club-berliner-stand-up-nacht.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10405",
-     "streetAddress": "Metzer Straße 2"
-    },
-    "name": "Tati goes Underground"
-   },
-   "name": "Tati Comedy _ Die Stand Up Comedy Show",
-   "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": null,
-    "lowPrice": null,
-    "offerCount": 2,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Regulär",
-      "price": "18.00",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "early bird",
-      "price": "14.00",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
-   },
-   "startDate": "2026-12-26T21:00+0100"
   }
  },
  "https://rausgegangen.de/events/tati-comedy---die-stand-up-comedy-show-41/": {
@@ -1077,48 +832,6 @@
     "priceCurrency": "EUR"
    },
    "startDate": "2026-12-22T19:00+0100"
-  }
- },
- "https://rausgegangen.de/events/tosha-offscript-show-0/": {
-  "fetched": "2026-12-19T23:22:15+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Toshas Stimme pendelt zwischen Autotune und trockenem Flow. Bei ihrer ersten eigenen Show als Hauptact in Berlin kannst Du hören, wie sie das mit melodischem Trap verbindet 🎟️",
-   "endDate": "2027-04-29T06:00+0200",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/1ec8f2316de54f23aa9b105f4d70ba91_01_credit_keabartsch.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10999",
-     "streetAddress": "Skalitzer Str. 134"
-    },
-    "name": "Monarch"
-   },
-   "name": "tosha - OFFSCRIPT SHOW",
-   "offers": {
-    "@type": "Offer",
-    "price": "25.20",
-    "priceCurrency": "EUR",
-    "url": "https://vvk.link/4tgvt4g",
-    "validFrom": "2027-04-28T20:00+0200"
-   },
-   "organizer": {
-    "@type": "Organization",
-    "name": "eskapaden booking",
-    "url": "https://rausgegangen.de/organizations/page-for-team-eskapaden-booking-1/"
-   },
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "tosha"
-   },
-   "startDate": "2027-04-28T20:00+0200"
   }
  }
 }

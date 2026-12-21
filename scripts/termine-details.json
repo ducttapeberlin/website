@@ -1,81 +1,6 @@
 {
- "https://rausgegangen.de/events/bruchbude-bis-keiner-mehr-kann-tour-2027-2/": {
-  "fetched": "2026-12-21T10:20:13+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Bevor BRUCHBUDE eine Band waren, machten die Zwillinge Finn und Jonas als Duo Musik. Auf der Bühne hörst Du sie jetzt mit Gitarren, die ordentlich knistern ⚡",
-   "endDate": "2027-10-25T23:00+0200",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/a36d1c51f9934950b0483b34ccbc3e06_facebook-event-header-bruchbude-bis-keiner-mehr-kann-tour-2027-1.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10997",
-     "streetAddress": "Cuvrystr. 7"
-    },
-    "name": "Lido"
-   },
-   "name": "BRUCHBUDE • BIS KEINER MEHR KANN TOUR 2027",
-   "offers": {
-    "@type": "Offer",
-    "price": "35.10",
-    "priceCurrency": "EUR",
-    "url": "https://bruchbude.krasserstoff.com",
-    "validFrom": "2027-10-25T19:00+0200"
-   },
-   "organizer": {
-    "@type": "Organization",
-    "name": "LANDSTREICHER BOOKING",
-    "url": "https://rausgegangen.de/organizations/landstreicher-booking-ah-fk3y/"
-   },
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "BRUCHBUDE"
-   },
-   "startDate": "2027-10-25T19:00+0200"
-  }
- },
- "https://rausgegangen.de/events/das-blaue-licht-er-i-das-blaue-licht-sie-0/": {
-  "fetched": "2026-12-21T10:20:13+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Das blaue LichtDas Hexenberg Ensemble zeigt an einem einzigen Abend zweimal dasselbe Märchen: einmal aus der Perspektive eines Mannes, einmal aus der Perspektive einer Frau. Zwei Solo-Inszenierungen von je rund 30 Minuten, zwei radikal verschiedene Erzählweisen – und am Ende entscheidet das Publikum.Ein entlassener Soldat, ein magisches Licht, eine Königstochter, die Nacht für Nacht entführt wird. Das Märchen, das die Brüder Grimm als „Das blaue Licht“ und Hans Christian Andersen als „Das Feuerzeug“ erzählt haben, handelt von einem Mann, dem Unrecht geschieht – und der, kaum dass er Macht besitzt, selbst Unrecht tut. Ist er Opfer, Täter oder beides? Das Hexenberg Ensemble stellt diese Frage gleich zweimal. Der Prozess – mit Vlad Chiriac: In der ersten Fassung steht Vlad Chiriac allein auf der Bühne. Der Abend ist ein Flashback innerhalb eines Gerichtsverfahrens: Der Soldat sitzt in seiner Zelle, wird verhört, live sind die Stimmen der Zeug*innen zu hören. Schritt für Schritt setzt sich zusammen, was er getan hat. Das Stück formt kein Urteil vor – es legt die Taten offen.Das Publikum stimmt selbst ab: Wird der Soldat freigesprochen – oder landet er am Galgen?Die Nacht vor dem Urteil – mit Samia Chancrin: In der zweiten Fassung erzählt Samia Chancrin dieselbe Geschichte – als Schauspielerin, Sängerin und DJane. Sie spielt alle Figuren, allen voran den Soldaten, und erzeugt den Sound des Abends live: mit Loops, vertonten Passagen aus dem Originaltext des Märchens, eigenen Texten und Liedern. Es entsteht ein neues Format zwischen Konzert, Performance und Monolog.Ihre Fassung rückt in den Mittelpunkt, was in der Märchentradition oft unsichtbar bleibt: männlichen Übergriffe und die Verletzungen der Frauen. Sie fragt, was ein verletzter Mann mit seinem Schmerz tut, sobald er Macht hat. Gibt er ihn als Rache weiter – oder kann er ihn annehmen und die Kette durchbrechen?»Das blaue Licht« macht das Theater zum Gerichtssaal und die Zuschauer*innen zu Geschworenen – ein einmaliges Theatererlebnis über Schuld, Macht und Verantwortung.  -----Nur für Erwachsene – Zutritt ab 14 Jahren",
-   "endDate": "2027-01-16T05:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://rausgegangen.s3.amazonaws.com/uywgxanzfhiy.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10119",
-     "streetAddress": "Schönhauser Allee 176"
-    },
-    "name": "Pfefferberg Theater"
-   },
-   "name": "Das blaue Licht * ER  I Das blaue Licht * SIE",
-   "offers": {
-    "@type": "Offer",
-    "price": 0,
-    "priceCurrency": "EUR",
-    "url": "https://pfefferberg.billeto.net/basket/event/39/2038309121",
-    "validFrom": "2027-01-15T19:30+0100"
-   },
-   "startDate": "2027-01-15T19:30+0100"
-  }
- },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-0/": {
-  "fetched": "2026-12-21T10:20:13+01:00",
+  "fetched": "2026-12-21T20:15:23+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -113,7 +38,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-21T10:20:13+01:00",
+  "fetched": "2026-12-21T20:15:23+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -151,7 +76,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-21T10:20:13+01:00",
+  "fetched": "2026-12-21T20:15:23+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -189,7 +114,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-21T10:20:13+01:00",
+  "fetched": "2026-12-21T20:15:23+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -227,7 +152,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-21T10:20:13+01:00",
+  "fetched": "2026-12-21T20:15:23+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -265,7 +190,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-21T10:20:13+01:00",
+  "fetched": "2026-12-21T20:15:23+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -303,7 +228,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-21T10:20:13+01:00",
+  "fetched": "2026-12-21T20:15:23+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -341,7 +266,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-4/": {
-  "fetched": "2026-12-21T10:20:13+01:00",
+  "fetched": "2026-12-21T20:15:23+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -379,7 +304,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-5/": {
-  "fetched": "2026-12-21T10:20:13+01:00",
+  "fetched": "2026-12-21T20:15:23+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -417,7 +342,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/duct-tape-11/": {
-  "fetched": "2026-12-21T10:20:13+01:00",
+  "fetched": "2026-12-21T20:15:23+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -456,46 +381,8 @@
   "tickets": "duct-tape-11",
   "tickets_ok": false
  },
- "https://rausgegangen.de/events/esther-graf-wofur-es-sich-zu-leben-lohnt-tour-2027-10/": {
-  "fetched": "2026-12-21T10:20:13+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Pop und Rock stehen bei Esther Graf nicht auf getrennten Seiten. Auf ihrer Tour kannst Du Songs aus ihrem neuen Album „wofür es sich zu leben lohnt“ live hören 🎟️",
-   "endDate": "2027-11-25T22:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/911b4a4324ee4c80b76139481ef014fa_esther-graf_tour2027_ticket.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10245",
-     "streetAddress": "Revaler Straße 99"
-    },
-    "name": "Astra Kulturhaus"
-   },
-   "name": "Esther Graf | wofür es sich zu leben lohnt Tour 2027",
-   "offers": {
-    "@type": "Offer",
-    "price": 0,
-    "priceCurrency": "EUR",
-    "url": "https://www.prk-dreamhaus.com/talent/esther-graf",
-    "validFrom": "2027-11-25T19:00+0100"
-   },
-   "organizer": {
-    "@type": "Organization",
-    "name": "PRK Dreamhaus",
-    "url": "https://rausgegangen.de/organizations/prk-dreamhaus/"
-   },
-   "startDate": "2027-11-25T19:00+0100"
-  }
- },
  "https://rausgegangen.de/events/house-of-pride-hop-berlin-the-main-party-of-berlin-pride-0/": {
-  "fetched": "2026-12-21T10:20:13+01:00",
+  "fetched": "2026-12-21T20:15:23+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -584,16 +471,16 @@
   "tickets": "house-of-pride-hop-berlin-the-main-party-of-berlin-pride",
   "tickets_ok": true
  },
- "https://rausgegangen.de/events/love-at-first-slide-berlin-power-point-dating-by-rausgegange-15/": {
-  "fetched": "2026-12-21T10:20:13+01:00",
+ "https://rausgegangen.de/events/queer-speed-friending-berlin-by-rausgegangen-0/": {
+  "fetched": "2026-12-21T20:15:23+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Wir bringen mit LOVE AT FIRST SLIDE Dating auf die Bühne: Freund:innen stellen in kurzen Power Point Präsentationen ihre Lieblingssingle vor – charmant, humorvoll und ganz ohne Swipe. Nach den witzigen Pitches kannst du bei Speed-Dating und Barabend neue Begegnungen entdecken. 💘🎤💫",
-   "endDate": "2027-02-18T23:00+0100",
+   "description": "Die erste Frage ist oft die schwierigste. Beim queeren Speed Friending bekommst Du Gesprächsimpulse für kurze Runden mit anderen queeren Menschen und musst Dir den Einstieg nicht allein ausdenken 🌈",
+   "endDate": "2027-02-09T22:30+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/G4DW5S6EQHOrXfM562GP_lafsbannerappstraight-2-5.png"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/0a8e7e354a2946d6aea85e376d5bb39c_speedfriending-queer-edition-16x9-1.jpg"
    ],
    "location": {
     "@type": "Place",
@@ -606,155 +493,33 @@
     },
     "name": "Dufte Berlin"
    },
-   "name": "LOVE AT FIRST SLIDE Berlin | Power Point Dating by Rausgegangen 💖",
+   "name": "QUEER SPEED FRIENDING Berlin by Rausgegangen",
    "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": "19.50",
-    "lowPrice": "10.00",
-    "offerCount": 5,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Presenterticket",
-      "price": "10.00",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Publikum Ticket | Ich bin eine hetero Frau",
-      "price": "19.50",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Publikum Ticket | Ich bin ein hetero Mann",
-      "price": "19.50",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Publikum Ticket | Ich bin queer",
-      "price": "19.50",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Mitgegangen",
-      "price": "3.80",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
+    "@type": "Offer",
+    "availability": "https://schema.org/InStock",
+    "price": "19.90",
+    "priceCurrency": "EUR",
+    "url": "https://t.rausgegangen.de/tickets/queer-speed-friending-berlin-by-rausgegangen",
+    "validFrom": "2026-12-17T00:00+0100"
    },
    "organizer": [
     {
      "@type": "Organization",
-     "name": "LOVE AT FIRST SLIDE BERLIN by Rausgegangen",
-     "url": "https://rausgegangen.de/organizations/love-at-first-slide-berlin-by-rausgegangen/"
+     "name": "Rausgegangen Events",
+     "url": "https://rausgegangen.de/organizations/rausgegangen-events/"
     },
     {
      "@type": "Organization",
-     "name": "LOVE AT FIRST SLIDE by Rausgegangen",
-     "url": "https://rausgegangen.de/organizations/love-at-first-slide-by-rausgegangen/"
+     "name": "Speed Dating by Rausgegangen",
+     "url": "https://rausgegangen.de/organizations/speed-dating-by-rausgegangen/"
+    },
+    {
+     "@type": "Organization",
+     "name": "Speed Friending by Rausgegangen",
+     "url": "https://rausgegangen.de/organizations/speed-friending-by-rausgegangen/"
     }
    ],
-   "startDate": "2027-02-18T19:00+0100"
-  }
- },
- "https://rausgegangen.de/events/mon-laferte-femme-fatale-tour-berlin-0/": {
-  "fetched": "2026-12-21T10:20:13+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Mon Laferte hält Widersprüche ziemlich locker zusammen: Bolero, Blues und Alternative Rock stehen bei ihr einfach nebeneinander. Für Deutschland bleibt es bei einem einzigen Termin, also eher seltene Gelegenheit als Routine 🎟️",
-   "endDate": "2027-01-24T23:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/vtallFEmTN2k2yw8a3RC_rbk-laferte-fb-eventheader10-30.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10243",
-     "streetAddress": "Uber-Platz"
-    },
-    "name": "Uber Eats Music Hall"
-   },
-   "name": "MON LAFERTE // FEMME FATALE TOUR // BERLIN",
-   "offers": {
-    "@type": "Offer",
-    "price": "60.00",
-    "priceCurrency": "EUR",
-    "url": "https://www.reservix.de/tickets-mon-laferte/bedd06484-a5ae-48c6-aceb-45c84144ef7d",
-    "validFrom": "2027-01-24T20:00+0100"
-   },
-   "organizer": {
-    "@type": "Organization",
-    "name": "RBK Fusion",
-    "url": "https://rausgegangen.de/organizations/rbk-fusion/"
-   },
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "Mon Laferte"
-   },
-   "startDate": "2027-01-24T20:00+0100"
-  }
- },
- "https://rausgegangen.de/events/tati-comedy---die-stand-up-comedy-show-128/": {
-  "fetched": "2026-12-21T10:20:13+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "LIVE Stand Up Comedy in der schönsten Ecke Berlins - dem Prenzlauer Berg.Wir präsentieren euch einen Mix aus erfahrenen Profi-Comedians und den heißesten Newcomern der Berliner Comedy-Szene.Das Ticket muss nicht ausgedruckt werden.Egal wer an diesem Abend auf der Bühne steht - euch erwartet absolut authentische Stand Up Comedy nach amerikanischem Vorbild!Der Einlass wird bis 5 Minuten nach Showbeginn gewährt.--Location--Der \"Comedyflash - Club\" in der Metzer Str. 2 im Prenzlauer Berg ist zwei Fußminuten entfernt von der U2 Station “Senefelder Platz”. Die Bar bietet die perfekte Atmosphäre für einen gelungenen Comedyabend. Eine gemütliche Einrichtung, freundliches Personal und gute Getränke runden dieses besondere Comedyevent für dich ab.Comedyflash - Der Standup ClubMetzer Str. 2, 10405 Berlin",
-   "endDate": "2026-12-26T22:30+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/gqlLXG8iSYKiUDo8pXMy_tati-comedy-club-berliner-stand-up-nacht.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10405",
-     "streetAddress": "Metzer Straße 2"
-    },
-    "name": "Tati goes Underground"
-   },
-   "name": "Tati Comedy _ Die Stand Up Comedy Show",
-   "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": null,
-    "lowPrice": null,
-    "offerCount": 2,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Regulär",
-      "price": "18.00",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "early bird",
-      "price": "14.00",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
-   },
-   "startDate": "2026-12-26T21:00+0100"
+   "startDate": "2027-02-09T19:30+0100"
   }
  }
 }

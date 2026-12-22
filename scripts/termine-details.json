@@ -1,14 +1,14 @@
 {
- "https://rausgegangen.de/events/das-blaue-licht-er-i-das-blaue-licht-sie-0/": {
-  "fetched": "2026-12-22T18:00:17+01:00",
+ "https://rausgegangen.de/events/bruchbude-bis-keiner-mehr-kann-tour-2027-2/": {
+  "fetched": "2026-12-22T23:13:02+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Das blaue LichtDas Hexenberg Ensemble zeigt an einem einzigen Abend zweimal dasselbe Märchen: einmal aus der Perspektive eines Mannes, einmal aus der Perspektive einer Frau. Zwei Solo-Inszenierungen von je rund 30 Minuten, zwei radikal verschiedene Erzählweisen – und am Ende entscheidet das Publikum.Ein entlassener Soldat, ein magisches Licht, eine Königstochter, die Nacht für Nacht entführt wird. Das Märchen, das die Brüder Grimm als „Das blaue Licht“ und Hans Christian Andersen als „Das Feuerzeug“ erzählt haben, handelt von einem Mann, dem Unrecht geschieht – und der, kaum dass er Macht besitzt, selbst Unrecht tut. Ist er Opfer, Täter oder beides? Das Hexenberg Ensemble stellt diese Frage gleich zweimal. Der Prozess – mit Vlad Chiriac: In der ersten Fassung steht Vlad Chiriac allein auf der Bühne. Der Abend ist ein Flashback innerhalb eines Gerichtsverfahrens: Der Soldat sitzt in seiner Zelle, wird verhört, live sind die Stimmen der Zeug*innen zu hören. Schritt für Schritt setzt sich zusammen, was er getan hat. Das Stück formt kein Urteil vor – es legt die Taten offen.Das Publikum stimmt selbst ab: Wird der Soldat freigesprochen – oder landet er am Galgen?Die Nacht vor dem Urteil – mit Samia Chancrin: In der zweiten Fassung erzählt Samia Chancrin dieselbe Geschichte – als Schauspielerin, Sängerin und DJane. Sie spielt alle Figuren, allen voran den Soldaten, und erzeugt den Sound des Abends live: mit Loops, vertonten Passagen aus dem Originaltext des Märchens, eigenen Texten und Liedern. Es entsteht ein neues Format zwischen Konzert, Performance und Monolog.Ihre Fassung rückt in den Mittelpunkt, was in der Märchentradition oft unsichtbar bleibt: männlichen Übergriffe und die Verletzungen der Frauen. Sie fragt, was ein verletzter Mann mit seinem Schmerz tut, sobald er Macht hat. Gibt er ihn als Rache weiter – oder kann er ihn annehmen und die Kette durchbrechen?»Das blaue Licht« macht das Theater zum Gerichtssaal und die Zuschauer*innen zu Geschworenen – ein einmaliges Theatererlebnis über Schuld, Macht und Verantwortung.  -----Nur für Erwachsene – Zutritt ab 14 Jahren",
-   "endDate": "2027-01-16T05:00+0100",
+   "description": "Bevor BRUCHBUDE eine Band waren, machten die Zwillinge Finn und Jonas als Duo Musik. Auf der Bühne hörst Du sie jetzt mit Gitarren, die ordentlich knistern ⚡",
+   "endDate": "2027-10-25T23:00+0200",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://rausgegangen.s3.amazonaws.com/uywgxanzfhiy.jpg"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/a36d1c51f9934950b0483b34ccbc3e06_facebook-event-header-bruchbude-bis-keiner-mehr-kann-tour-2027-1.jpg"
    ],
    "location": {
     "@type": "Place",
@@ -16,20 +16,29 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10119",
-     "streetAddress": "Schönhauser Allee 176"
+     "postalCode": "10997",
+     "streetAddress": "Cuvrystr. 7"
     },
-    "name": "Pfefferberg Theater"
+    "name": "Lido"
    },
-   "name": "Das blaue Licht * ER  I Das blaue Licht * SIE",
+   "name": "BRUCHBUDE • BIS KEINER MEHR KANN TOUR 2027",
    "offers": {
     "@type": "Offer",
-    "price": 0,
+    "price": "35.10",
     "priceCurrency": "EUR",
-    "url": "https://pfefferberg.billeto.net/basket/event/39/2038309121",
-    "validFrom": "2027-01-15T19:30+0100"
+    "url": "https://bruchbude.krasserstoff.com",
+    "validFrom": "2027-10-25T19:00+0200"
    },
-   "startDate": "2027-01-15T19:30+0100"
+   "organizer": {
+    "@type": "Organization",
+    "name": "LANDSTREICHER BOOKING",
+    "url": "https://rausgegangen.de/organizations/landstreicher-booking-ah-fk3y/"
+   },
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "BRUCHBUDE"
+   },
+   "startDate": "2027-10-25T19:00+0200"
   }
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-0/": {
@@ -414,16 +423,16 @@
   "tickets": "duct-tape-11",
   "tickets_ok": false
  },
- "https://rausgegangen.de/events/food-footage-notes-on-remembering-0/": {
-  "fetched": "2026-12-22T18:00:17+01:00",
+ "https://rausgegangen.de/events/esther-graf-wofur-es-sich-zu-leben-lohnt-tour-2027-10/": {
+  "fetched": "2026-12-22T23:13:02+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Was bleibt von einem Leben unter politischer Verfolgung? In A Memory in Khaki erzählen fünf Menschen von ihren Erinnerungen nach der syrischen Revolution. Du kannst den Film kostenlos sehen 👀",
-   "endDate": "2027-01-28T05:00+0100",
+   "description": "Pop und Rock stehen bei Esther Graf nicht auf getrennten Seiten. Auf ihrer Tour kannst Du Songs aus ihrem neuen Album „wofür es sich zu leben lohnt“ live hören 🎟️",
+   "endDate": "2027-11-25T22:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/7686bd4f4b364ec68af8a5cf30c0e866_ff_notes-on-remembering_banner.jpg"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/911b4a4324ee4c80b76139481ef014fa_esther-graf_tour2027_ticket.jpg"
    ],
    "location": {
     "@type": "Place",
@@ -431,116 +440,25 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10551",
-     "streetAddress": "Siemensstraße 27"
+     "postalCode": "10245",
+     "streetAddress": "Revaler Straße 99"
     },
-    "name": "ZK/U - Zentrum für Kunst und Urbanistik"
+    "name": "Astra Kulturhaus"
    },
-   "name": "FOOD & FOOTAGE: Notes on Remembering",
+   "name": "Esther Graf | wofür es sich zu leben lohnt Tour 2027",
    "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": "15.00",
-    "lowPrice": "0.00",
-    "offerCount": 2,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "FOOD & FOOTAGE (Film inkl. Menü)",
-      "price": "15.00",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "FOOTAGE (nur Film)",
-      "price": "0.00",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
+    "@type": "Offer",
+    "price": 0,
+    "priceCurrency": "EUR",
+    "url": "https://www.prk-dreamhaus.com/talent/esther-graf",
+    "validFrom": "2027-11-25T19:00+0100"
    },
-   "startDate": "2027-01-27T18:30+0100"
-  }
- },
- "https://rausgegangen.de/events/geheimkonzert-berlin-25-by-rausgegangen-0/": {
-  "fetched": "2026-12-22T18:00:17+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Na Hallo! Es ist wieder so weit: Ein Abend voller Überraschung - denn wer auf der Bühne steht, bleibt bis zum ersten Ton geheim. Wir hatten schon Blond, Berq, Ennio, Futurebae, Jassin, Anais, Katha Pauer & viele mehr zu Gast – und das schon bevor sie die großen Bühnen der Nation gestürmt haben. Also entdecke die Stars von morgen bei unseren Geheimkonzerten. 🪩",
-   "endDate": "2027-02-12T22:15+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/fa5397f4d47c4712bb1c0e6db81ca744_geheimkonzert-kv-hiphop-und-rap-edition-oval.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin"
-    },
-    "name": "Secret location"
+   "organizer": {
+    "@type": "Organization",
+    "name": "PRK Dreamhaus",
+    "url": "https://rausgegangen.de/organizations/prk-dreamhaus/"
    },
-   "name": "Geheimkonzert Berlin | Rap & HipHop Edition",
-   "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": "27.90",
-    "lowPrice": "19.43",
-    "offerCount": 5,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "EARLY BIRD",
-      "price": "21.90",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "REGULAR",
-      "price": "25.90",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "4er FRIENDS BUNDLE",
-      "price": "19.43",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "LAST MINUTE",
-      "price": "27.90",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Mitgegangen",
-      "price": "3.80",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
-   },
-   "organizer": [
-    {
-     "@type": "Organization",
-     "name": "Rausgegangen Geheimkonzerte",
-     "url": "https://rausgegangen.de/organizations/rausgegangen-geheimkonzerte/"
-    },
-    {
-     "@type": "Organization",
-     "name": "Rausgegangen Geheimkonzerte Berlin",
-     "url": "https://rausgegangen.de/organizations/rausgegangen-geheimkonzerte-3/"
-    }
-   ],
-   "startDate": "2027-02-12T20:00+0100"
+   "startDate": "2027-11-25T19:00+0100"
   }
  },
  "https://rausgegangen.de/events/house-of-pride-hop-berlin-the-main-party-of-berlin-pride-0/": {
@@ -633,16 +551,16 @@
   "tickets": "house-of-pride-hop-berlin-the-main-party-of-berlin-pride",
   "tickets_ok": true
  },
- "https://rausgegangen.de/events/meo-wulf-therapie-1/": {
-  "fetched": "2026-12-22T18:00:17+01:00",
+ "https://rausgegangen.de/events/rebel-yell-last-xmas-edition-0/": {
+  "fetched": "2026-12-22T23:13:02+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Stargäst*innen: Stargäst*innen:10.01.27 Aminata Belli02.04.27 Alex Mariah Peter14.07.27 Daniel ZillmannA-Prominente müssen zur Therapie. Das ist doch klar. Zum Glück gibt es Dr. Chris Darling ‒ eine Koryphäe auf ihrem Gebiet.Einmal pro Quartal lädt Dr. Darling einen Stargast in ihre Sprechstunde. Bevor den Promis aber Tabletten verschrieben werden, ist eine gründliche Anamnese notwendig.Das Erstgespräch. Und Sie dürfen dabei zuschauen!Die Vorbereitungen auf eine Therapiesitzung sind sehr aufschlussreich, bleiben jedoch vertraulich und sind nicht für die Öffentlichkeit bestimmt.  Nur so viel: Man muss viel schlucken – und zur richtigen Zeit die richtigen Fragen stellen: Was ist geschehen? Wann war das? Und warum tut das Herz manchmal so doll weh? Eine professionelle Diagnose verlangt viel Geschick. Und wenn es gut läuft, eine Menge Zupftücher.»Therapie« war bist jetzt mit den Stargäst:innen: Désirée Nick, Katja Riemann, Jochen Schropp und addeN.",
-   "endDate": "2027-01-11T05:00+0100",
+   "description": "Mainfloor: Hey my Commander (New Wave, Synthie Pop, NDW, Xmas Diamonds & Pearls)Zum Fest gönnen wir uns eine schöne Extra-Portion 80s Spirit!DJ \"Hey, my Commander\" legt uns noch einmal einen tanzbaren Wohlfühl - Teppich, gewebt aus Hits & Hymnne unseres Lieblingsjahzehnts, ergänzt um die eine oder andere Festtags- Schmonzette. Gönnt euch ein bisschen betreute rhythmische Tanzgymnastik, um die selige Trägheit der Weihnachtszeit aus den Knochen zu vertreiben! Ab 21Uhr geht s los!",
+   "endDate": "2026-12-27T05:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/dQ1A0YarRoWP6t5eACOw_meo-wulf-therapie-foto-maya-tuulia-frank-bb.jpg"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/5c8b0b0252c84679876eaa5b47f6687c_rebel-xmas.jpg"
    ],
    "location": {
     "@type": "Place",
@@ -650,228 +568,20 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10961",
-     "streetAddress": "Mehringdamm 34"
+     "postalCode": "10435",
+     "streetAddress": "Schönhauser Allee 36"
     },
-    "name": "BKA Theater"
+    "name": "frannz club berlin"
    },
-   "name": "Meo Wulf: Therapie",
+   "name": "Rebel Yell -🎄 (Last) XMas Edition! 🎄",
    "offers": {
     "@type": "Offer",
-    "price": "24.00",
+    "price": "10.00",
     "priceCurrency": "EUR",
-    "url": "https://bka-theater-webshop.comfortticket.de/de/produktion/0d60aa6d-479d-4320-8251-af131be95f9c/528",
-    "validFrom": "2027-01-10T19:00+0100"
+    "url": "https://shop.copilot.events/frannz/events/bc71a9cb-248c-4cde-a945-077b33912d30",
+    "validFrom": "2026-12-26T21:00+0100"
    },
-   "startDate": "2027-01-10T19:00+0100"
-  }
- },
- "https://rausgegangen.de/events/movie2menu-presents-das-wandelnde-schloss-1/": {
-  "fetched": "2026-12-22T18:00:17+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Den Filmfiguren beim Essen zuschauen und selbst Hunger bekommen? Das muss nicht sein. Bei Movie2Menu bekommst Du zu Das wandelnde Schloss die Gerichte und Getränke passend zu den Szenen serviert 🍿",
-   "endDate": "2027-03-20T05:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/7eb0a45c0cfb4dcb88e5a1607f3f9e76_das-wandelnde-schloss_titelbild.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10781",
-     "streetAddress": "Goltzstraße 32"
-    },
-    "name": "studio32"
-   },
-   "name": "Movie2Menu presents: Das wandelnde Schloss",
-   "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": null,
-    "lowPrice": null,
-    "offerCount": 5,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Plant Based mit Alkohol",
-      "price": "129.98",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Plant Based ohne Alkohol",
-      "price": "129.98",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Klassisch mit Alkohol",
-      "price": "129.98",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Klassisch ohne Alkohol",
-      "price": "129.98",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Getränkepauschale",
-      "price": "28.56",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
-   },
-   "organizer": [
-    {
-     "@type": "Organization",
-     "name": "Movie2Menu",
-     "url": "https://rausgegangen.de/organizations/movie2menu/"
-    },
-    {
-     "@type": "Organization",
-     "name": "Team - Movie2Menu GmbH",
-     "url": "https://rausgegangen.de/organizations/p-team-movie2menu-gmbh/"
-    }
-   ],
-   "startDate": "2027-03-19T18:30+0100"
-  }
- },
- "https://rausgegangen.de/events/movie2menu-presents-kevin-allein-zu-haus-21/": {
-  "fetched": "2026-12-22T18:00:17+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Zwischen Kindheitserinnerung und Menüfolge läuft Kevin wieder durchs Haus, und die Teller kommen passend zur Szene an Deinen Platz. Kein normaler Kinoabend, eher ein Weihnachtsfilm mit Gängen und feuchter Banditenenergie 🍿",
-   "endDate": "2026-12-29T05:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/PLKz2h38RG6t1kk16zU0_titelbildneueslogo.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "12043",
-     "streetAddress": "Ganghoferstraße 10"
-    },
-    "name": "Cherry on Top"
-   },
-   "name": "Movie2Menu presents: Kevin - Allein zu Haus",
-   "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": null,
-    "lowPrice": null,
-    "offerCount": 4,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Plant Based + Mit Alkohol",
-      "price": "158.54",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Plant Based + Ohne Alkohol",
-      "price": "158.54",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Mit Alkohol",
-      "price": "158.54",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Ohne Alkohol",
-      "price": "158.54",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
-   },
-   "organizer": [
-    {
-     "@type": "Organization",
-     "name": "Movie2Menu",
-     "url": "https://rausgegangen.de/organizations/movie2menu/"
-    },
-    {
-     "@type": "Organization",
-     "name": "Team - Leif Lüdtke & Paul Rost GbR",
-     "url": "https://rausgegangen.de/organizations/p-team-leif-ludtke-paul-rost-gbr/"
-    }
-   ],
-   "startDate": "2026-12-28T18:30+0100"
-  }
- },
- "https://rausgegangen.de/events/queer-speed-friending-berlin-by-rausgegangen-0/": {
-  "fetched": "2026-12-22T18:00:17+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Die erste Frage ist oft die schwierigste. Beim queeren Speed Friending bekommst Du Gesprächsimpulse für kurze Runden mit anderen queeren Menschen und musst Dir den Einstieg nicht allein ausdenken 🌈",
-   "endDate": "2027-02-09T22:30+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/0a8e7e354a2946d6aea85e376d5bb39c_speedfriending-queer-edition-16x9-1.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10625",
-     "streetAddress": "Kantstraße 127"
-    },
-    "name": "Dufte Berlin"
-   },
-   "name": "QUEER SPEED FRIENDING Berlin by Rausgegangen",
-   "offers": {
-    "@type": "Offer",
-    "availability": "https://schema.org/InStock",
-    "price": "19.90",
-    "priceCurrency": "EUR",
-    "url": "https://t.rausgegangen.de/tickets/queer-speed-friending-berlin-by-rausgegangen",
-    "validFrom": "2026-12-17T00:00+0100"
-   },
-   "organizer": [
-    {
-     "@type": "Organization",
-     "name": "Rausgegangen Events",
-     "url": "https://rausgegangen.de/organizations/rausgegangen-events/"
-    },
-    {
-     "@type": "Organization",
-     "name": "Speed Dating by Rausgegangen",
-     "url": "https://rausgegangen.de/organizations/speed-dating-by-rausgegangen/"
-    },
-    {
-     "@type": "Organization",
-     "name": "Speed Friending by Rausgegangen",
-     "url": "https://rausgegangen.de/organizations/speed-friending-by-rausgegangen/"
-    }
-   ],
-   "startDate": "2027-02-09T19:30+0100"
+   "startDate": "2026-12-26T21:00+0100"
   }
  },
  "https://rausgegangen.de/events/tati-comedy---die-stand-up-comedy-show-42/": {
@@ -921,55 +631,6 @@
     "priceCurrency": "EUR"
    },
    "startDate": "2026-12-26T19:00+0100"
-  }
- },
- "https://rausgegangen.de/events/tati-comedy-tryout-stand-up-comedy-20/": {
-  "fetched": "2026-12-22T18:00:17+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Stand-Up Comedy Tryout / Open MicNeue Talente. Neue Jokes. Neue Energie – live & unfiltriert!TRYOUT ist die Bühne, auf der Comedy entsteht. Newcomer, Fortgeschrittene und spontane Mutige testen hier ihre brandneuen Jokes live vor Publikum. Nichts ist geplant, nichts ist perfekt – und genau das macht diesen Abend so einzigartig.Erlebe einen Abend voller Überraschungen, spontaner Momente und echter Stand-up-Comedy, bei der du manchmal der erste Mensch bist, der einen neuen Gag überhaupt zu hören bekommt.Was dich erwartet:Frische Comedy-Sets & brandneues MaterialAuthentische „Work in Progress“-AtmosphäreMutige Newcomer & überraschende ProfisHumor, der spontan entstehtEnergiegeladenes, ehrliches PublikumFür wen ist TRYOUT?Für alle, die Comedy lieben: Publikum, das über rohe, echte Comedy lachen möchte – und Performer, die mutig sind, Neues auszuprobieren.--Location--Welcome to Tati Goes Underground — Berlin’s intimate, alternative comedy club. Known for its cozy, candle-lit atmosphere and bohemian vibes, Tati is the kind of place where comedians and audiences come together like old friends... with strong opinions and stronger drinks.Metzer Str. 2 in Prenzlauer Berg is a two-minute walk from the U2 \"Senefelder Platz\" station. The bar offers the perfect atmosphere for a successful comedy evening. A cozy interior, friendly staff, and good drinks round out this special comedy event for you.",
-   "endDate": "2026-12-22T20:30+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/IUObRZ5jQgW7YMCD4a6c_tati-comedy-club-berliner-stand-up-nacht.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10405",
-     "streetAddress": "Metzer Straße 2"
-    },
-    "name": "Tati goes Underground"
-   },
-   "name": "Tati Comedy - Open Mic",
-   "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": null,
-    "lowPrice": null,
-    "offerCount": 2,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Regulär",
-      "price": "15.00",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "earlybird",
-      "price": "12.00",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
-   },
-   "startDate": "2026-12-22T19:00+0100"
   }
  }
 }

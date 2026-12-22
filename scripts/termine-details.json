@@ -1,6 +1,39 @@
 {
+ "https://rausgegangen.de/events/das-blaue-licht-er-i-das-blaue-licht-sie-0/": {
+  "fetched": "2026-12-22T02:39:30+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Das blaue LichtDas Hexenberg Ensemble zeigt an einem einzigen Abend zweimal dasselbe Märchen: einmal aus der Perspektive eines Mannes, einmal aus der Perspektive einer Frau. Zwei Solo-Inszenierungen von je rund 30 Minuten, zwei radikal verschiedene Erzählweisen – und am Ende entscheidet das Publikum.Ein entlassener Soldat, ein magisches Licht, eine Königstochter, die Nacht für Nacht entführt wird. Das Märchen, das die Brüder Grimm als „Das blaue Licht“ und Hans Christian Andersen als „Das Feuerzeug“ erzählt haben, handelt von einem Mann, dem Unrecht geschieht – und der, kaum dass er Macht besitzt, selbst Unrecht tut. Ist er Opfer, Täter oder beides? Das Hexenberg Ensemble stellt diese Frage gleich zweimal. Der Prozess – mit Vlad Chiriac: In der ersten Fassung steht Vlad Chiriac allein auf der Bühne. Der Abend ist ein Flashback innerhalb eines Gerichtsverfahrens: Der Soldat sitzt in seiner Zelle, wird verhört, live sind die Stimmen der Zeug*innen zu hören. Schritt für Schritt setzt sich zusammen, was er getan hat. Das Stück formt kein Urteil vor – es legt die Taten offen.Das Publikum stimmt selbst ab: Wird der Soldat freigesprochen – oder landet er am Galgen?Die Nacht vor dem Urteil – mit Samia Chancrin: In der zweiten Fassung erzählt Samia Chancrin dieselbe Geschichte – als Schauspielerin, Sängerin und DJane. Sie spielt alle Figuren, allen voran den Soldaten, und erzeugt den Sound des Abends live: mit Loops, vertonten Passagen aus dem Originaltext des Märchens, eigenen Texten und Liedern. Es entsteht ein neues Format zwischen Konzert, Performance und Monolog.Ihre Fassung rückt in den Mittelpunkt, was in der Märchentradition oft unsichtbar bleibt: männlichen Übergriffe und die Verletzungen der Frauen. Sie fragt, was ein verletzter Mann mit seinem Schmerz tut, sobald er Macht hat. Gibt er ihn als Rache weiter – oder kann er ihn annehmen und die Kette durchbrechen?»Das blaue Licht« macht das Theater zum Gerichtssaal und die Zuschauer*innen zu Geschworenen – ein einmaliges Theatererlebnis über Schuld, Macht und Verantwortung.  -----Nur für Erwachsene – Zutritt ab 14 Jahren",
+   "endDate": "2027-01-16T05:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://rausgegangen.s3.amazonaws.com/uywgxanzfhiy.jpg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10119",
+     "streetAddress": "Schönhauser Allee 176"
+    },
+    "name": "Pfefferberg Theater"
+   },
+   "name": "Das blaue Licht * ER  I Das blaue Licht * SIE",
+   "offers": {
+    "@type": "Offer",
+    "price": 0,
+    "priceCurrency": "EUR",
+    "url": "https://pfefferberg.billeto.net/basket/event/39/2038309121",
+    "validFrom": "2027-01-15T19:30+0100"
+   },
+   "startDate": "2027-01-15T19:30+0100"
+  }
+ },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-0/": {
-  "fetched": "2026-12-21T20:15:23+01:00",
+  "fetched": "2026-12-22T02:39:30+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -38,7 +71,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-21T20:15:23+01:00",
+  "fetched": "2026-12-22T02:39:30+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -76,7 +109,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-21T20:15:23+01:00",
+  "fetched": "2026-12-22T02:39:30+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -114,7 +147,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-21T20:15:23+01:00",
+  "fetched": "2026-12-22T02:39:30+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -152,7 +185,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-21T20:15:23+01:00",
+  "fetched": "2026-12-22T02:39:30+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -190,7 +223,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-21T20:15:23+01:00",
+  "fetched": "2026-12-22T02:39:30+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -228,7 +261,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-21T20:15:23+01:00",
+  "fetched": "2026-12-22T02:39:30+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -266,7 +299,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-4/": {
-  "fetched": "2026-12-21T20:15:23+01:00",
+  "fetched": "2026-12-22T02:39:30+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -304,7 +337,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-5/": {
-  "fetched": "2026-12-21T20:15:23+01:00",
+  "fetched": "2026-12-22T02:39:30+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -342,7 +375,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/duct-tape-11/": {
-  "fetched": "2026-12-21T20:15:23+01:00",
+  "fetched": "2026-12-22T02:39:30+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -382,7 +415,7 @@
   "tickets_ok": false
  },
  "https://rausgegangen.de/events/house-of-pride-hop-berlin-the-main-party-of-berlin-pride-0/": {
-  "fetched": "2026-12-21T20:15:23+01:00",
+  "fetched": "2026-12-22T02:39:30+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -471,16 +504,16 @@
   "tickets": "house-of-pride-hop-berlin-the-main-party-of-berlin-pride",
   "tickets_ok": true
  },
- "https://rausgegangen.de/events/queer-speed-friending-berlin-by-rausgegangen-0/": {
-  "fetched": "2026-12-21T20:15:23+01:00",
+ "https://rausgegangen.de/events/meo-wulf-therapie-1/": {
+  "fetched": "2026-12-22T02:39:30+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Die erste Frage ist oft die schwierigste. Beim queeren Speed Friending bekommst Du Gesprächsimpulse für kurze Runden mit anderen queeren Menschen und musst Dir den Einstieg nicht allein ausdenken 🌈",
-   "endDate": "2027-02-09T22:30+0100",
+   "description": "Stargäst*innen: Stargäst*innen:10.01.27 Aminata Belli02.04.27 Alex Mariah Peter14.07.27 Daniel ZillmannA-Prominente müssen zur Therapie. Das ist doch klar. Zum Glück gibt es Dr. Chris Darling ‒ eine Koryphäe auf ihrem Gebiet.Einmal pro Quartal lädt Dr. Darling einen Stargast in ihre Sprechstunde. Bevor den Promis aber Tabletten verschrieben werden, ist eine gründliche Anamnese notwendig.Das Erstgespräch. Und Sie dürfen dabei zuschauen!Die Vorbereitungen auf eine Therapiesitzung sind sehr aufschlussreich, bleiben jedoch vertraulich und sind nicht für die Öffentlichkeit bestimmt.  Nur so viel: Man muss viel schlucken – und zur richtigen Zeit die richtigen Fragen stellen: Was ist geschehen? Wann war das? Und warum tut das Herz manchmal so doll weh? Eine professionelle Diagnose verlangt viel Geschick. Und wenn es gut läuft, eine Menge Zupftücher.»Therapie« war bist jetzt mit den Stargäst:innen: Désirée Nick, Katja Riemann, Jochen Schropp und addeN.",
+   "endDate": "2027-01-11T05:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/0a8e7e354a2946d6aea85e376d5bb39c_speedfriending-queer-edition-16x9-1.jpg"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/dQ1A0YarRoWP6t5eACOw_meo-wulf-therapie-foto-maya-tuulia-frank-bb.jpg"
    ],
    "location": {
     "@type": "Place",
@@ -488,38 +521,259 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10625",
-     "streetAddress": "Kantstraße 127"
+     "postalCode": "10961",
+     "streetAddress": "Mehringdamm 34"
     },
-    "name": "Dufte Berlin"
+    "name": "BKA Theater"
    },
-   "name": "QUEER SPEED FRIENDING Berlin by Rausgegangen",
+   "name": "Meo Wulf: Therapie",
    "offers": {
     "@type": "Offer",
-    "availability": "https://schema.org/InStock",
-    "price": "19.90",
+    "price": "24.00",
     "priceCurrency": "EUR",
-    "url": "https://t.rausgegangen.de/tickets/queer-speed-friending-berlin-by-rausgegangen",
-    "validFrom": "2026-12-17T00:00+0100"
+    "url": "https://bka-theater-webshop.comfortticket.de/de/produktion/0d60aa6d-479d-4320-8251-af131be95f9c/528",
+    "validFrom": "2027-01-10T19:00+0100"
+   },
+   "startDate": "2027-01-10T19:00+0100"
+  }
+ },
+ "https://rausgegangen.de/events/movie2menu-presents-das-wandelnde-schloss-1/": {
+  "fetched": "2026-12-22T02:39:30+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Den Filmfiguren beim Essen zuschauen und selbst Hunger bekommen? Das muss nicht sein. Bei Movie2Menu bekommst Du zu Das wandelnde Schloss die Gerichte und Getränke passend zu den Szenen serviert 🍿",
+   "endDate": "2027-03-20T05:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/7eb0a45c0cfb4dcb88e5a1607f3f9e76_das-wandelnde-schloss_titelbild.png"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10781",
+     "streetAddress": "Goltzstraße 32"
+    },
+    "name": "studio32"
+   },
+   "name": "Movie2Menu presents: Das wandelnde Schloss",
+   "offers": {
+    "@type": "AggregateOffer",
+    "highPrice": null,
+    "lowPrice": null,
+    "offerCount": 5,
+    "offers": [
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Plant Based mit Alkohol",
+      "price": "129.98",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Plant Based ohne Alkohol",
+      "price": "129.98",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Klassisch mit Alkohol",
+      "price": "129.98",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Klassisch ohne Alkohol",
+      "price": "129.98",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Getränkepauschale",
+      "price": "28.56",
+      "priceCurrency": "EUR"
+     }
+    ],
+    "priceCurrency": "EUR"
    },
    "organizer": [
     {
      "@type": "Organization",
-     "name": "Rausgegangen Events",
-     "url": "https://rausgegangen.de/organizations/rausgegangen-events/"
+     "name": "Movie2Menu",
+     "url": "https://rausgegangen.de/organizations/movie2menu/"
     },
     {
      "@type": "Organization",
-     "name": "Speed Dating by Rausgegangen",
-     "url": "https://rausgegangen.de/organizations/speed-dating-by-rausgegangen/"
-    },
-    {
-     "@type": "Organization",
-     "name": "Speed Friending by Rausgegangen",
-     "url": "https://rausgegangen.de/organizations/speed-friending-by-rausgegangen/"
+     "name": "Team - Movie2Menu GmbH",
+     "url": "https://rausgegangen.de/organizations/p-team-movie2menu-gmbh/"
     }
    ],
-   "startDate": "2027-02-09T19:30+0100"
+   "startDate": "2027-03-19T18:30+0100"
+  }
+ },
+ "https://rausgegangen.de/events/movie2menu-x-caramia-presents-goodfellas-2/": {
+  "fetched": "2026-12-22T02:39:30+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Was auf dem Teller liegt, richtet sich nach dem Film. Bei Goodfellas bekommst Du ein eigens zusammengestelltes Mehrgangmenü, dessen Gänge passend zu ausgewählten Szenen serviert werden 🍿",
+   "endDate": "2027-01-18T05:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/8093783e8dfc4825bcdc8fbb81f9262b_goodfellas.png"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10781",
+     "streetAddress": "Goltzstraße 32"
+    },
+    "name": "studio32"
+   },
+   "name": "Movie2Menu presents: Goodfellas - Special Edition",
+   "offers": {
+    "@type": "AggregateOffer",
+    "highPrice": null,
+    "lowPrice": null,
+    "offerCount": 5,
+    "offers": [
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Plant Based mit Alkohol",
+      "price": "129.98",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Plant Based ohne Alkohol",
+      "price": "129.98",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Klassisch mit Alkohol",
+      "price": "129.98",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Klassisch ohne Alkohol",
+      "price": "129.98",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Getränkepauschale",
+      "price": "28.56",
+      "priceCurrency": "EUR"
+     }
+    ],
+    "priceCurrency": "EUR"
+   },
+   "organizer": [
+    {
+     "@type": "Organization",
+     "name": "Movie2Menu",
+     "url": "https://rausgegangen.de/organizations/movie2menu/"
+    },
+    {
+     "@type": "Organization",
+     "name": "Team - Movie2Menu GmbH",
+     "url": "https://rausgegangen.de/organizations/p-team-movie2menu-gmbh/"
+    }
+   ],
+   "startDate": "2027-01-17T18:30+0100"
+  }
+ },
+ "https://rausgegangen.de/events/remote-bondage-10/": {
+  "fetched": "2026-12-22T02:39:30+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Bei REMOTE BONDAGE teilen sich drei Sängerinnen die Bühne, begleitet von Bass und Schlagzeug. Die queerfeministische Formation kannst Du bei ihrem Konzert live erleben 🌈",
+   "endDate": "2027-11-19T06:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://rausgegangen.s3.amazonaws.com/ci2eli4qemcs.jpeg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10999",
+     "streetAddress": "Oranienstraße 190"
+    },
+    "name": "SO36 Sub Opus 36 e.V."
+   },
+   "name": "REMOTE BONDAGE",
+   "offers": {
+    "@type": "Offer",
+    "price": "32.50",
+    "priceCurrency": "EUR",
+    "url": "https://www.so36.com/produkte/103800-tickets-remote-bondage-so36-berlin-am-18-11-2027?utm_source=tt_rausgegangen_sync",
+    "validFrom": "2027-11-18T20:00+0100"
+   },
+   "startDate": "2027-11-18T20:00+0100"
+  }
+ },
+ "https://rausgegangen.de/events/sex-mask-5/": {
+  "fetched": "2026-12-22T02:39:30+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Elektronik trifft auf Gitarren mit Punkkante. Das Trio Sex Mask aus Melbourne nennt seinen Sound Vague Pop und bringt ihn für Dich auf die Bühne ⚡",
+   "endDate": "2027-03-09T23:45+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/241c9b300daf436fa1bfcfa95feff94d_sm-fb-cover.png"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10245",
+     "streetAddress": "Revaler Str. 99"
+    },
+    "name": "Urban Spree"
+   },
+   "name": "Sex Mask",
+   "offers": {
+    "@type": "Offer",
+    "price": "31.00",
+    "priceCurrency": "EUR",
+    "url": "https://link.dice.fm/n4c6dbdc5bb7",
+    "validFrom": "2027-03-09T20:00+0100"
+   },
+   "organizer": {
+    "@type": "Organization",
+    "name": "Z|ART Agency",
+    "url": "https://rausgegangen.de/organizations/zart-agency-gmbh/"
+   },
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "Sex Mask"
+   },
+   "startDate": "2027-03-09T20:00+0100"
   }
  }
 }

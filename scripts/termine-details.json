@@ -1,6 +1,90 @@
 {
+ "https://rausgegangen.de/events/blackblock-by-moderat-2/": {
+  "fetched": "2026-12-23T19:00:09+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Der Klang erreicht Dich aus allen Richtungen. Für BLACKBLOCK lösen Moderat die übliche Trennung zwischen sich und dem Publikum auf und teilen den Raum mit ihren Gästen 👀",
+   "endDate": "2027-10-03T22:00+0200",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/4c5427a734514e7aba3f65e4a68a56ee_blackblock_facebook_1920x1080.jpg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "12435",
+     "streetAddress": "Eichenstraße 4"
+    },
+    "name": "BLACKBLOCK"
+   },
+   "name": "BLACKBLOCK by MODERAT",
+   "offers": {
+    "@type": "Offer",
+    "price": 0,
+    "priceCurrency": "EUR",
+    "url": "https://blackblock.live/",
+    "validFrom": "2027-10-03T20:00+0200"
+   },
+   "organizer": {
+    "@type": "Organization",
+    "name": "TingelTangel",
+    "url": "https://rausgegangen.de/organizations/tingel-tangel-gmbh/"
+   },
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "MODERAT"
+   },
+   "startDate": "2027-10-03T20:00+0200"
+  }
+ },
+ "https://rausgegangen.de/events/bruchbude-bis-keiner-mehr-kann-tour-2027-2/": {
+  "fetched": "2026-12-23T19:00:09+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Bevor BRUCHBUDE eine Band waren, machten die Zwillinge Finn und Jonas als Duo Musik. Auf der Bühne hörst Du sie jetzt mit Gitarren, die ordentlich knistern ⚡",
+   "endDate": "2027-10-25T23:00+0200",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/a36d1c51f9934950b0483b34ccbc3e06_facebook-event-header-bruchbude-bis-keiner-mehr-kann-tour-2027-1.jpg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10997",
+     "streetAddress": "Cuvrystr. 7"
+    },
+    "name": "Lido"
+   },
+   "name": "BRUCHBUDE • BIS KEINER MEHR KANN TOUR 2027",
+   "offers": {
+    "@type": "Offer",
+    "price": "35.10",
+    "priceCurrency": "EUR",
+    "url": "https://bruchbude.krasserstoff.com",
+    "validFrom": "2027-10-25T19:00+0200"
+   },
+   "organizer": {
+    "@type": "Organization",
+    "name": "LANDSTREICHER BOOKING",
+    "url": "https://rausgegangen.de/organizations/landstreicher-booking-ah-fk3y/"
+   },
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "BRUCHBUDE"
+   },
+   "startDate": "2027-10-25T19:00+0200"
+  }
+ },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-0/": {
-  "fetched": "2026-12-23T11:30:34+01:00",
+  "fetched": "2026-12-23T19:00:09+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -38,7 +122,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-23T11:30:34+01:00",
+  "fetched": "2026-12-23T19:00:09+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -76,7 +160,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-23T11:30:34+01:00",
+  "fetched": "2026-12-23T19:00:09+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -114,7 +198,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-23T11:30:34+01:00",
+  "fetched": "2026-12-23T19:00:09+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -152,7 +236,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-23T11:30:34+01:00",
+  "fetched": "2026-12-23T19:00:09+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -190,7 +274,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-23T11:30:34+01:00",
+  "fetched": "2026-12-23T19:00:09+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -228,7 +312,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-23T11:30:34+01:00",
+  "fetched": "2026-12-23T19:00:09+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -266,7 +350,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-4/": {
-  "fetched": "2026-12-23T11:30:34+01:00",
+  "fetched": "2026-12-23T19:00:09+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -304,7 +388,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-5/": {
-  "fetched": "2026-12-23T11:30:34+01:00",
+  "fetched": "2026-12-23T19:00:09+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -342,7 +426,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/duct-tape-11/": {
-  "fetched": "2026-12-23T11:30:34+01:00",
+  "fetched": "2026-12-23T19:00:09+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -382,7 +466,7 @@
   "tickets_ok": false
  },
  "https://rausgegangen.de/events/food-footage-notes-on-remembering-0/": {
-  "fetched": "2026-12-23T11:30:34+01:00",
+  "fetched": "2026-12-23T19:00:09+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -430,88 +514,8 @@
    "startDate": "2027-01-27T18:30+0100"
   }
  },
- "https://rausgegangen.de/events/geheimkonzert-berlin-25-by-rausgegangen-0/": {
-  "fetched": "2026-12-23T11:30:34+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Na Hallo! Es ist wieder so weit: Ein Abend voller Überraschung - denn wer auf der Bühne steht, bleibt bis zum ersten Ton geheim. Wir hatten schon Blond, Berq, Ennio, Futurebae, Jassin, Anais, Katha Pauer & viele mehr zu Gast – und das schon bevor sie die großen Bühnen der Nation gestürmt haben. Also entdecke die Stars von morgen bei unseren Geheimkonzerten. 🪩",
-   "endDate": "2027-02-12T22:15+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/fa5397f4d47c4712bb1c0e6db81ca744_geheimkonzert-kv-hiphop-und-rap-edition-oval.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin"
-    },
-    "name": "Secret location"
-   },
-   "name": "Geheimkonzert Berlin | Rap & HipHop Edition",
-   "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": "27.90",
-    "lowPrice": "19.43",
-    "offerCount": 5,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "EARLY BIRD",
-      "price": "21.90",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "REGULAR",
-      "price": "25.90",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "4er FRIENDS BUNDLE",
-      "price": "19.43",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "LAST MINUTE",
-      "price": "27.90",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Mitgegangen",
-      "price": "3.80",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
-   },
-   "organizer": [
-    {
-     "@type": "Organization",
-     "name": "Rausgegangen Geheimkonzerte",
-     "url": "https://rausgegangen.de/organizations/rausgegangen-geheimkonzerte/"
-    },
-    {
-     "@type": "Organization",
-     "name": "Rausgegangen Geheimkonzerte Berlin",
-     "url": "https://rausgegangen.de/organizations/rausgegangen-geheimkonzerte-3/"
-    }
-   ],
-   "startDate": "2027-02-12T20:00+0100"
-  }
- },
  "https://rausgegangen.de/events/house-of-pride-hop-berlin-the-main-party-of-berlin-pride-0/": {
-  "fetched": "2026-12-23T11:30:34+01:00",
+  "fetched": "2026-12-23T19:00:09+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -600,16 +604,16 @@
   "tickets": "house-of-pride-hop-berlin-the-main-party-of-berlin-pride",
   "tickets_ok": true
  },
- "https://rausgegangen.de/events/love-at-first-slide-berlin-power-point-dating-by-rausgegange-15/": {
-  "fetched": "2026-12-23T11:30:34+01:00",
+ "https://rausgegangen.de/events/maliiik-friends-0/": {
+  "fetched": "2026-12-23T19:00:09+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Wir bringen mit LOVE AT FIRST SLIDE Dating auf die Bühne: Freund:innen stellen in kurzen Power Point Präsentationen ihre Lieblingssingle vor – charmant, humorvoll und ganz ohne Swipe. Nach den witzigen Pitches kannst du bei Speed-Dating und Barabend neue Begegnungen entdecken. 💘🎤💫",
-   "endDate": "2027-02-18T23:00+0100",
+   "description": "Rap und Bass gehören bei *maliiik zusammen. Der Berliner Musiker hat mit anderen Künstler:innen das Kollektiv GOODCOMPANY. gegründet, bei *maliiik & Friends kannst Du ihn live erleben 👀",
+   "endDate": "2027-04-02T22:00+0200",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/G4DW5S6EQHOrXfM562GP_lafsbannerappstraight-2-5.png"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/1bd6363e66f349dd9047627c7edc4e5c_maliiik_smile2_sl3py_boy.png"
    ],
    "location": {
     "@type": "Place",
@@ -617,242 +621,38 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10625",
-     "streetAddress": "Kantstraße 127"
+     "postalCode": "10243",
+     "streetAddress": "Am Wriezener Bahnhof"
     },
-    "name": "Dufte Berlin"
+    "name": "Kantine am Berghain Berlin"
    },
-   "name": "LOVE AT FIRST SLIDE Berlin | Power Point Dating by Rausgegangen 💖",
-   "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": "19.50",
-    "lowPrice": "10.00",
-    "offerCount": 5,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Presenterticket",
-      "price": "10.00",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Publikum Ticket | Ich bin eine hetero Frau",
-      "price": "19.50",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Publikum Ticket | Ich bin ein hetero Mann",
-      "price": "19.50",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Publikum Ticket | Ich bin queer",
-      "price": "19.50",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Mitgegangen",
-      "price": "3.80",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
-   },
-   "organizer": [
-    {
-     "@type": "Organization",
-     "name": "LOVE AT FIRST SLIDE BERLIN by Rausgegangen",
-     "url": "https://rausgegangen.de/organizations/love-at-first-slide-berlin-by-rausgegangen/"
-    },
-    {
-     "@type": "Organization",
-     "name": "LOVE AT FIRST SLIDE by Rausgegangen",
-     "url": "https://rausgegangen.de/organizations/love-at-first-slide-by-rausgegangen/"
-    }
-   ],
-   "startDate": "2027-02-18T19:00+0100"
-  }
- },
- "https://rausgegangen.de/events/rachel-intervention-rachel-hat-talent-25/": {
-  "fetched": "2026-12-23T11:30:34+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "RACHEL HAT TALENT ist eine musikalische Drag-Supershow mit klassischen Rachel-Lipsync Performances, Comedy und exklusiven Livesongs – alles aus der Feder von Rachel Intervention.Es geht um nicht weniger als die große Frage nach dem Künstlerdasein, den steinigen Weg zum Erfolg und um Gewissensbisse:Rachel hat zwar Talent, aber die Karriere kommt einfach nicht richtig in Fahrt. Da kommt der jungen Künstlerin ein Aufruf zu einem Talent-Casting zu Ohren und gerade recht. Rachel nimmt teil und hofft auf ihren großen Durchbruch zum Superstar.Kann die Drag Queen sich durchsetzen und das Casting für sich entscheiden?",
-   "endDate": "2027-01-15T05:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/TLiSSACMS6GiAFOd5iSh_rachel-hat-talent-foto-julian-krissel-16-9.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10961",
-     "streetAddress": "Mehringdamm 34"
-    },
-    "name": "BKA Theater"
-   },
-   "name": "Rachel Intervention: RACHEL HAT TALENT",
+   "name": "*maliiik & Friends",
    "offers": {
     "@type": "Offer",
-    "price": 0,
+    "price": "27.50",
     "priceCurrency": "EUR",
-    "url": "https://bka-theater-webshop.comfortticket.de/de/produktion/0d60aa6d-479d-4320-8251-af131be95f9c/432",
-    "validFrom": "2027-01-14T20:00+0100"
-   },
-   "startDate": "2027-01-14T20:00+0100"
-  }
- },
- "https://rausgegangen.de/events/remote-bondage-10/": {
-  "fetched": "2026-12-23T11:30:34+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Bei REMOTE BONDAGE teilen sich drei Sängerinnen die Bühne, begleitet von Bass und Schlagzeug. Die queerfeministische Formation kannst Du bei ihrem Konzert live erleben 🌈",
-   "endDate": "2027-11-19T06:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://rausgegangen.s3.amazonaws.com/tydqt14rebhy.jpeg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10999",
-     "streetAddress": "Oranienstraße 190"
-    },
-    "name": "SO36 Sub Opus 36 e.V."
-   },
-   "name": "REMOTE BONDAGE",
-   "offers": {
-    "@type": "Offer",
-    "price": "32.50",
-    "priceCurrency": "EUR",
-    "url": "https://www.so36.com/produkte/103800-tickets-remote-bondage-so36-berlin-am-18-11-2027?utm_source=tt_rausgegangen_sync",
-    "validFrom": "2027-11-18T20:00+0100"
-   },
-   "startDate": "2027-11-18T20:00+0100"
-  }
- },
- "https://rausgegangen.de/events/sex-mask-5/": {
-  "fetched": "2026-12-23T11:30:34+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Elektronik trifft auf Gitarren mit Punkkante. Das Trio Sex Mask aus Melbourne nennt seinen Sound Vague Pop und bringt ihn für Dich auf die Bühne ⚡",
-   "endDate": "2027-03-09T23:45+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/241c9b300daf436fa1bfcfa95feff94d_sm-fb-cover.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10245",
-     "streetAddress": "Revaler Str. 99"
-    },
-    "name": "Urban Spree"
-   },
-   "name": "Sex Mask",
-   "offers": {
-    "@type": "Offer",
-    "price": "31.00",
-    "priceCurrency": "EUR",
-    "url": "https://link.dice.fm/n4c6dbdc5bb7",
-    "validFrom": "2027-03-09T20:00+0100"
+    "url": "https://chimperator-tickets.de/maliiik",
+    "validFrom": "2027-04-02T19:00+0200"
    },
    "organizer": {
     "@type": "Organization",
-    "name": "Z|ART Agency",
-    "url": "https://rausgegangen.de/organizations/zart-agency-gmbh/"
+    "name": "Chimperator Live GmbH - Touring",
+    "url": "https://rausgegangen.de/organizations/chimperator-live-gmbh-touring/"
    },
    "performer": {
     "@type": "PerformingGroup",
-    "name": "Sex Mask"
+    "name": "*maliiik"
    },
-   "startDate": "2027-03-09T20:00+0100"
+   "startDate": "2027-04-02T19:00+0200"
   }
  },
- "https://rausgegangen.de/events/skyline-bling-silvester-auf-dem-klunkerkranich-2026-0/": {
-  "fetched": "2026-12-23T11:30:34+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "895 Stufen vor Mitternacht, dann stehst Du zwischen drei Floors und einmal komplett Feuerwerk rundherum. Tickets gibt es nur im Vorverkauf, also kein spontanes Hochlaufen in Glitzer 🪩",
-   "endDate": "2027-01-01T07:30+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/X003uvlQSUpFrX70kn6f_kk-nye26-rausgegangen.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "12043",
-     "streetAddress": "Karl-Marx-Straße 66"
-    },
-    "name": "KLUNKERKRANICH"
-   },
-   "name": "SKYLINE BLING  * Silvester auf dem  Klunkerkranich 2026",
-   "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": null,
-    "lowPrice": null,
-    "offerCount": 3,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Phase 1",
-      "price": "48.30",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Phase 2",
-      "price": "53.60",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "After Fireworks – Party Ticket",
-      "price": "19.68",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
-   },
-   "startDate": "2026-12-31T19:00+0100"
-  }
- },
- "https://rausgegangen.de/events/tati-comedy---die-stand-up-comedy-show-127/": {
-  "fetched": "2026-12-23T11:30:34+01:00",
+ "https://rausgegangen.de/events/tati-comedy---die-stand-up-comedy-show-41/": {
+  "fetched": "2026-12-23T19:00:09+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
    "description": "LIVE Stand Up Comedy in der schönsten Ecke Berlins - dem Prenzlauer Berg.Wir präsentieren euch einen Mix aus erfahrenen Profi-Comedians und den heißesten Newcomern der Berliner Comedy-Szene.Das Ticket muss nicht ausgedruckt werden.Egal wer an diesem Abend auf der Bühne steht - euch erwartet absolut authentische Stand Up Comedy nach amerikanischem Vorbild!Der Einlass wird bis 5 Minuten nach Showbeginn gewährt.--Location--Der \"Comedyflash - Club\" in der Metzer Str. 2 im Prenzlauer Berg ist zwei Fußminuten entfernt von der U2 Station “Senefelder Platz”. Die Bar bietet die perfekte Atmosphäre für einen gelungenen Comedyabend. Eine gemütliche Einrichtung, freundliches Personal und gute Getränke runden dieses besondere Comedyevent für dich ab.Comedyflash - Der Standup ClubMetzer Str. 2, 10405 Berlin",
-   "endDate": "2026-12-25T22:30+0100",
+   "endDate": "2026-12-25T20:30+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
     "https://s3.eu-central-1.amazonaws.com/rausgegangen/gqlLXG8iSYKiUDo8pXMy_tati-comedy-club-berliner-stand-up-nacht.png"
@@ -878,21 +678,63 @@
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
-      "name": "early bird",
-      "price": "14.00",
+      "name": "Regulär",
+      "price": "20.00",
       "priceCurrency": "EUR"
      },
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
-      "name": "Regulär",
-      "price": "18.00",
+      "name": "early bird",
+      "price": "16.00",
       "priceCurrency": "EUR"
      }
     ],
     "priceCurrency": "EUR"
    },
-   "startDate": "2026-12-25T21:00+0100"
+   "startDate": "2026-12-25T19:00+0100"
+  }
+ },
+ "https://rausgegangen.de/events/the-chemical-brothers-1/": {
+  "fetched": "2026-12-23T19:00:09+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Angefangen haben Tom Rowlands und Ed Simons als DJs auf Undergroundpartys. Heute kannst Du die beiden als The Chemical Brothers auf der Bühne erleben, mit elektronischer Musik und psychedelischen Bildern ⚡",
+   "endDate": "2027-08-06T22:00+0200",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/c670b0b4107247168c22e2ce29f74f53_chemical-brothers_germany_v2_16-9.jpg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "13599",
+     "streetAddress": "Am Juliusturm 64"
+    },
+    "name": "Zitadelle Spandau"
+   },
+   "name": "The Chemical Brothers",
+   "offers": {
+    "@type": "Offer",
+    "price": "53.00",
+    "priceCurrency": "EUR",
+    "url": "https://tingeltangel.berlin/shows/thechemicalbrothers",
+    "validFrom": "2027-08-06T20:00+0200"
+   },
+   "organizer": {
+    "@type": "Organization",
+    "name": "TingelTangel",
+    "url": "https://rausgegangen.de/organizations/tingel-tangel-gmbh/"
+   },
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "The Chemical Brothers"
+   },
+   "startDate": "2027-08-06T20:00+0200"
   }
  }
 }

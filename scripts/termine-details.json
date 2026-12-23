@@ -1,11 +1,11 @@
 {
- "https://rausgegangen.de/events/blackblock-by-moderat-2/": {
-  "fetched": "2026-12-23T19:00:09+01:00",
+ "https://rausgegangen.de/events/blackblock-by-moderat-0/": {
+  "fetched": "2026-12-24T00:17:16+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
    "description": "Der Klang erreicht Dich aus allen Richtungen. Für BLACKBLOCK lösen Moderat die übliche Trennung zwischen sich und dem Publikum auf und teilen den Raum mit ihren Gästen 👀",
-   "endDate": "2027-10-03T22:00+0200",
+   "endDate": "2027-10-01T22:00+0200",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
     "https://s3.eu-central-1.amazonaws.com/rausgegangen/4c5427a734514e7aba3f65e4a68a56ee_blackblock_facebook_1920x1080.jpg"
@@ -27,7 +27,7 @@
     "price": 0,
     "priceCurrency": "EUR",
     "url": "https://blackblock.live/",
-    "validFrom": "2027-10-03T20:00+0200"
+    "validFrom": "2027-10-01T20:00+0200"
    },
    "organizer": {
     "@type": "Organization",
@@ -38,19 +38,19 @@
     "@type": "PerformingGroup",
     "name": "MODERAT"
    },
-   "startDate": "2027-10-03T20:00+0200"
+   "startDate": "2027-10-01T20:00+0200"
   }
  },
- "https://rausgegangen.de/events/bruchbude-bis-keiner-mehr-kann-tour-2027-2/": {
-  "fetched": "2026-12-23T19:00:09+01:00",
+ "https://rausgegangen.de/events/blackblock-by-moderat-8/": {
+  "fetched": "2026-12-24T00:17:16+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Bevor BRUCHBUDE eine Band waren, machten die Zwillinge Finn und Jonas als Duo Musik. Auf der Bühne hörst Du sie jetzt mit Gitarren, die ordentlich knistern ⚡",
-   "endDate": "2027-10-25T23:00+0200",
+   "description": "Der Klang erreicht Dich aus allen Richtungen. Für BLACKBLOCK lösen Moderat die übliche Trennung zwischen sich und dem Publikum auf und teilen den Raum mit ihren Gästen 👀",
+   "endDate": "2027-10-15T22:00+0200",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/a36d1c51f9934950b0483b34ccbc3e06_facebook-event-header-bruchbude-bis-keiner-mehr-kann-tour-2027-1.jpg"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/4c5427a734514e7aba3f65e4a68a56ee_blackblock_facebook_1920x1080.jpg"
    ],
    "location": {
     "@type": "Place",
@@ -58,29 +58,19 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10997",
-     "streetAddress": "Cuvrystr. 7"
+     "postalCode": "12435",
+     "streetAddress": "Eichenstraße 4"
     },
-    "name": "Lido"
+    "name": "BLACKBLOCK"
    },
-   "name": "BRUCHBUDE • BIS KEINER MEHR KANN TOUR 2027",
+   "name": "BLACKBLOCK by MODERAT",
    "offers": {
     "@type": "Offer",
-    "price": "35.10",
+    "price": 0,
     "priceCurrency": "EUR",
-    "url": "https://bruchbude.krasserstoff.com",
-    "validFrom": "2027-10-25T19:00+0200"
+    "validFrom": "2027-10-15T20:00+0200"
    },
-   "organizer": {
-    "@type": "Organization",
-    "name": "LANDSTREICHER BOOKING",
-    "url": "https://rausgegangen.de/organizations/landstreicher-booking-ah-fk3y/"
-   },
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "BRUCHBUDE"
-   },
-   "startDate": "2027-10-25T19:00+0200"
+   "startDate": "2027-10-15T20:00+0200"
   }
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-0/": {
@@ -465,55 +455,6 @@
   "tickets": "duct-tape-11",
   "tickets_ok": false
  },
- "https://rausgegangen.de/events/food-footage-notes-on-remembering-0/": {
-  "fetched": "2026-12-23T19:00:09+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Was bleibt von einem Leben unter politischer Verfolgung? In A Memory in Khaki erzählen fünf Menschen von ihren Erinnerungen nach der syrischen Revolution. Du kannst den Film kostenlos sehen 👀",
-   "endDate": "2027-01-28T05:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/7686bd4f4b364ec68af8a5cf30c0e866_ff_notes-on-remembering_banner.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10551",
-     "streetAddress": "Siemensstraße 27"
-    },
-    "name": "ZK/U - Zentrum für Kunst und Urbanistik"
-   },
-   "name": "FOOD & FOOTAGE: Notes on Remembering",
-   "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": "15.00",
-    "lowPrice": "0.00",
-    "offerCount": 2,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "FOOD & FOOTAGE (Film inkl. Menü)",
-      "price": "15.00",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "FOOTAGE (nur Film)",
-      "price": "0.00",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
-   },
-   "startDate": "2027-01-27T18:30+0100"
-  }
- },
  "https://rausgegangen.de/events/house-of-pride-hop-berlin-the-main-party-of-berlin-pride-0/": {
   "fetched": "2026-12-23T19:00:09+01:00",
   "ld": {
@@ -604,16 +545,81 @@
   "tickets": "house-of-pride-hop-berlin-the-main-party-of-berlin-pride",
   "tickets_ok": true
  },
- "https://rausgegangen.de/events/maliiik-friends-0/": {
-  "fetched": "2026-12-23T19:00:09+01:00",
+ "https://rausgegangen.de/events/lucia-tallova-deutsche-bank-artist-of-the-year-2026-100/": {
+  "fetched": "2026-12-24T00:17:16+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Rap und Bass gehören bei *maliiik zusammen. Der Berliner Musiker hat mit anderen Künstler:innen das Kollektiv GOODCOMPANY. gegründet, bei *maliiik & Friends kannst Du ihn live erleben 👀",
-   "endDate": "2027-04-02T22:00+0200",
+   "description": "Die Deutsche Bank zeichnet Lucia Tallová als „Artist of the Year“ 2026 aus. 1985 in Bratislava geboren, absolvierte Tallová ihr Studium an der dortigen Kunstakademie und erlangte 2022 internationale Bekanntheit durch ihre Teilnahme an der Biennale in Lyon. Für ihre Collagen nutzt sie Fotografien aus alten Büchern und Zeitschriften, teils kombiniert mit Fundstücken wie Möbelfragmenten und Naturmaterialien. An der Schnittstelle von Malerei, Collage und Installation entfaltet sie eine eindrucksvolle Bildsprache. Dabei befasst sie sich mit Themen wie Ökologie, verdrängten weiblichen Geschichten, Moderne, Verlust und Utopie. Ihre Auszeichnung zur „Künstlerin des Jahres“ würdigt die Relevanz von Tallovás poetischer Auseinandersetzung mit der Fragilität von Erinnerung in einer beschleunigten, digitalen Gegenwart.Eine umfangreiche Einzelpräsentation der Werke von Lucia Tallová wird ab September 2026 im PalaisPopulaire in Berlin zu sehen sein.",
+   "endDate": "2027-01-04T18:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/1bd6363e66f349dd9047627c7edc4e5c_maliiik_smile2_sl3py_boy.png"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/eMyqnZCNSKKtma66jSjB_tallova-photo-mironota.jpg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10117",
+     "streetAddress": "Unter den Linden 5"
+    },
+    "name": "PalaisPopulaire"
+   },
+   "name": "Lucia Tallová: Moving Clouds",
+   "offers": {
+    "@type": "Offer",
+    "price": 0,
+    "priceCurrency": "EUR",
+    "validFrom": "2027-01-04T11:00+0100"
+   },
+   "startDate": "2027-01-04T11:00+0100"
+  }
+ },
+ "https://rausgegangen.de/events/meo-wulf-therapie-1/": {
+  "fetched": "2026-12-24T00:17:16+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Stargäst*innen: Stargäst*innen:10.01.27 Aminata Belli02.04.27 Alex Mariah Peter14.07.27 Daniel ZillmannA-Prominente müssen zur Therapie. Das ist doch klar. Zum Glück gibt es Dr. Chris Darling ‒ eine Koryphäe auf ihrem Gebiet.Einmal pro Quartal lädt Dr. Darling einen Stargast in ihre Sprechstunde. Bevor den Promis aber Tabletten verschrieben werden, ist eine gründliche Anamnese notwendig.Das Erstgespräch. Und Sie dürfen dabei zuschauen!Die Vorbereitungen auf eine Therapiesitzung sind sehr aufschlussreich, bleiben jedoch vertraulich und sind nicht für die Öffentlichkeit bestimmt.  Nur so viel: Man muss viel schlucken – und zur richtigen Zeit die richtigen Fragen stellen: Was ist geschehen? Wann war das? Und warum tut das Herz manchmal so doll weh? Eine professionelle Diagnose verlangt viel Geschick. Und wenn es gut läuft, eine Menge Zupftücher.»Therapie« war bist jetzt mit den Stargäst:innen: Désirée Nick, Katja Riemann, Jochen Schropp und addeN.",
+   "endDate": "2027-01-11T05:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/dQ1A0YarRoWP6t5eACOw_meo-wulf-therapie-foto-maya-tuulia-frank-bb.jpg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10961",
+     "streetAddress": "Mehringdamm 34"
+    },
+    "name": "BKA Theater"
+   },
+   "name": "Meo Wulf: Therapie",
+   "offers": {
+    "@type": "Offer",
+    "price": "24.00",
+    "priceCurrency": "EUR",
+    "url": "https://bka-theater-webshop.comfortticket.de/de/produktion/0d60aa6d-479d-4320-8251-af131be95f9c/528",
+    "validFrom": "2027-01-10T19:00+0100"
+   },
+   "startDate": "2027-01-10T19:00+0100"
+  }
+ },
+ "https://rausgegangen.de/events/mon-laferte-femme-fatale-tour-berlin-0/": {
+  "fetched": "2026-12-24T00:17:16+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Mon Laferte hält Widersprüche ziemlich locker zusammen: Bolero, Blues und Alternative Rock stehen bei ihr einfach nebeneinander. Für Deutschland bleibt es bei einem einzigen Termin, also eher seltene Gelegenheit als Routine 🎟️",
+   "endDate": "2027-01-24T23:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/vtallFEmTN2k2yw8a3RC_rbk-laferte-fb-eventheader10-30.jpg"
    ],
    "location": {
     "@type": "Place",
@@ -622,40 +628,40 @@
      "addressCountry": "DE",
      "addressLocality": "Berlin",
      "postalCode": "10243",
-     "streetAddress": "Am Wriezener Bahnhof"
+     "streetAddress": "Uber-Platz"
     },
-    "name": "Kantine am Berghain Berlin"
+    "name": "Uber Eats Music Hall"
    },
-   "name": "*maliiik & Friends",
+   "name": "MON LAFERTE // FEMME FATALE TOUR // BERLIN",
    "offers": {
     "@type": "Offer",
-    "price": "27.50",
+    "price": "60.00",
     "priceCurrency": "EUR",
-    "url": "https://chimperator-tickets.de/maliiik",
-    "validFrom": "2027-04-02T19:00+0200"
+    "url": "https://www.reservix.de/tickets-mon-laferte/bedd06484-a5ae-48c6-aceb-45c84144ef7d",
+    "validFrom": "2027-01-24T20:00+0100"
    },
    "organizer": {
     "@type": "Organization",
-    "name": "Chimperator Live GmbH - Touring",
-    "url": "https://rausgegangen.de/organizations/chimperator-live-gmbh-touring/"
+    "name": "RBK Fusion",
+    "url": "https://rausgegangen.de/organizations/rbk-fusion/"
    },
    "performer": {
     "@type": "PerformingGroup",
-    "name": "*maliiik"
+    "name": "Mon Laferte"
    },
-   "startDate": "2027-04-02T19:00+0200"
+   "startDate": "2027-01-24T20:00+0100"
   }
  },
- "https://rausgegangen.de/events/tati-comedy---die-stand-up-comedy-show-41/": {
-  "fetched": "2026-12-23T19:00:09+01:00",
+ "https://rausgegangen.de/events/movie2menu-x-caramia-presents-goodfellas-2/": {
+  "fetched": "2026-12-24T00:17:16+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "LIVE Stand Up Comedy in der schönsten Ecke Berlins - dem Prenzlauer Berg.Wir präsentieren euch einen Mix aus erfahrenen Profi-Comedians und den heißesten Newcomern der Berliner Comedy-Szene.Das Ticket muss nicht ausgedruckt werden.Egal wer an diesem Abend auf der Bühne steht - euch erwartet absolut authentische Stand Up Comedy nach amerikanischem Vorbild!Der Einlass wird bis 5 Minuten nach Showbeginn gewährt.--Location--Der \"Comedyflash - Club\" in der Metzer Str. 2 im Prenzlauer Berg ist zwei Fußminuten entfernt von der U2 Station “Senefelder Platz”. Die Bar bietet die perfekte Atmosphäre für einen gelungenen Comedyabend. Eine gemütliche Einrichtung, freundliches Personal und gute Getränke runden dieses besondere Comedyevent für dich ab.Comedyflash - Der Standup ClubMetzer Str. 2, 10405 Berlin",
-   "endDate": "2026-12-25T20:30+0100",
+   "description": "Was auf dem Teller liegt, richtet sich nach dem Film. Bei Goodfellas bekommst Du ein eigens zusammengestelltes Mehrgangmenü, dessen Gänge passend zu ausgewählten Szenen serviert werden 🍿",
+   "endDate": "2027-01-18T05:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/gqlLXG8iSYKiUDo8pXMy_tati-comedy-club-berliner-stand-up-nacht.png"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/8093783e8dfc4825bcdc8fbb81f9262b_goodfellas.png"
    ],
    "location": {
     "@type": "Place",
@@ -663,78 +669,69 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10405",
-     "streetAddress": "Metzer Straße 2"
+     "postalCode": "10781",
+     "streetAddress": "Goltzstraße 32"
     },
-    "name": "Tati goes Underground"
+    "name": "studio32"
    },
-   "name": "Tati Comedy _ Die Stand Up Comedy Show",
+   "name": "Movie2Menu presents: Goodfellas - Special Edition",
    "offers": {
     "@type": "AggregateOffer",
     "highPrice": null,
     "lowPrice": null,
-    "offerCount": 2,
+    "offerCount": 5,
     "offers": [
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
-      "name": "Regulär",
-      "price": "20.00",
+      "name": "Plant Based mit Alkohol",
+      "price": "129.98",
       "priceCurrency": "EUR"
      },
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
-      "name": "early bird",
-      "price": "16.00",
+      "name": "Plant Based ohne Alkohol",
+      "price": "129.98",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Klassisch mit Alkohol",
+      "price": "129.98",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Klassisch ohne Alkohol",
+      "price": "129.98",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Getränkepauschale",
+      "price": "28.56",
       "priceCurrency": "EUR"
      }
     ],
     "priceCurrency": "EUR"
    },
-   "startDate": "2026-12-25T19:00+0100"
-  }
- },
- "https://rausgegangen.de/events/the-chemical-brothers-1/": {
-  "fetched": "2026-12-23T19:00:09+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Angefangen haben Tom Rowlands und Ed Simons als DJs auf Undergroundpartys. Heute kannst Du die beiden als The Chemical Brothers auf der Bühne erleben, mit elektronischer Musik und psychedelischen Bildern ⚡",
-   "endDate": "2027-08-06T22:00+0200",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/c670b0b4107247168c22e2ce29f74f53_chemical-brothers_germany_v2_16-9.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "13599",
-     "streetAddress": "Am Juliusturm 64"
+   "organizer": [
+    {
+     "@type": "Organization",
+     "name": "Movie2Menu",
+     "url": "https://rausgegangen.de/organizations/movie2menu/"
     },
-    "name": "Zitadelle Spandau"
-   },
-   "name": "The Chemical Brothers",
-   "offers": {
-    "@type": "Offer",
-    "price": "53.00",
-    "priceCurrency": "EUR",
-    "url": "https://tingeltangel.berlin/shows/thechemicalbrothers",
-    "validFrom": "2027-08-06T20:00+0200"
-   },
-   "organizer": {
-    "@type": "Organization",
-    "name": "TingelTangel",
-    "url": "https://rausgegangen.de/organizations/tingel-tangel-gmbh/"
-   },
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "The Chemical Brothers"
-   },
-   "startDate": "2027-08-06T20:00+0200"
+    {
+     "@type": "Organization",
+     "name": "Team - Movie2Menu GmbH",
+     "url": "https://rausgegangen.de/organizations/p-team-movie2menu-gmbh/"
+    }
+   ],
+   "startDate": "2027-01-17T18:30+0100"
   }
  }
 }

@@ -1,11 +1,11 @@
 {
- "https://rausgegangen.de/events/blackblock-by-moderat-1/": {
-  "fetched": "2026-12-24T20:00:33+01:00",
+ "https://rausgegangen.de/events/blackblock-by-moderat-7/": {
+  "fetched": "2026-12-25T00:38:09+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
    "description": "Der Klang erreicht Dich aus allen Richtungen. Für BLACKBLOCK lösen Moderat die übliche Trennung zwischen sich und dem Publikum auf und teilen den Raum mit ihren Gästen 👀",
-   "endDate": "2027-10-02T22:00+0200",
+   "endDate": "2027-10-14T22:00+0200",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
     "https://s3.eu-central-1.amazonaws.com/rausgegangen/4c5427a734514e7aba3f65e4a68a56ee_blackblock_facebook_1920x1080.jpg"
@@ -26,83 +26,9 @@
     "@type": "Offer",
     "price": 0,
     "priceCurrency": "EUR",
-    "url": "https://blackblock.live/",
-    "validFrom": "2027-10-02T20:00+0200"
+    "validFrom": "2027-10-14T20:00+0200"
    },
-   "organizer": {
-    "@type": "Organization",
-    "name": "TingelTangel",
-    "url": "https://rausgegangen.de/organizations/tingel-tangel-gmbh/"
-   },
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "MODERAT"
-   },
-   "startDate": "2027-10-02T20:00+0200"
-  }
- },
- "https://rausgegangen.de/events/blackblock-by-moderat-8/": {
-  "fetched": "2026-12-24T20:00:33+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Der Klang erreicht Dich aus allen Richtungen. Für BLACKBLOCK lösen Moderat die übliche Trennung zwischen sich und dem Publikum auf und teilen den Raum mit ihren Gästen 👀",
-   "endDate": "2027-10-15T22:00+0200",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/4c5427a734514e7aba3f65e4a68a56ee_blackblock_facebook_1920x1080.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "12435",
-     "streetAddress": "Eichenstraße 4"
-    },
-    "name": "BLACKBLOCK"
-   },
-   "name": "BLACKBLOCK by MODERAT",
-   "offers": {
-    "@type": "Offer",
-    "price": 0,
-    "priceCurrency": "EUR",
-    "validFrom": "2027-10-15T20:00+0200"
-   },
-   "startDate": "2027-10-15T20:00+0200"
-  }
- },
- "https://rausgegangen.de/events/blackblock-by-moderat-9/": {
-  "fetched": "2026-12-24T20:00:33+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Der Klang erreicht Dich aus allen Richtungen. Für BLACKBLOCK lösen Moderat die übliche Trennung zwischen sich und dem Publikum auf und teilen den Raum mit ihren Gästen 👀",
-   "endDate": "2027-10-16T22:00+0200",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/4c5427a734514e7aba3f65e4a68a56ee_blackblock_facebook_1920x1080.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "12435",
-     "streetAddress": "Eichenstraße 4"
-    },
-    "name": "BLACKBLOCK"
-   },
-   "name": "BLACKBLOCK by MODERAT",
-   "offers": {
-    "@type": "Offer",
-    "price": 0,
-    "priceCurrency": "EUR",
-    "validFrom": "2027-10-16T20:00+0200"
-   },
-   "startDate": "2027-10-16T20:00+0200"
+   "startDate": "2027-10-14T20:00+0200"
   }
  },
  "https://rausgegangen.de/events/bruchbude-bis-keiner-mehr-kann-tour-2027-2/": {
@@ -145,6 +71,81 @@
     "name": "BRUCHBUDE"
    },
    "startDate": "2027-10-25T19:00+0200"
+  }
+ },
+ "https://rausgegangen.de/events/charlotte-adigery-bolis-pupul-5/": {
+  "fetched": "2026-12-25T00:38:09+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Der Titel Mainland Madinina verweist auf die familiären Wurzeln von Charlotte Adigéry und Bolis Pupul in China und auf Martinique. Auf dem neuen Album geht es auch um Trauer und Elternschaft 👀",
+   "endDate": "2027-03-11T22:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/d60e5aba4fed494aba014a7c9c88cee3_261025_cb_tour-poster_tt_germany_16x9.jpg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10245",
+     "streetAddress": "Revaler Straße 99"
+    },
+    "name": "Astra Kulturhaus"
+   },
+   "name": "Charlotte Adigéry & Bolis Pupul",
+   "offers": {
+    "@type": "Offer",
+    "price": 0,
+    "priceCurrency": "EUR",
+    "url": "https://tingeltangel.berlin/shows/cabp",
+    "validFrom": "2027-03-11T20:00+0100"
+   },
+   "organizer": {
+    "@type": "Organization",
+    "name": "TingelTangel",
+    "url": "https://rausgegangen.de/organizations/tingel-tangel-gmbh/"
+   },
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "Charlotte Adigéry & Bolis Pupul"
+   },
+   "startDate": "2027-03-11T20:00+0100"
+  }
+ },
+ "https://rausgegangen.de/events/das-blaue-licht-er-i-das-blaue-licht-sie-0/": {
+  "fetched": "2026-12-25T00:38:09+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Das blaue LichtDas Hexenberg Ensemble zeigt an einem einzigen Abend zweimal dasselbe Märchen: einmal aus der Perspektive eines Mannes, einmal aus der Perspektive einer Frau. Zwei Solo-Inszenierungen von je rund 30 Minuten, zwei radikal verschiedene Erzählweisen – und am Ende entscheidet das Publikum.Ein entlassener Soldat, ein magisches Licht, eine Königstochter, die Nacht für Nacht entführt wird. Das Märchen, das die Brüder Grimm als „Das blaue Licht“ und Hans Christian Andersen als „Das Feuerzeug“ erzählt haben, handelt von einem Mann, dem Unrecht geschieht – und der, kaum dass er Macht besitzt, selbst Unrecht tut. Ist er Opfer, Täter oder beides? Das Hexenberg Ensemble stellt diese Frage gleich zweimal. Der Prozess – mit Vlad Chiriac: In der ersten Fassung steht Vlad Chiriac allein auf der Bühne. Der Abend ist ein Flashback innerhalb eines Gerichtsverfahrens: Der Soldat sitzt in seiner Zelle, wird verhört, live sind die Stimmen der Zeug*innen zu hören. Schritt für Schritt setzt sich zusammen, was er getan hat. Das Stück formt kein Urteil vor – es legt die Taten offen.Das Publikum stimmt selbst ab: Wird der Soldat freigesprochen – oder landet er am Galgen?Die Nacht vor dem Urteil – mit Samia Chancrin: In der zweiten Fassung erzählt Samia Chancrin dieselbe Geschichte – als Schauspielerin, Sängerin und DJane. Sie spielt alle Figuren, allen voran den Soldaten, und erzeugt den Sound des Abends live: mit Loops, vertonten Passagen aus dem Originaltext des Märchens, eigenen Texten und Liedern. Es entsteht ein neues Format zwischen Konzert, Performance und Monolog.Ihre Fassung rückt in den Mittelpunkt, was in der Märchentradition oft unsichtbar bleibt: männlichen Übergriffe und die Verletzungen der Frauen. Sie fragt, was ein verletzter Mann mit seinem Schmerz tut, sobald er Macht hat. Gibt er ihn als Rache weiter – oder kann er ihn annehmen und die Kette durchbrechen?»Das blaue Licht« macht das Theater zum Gerichtssaal und die Zuschauer*innen zu Geschworenen – ein einmaliges Theatererlebnis über Schuld, Macht und Verantwortung.  -----Nur für Erwachsene – Zutritt ab 14 Jahren",
+   "endDate": "2027-01-16T05:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://rausgegangen.s3.amazonaws.com/uywgxanzfhiy.jpg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10119",
+     "streetAddress": "Schönhauser Allee 176"
+    },
+    "name": "Pfefferberg Theater"
+   },
+   "name": "Das blaue Licht * ER  I Das blaue Licht * SIE",
+   "offers": {
+    "@type": "Offer",
+    "price": 0,
+    "priceCurrency": "EUR",
+    "url": "https://pfefferberg.billeto.net/basket/event/39/2038309121",
+    "validFrom": "2027-01-15T19:30+0100"
+   },
+   "startDate": "2027-01-15T19:30+0100"
   }
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-0/": {
@@ -529,55 +530,6 @@
   "tickets": "duct-tape-11",
   "tickets_ok": false
  },
- "https://rausgegangen.de/events/food-footage-notes-on-remembering-0/": {
-  "fetched": "2026-12-24T20:00:33+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Was bleibt von einem Leben unter politischer Verfolgung? In A Memory in Khaki erzählen fünf Menschen von ihren Erinnerungen nach der syrischen Revolution. Du kannst den Film kostenlos sehen 👀",
-   "endDate": "2027-01-28T05:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/7686bd4f4b364ec68af8a5cf30c0e866_ff_notes-on-remembering_banner.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10551",
-     "streetAddress": "Siemensstraße 27"
-    },
-    "name": "ZK/U - Zentrum für Kunst und Urbanistik"
-   },
-   "name": "FOOD & FOOTAGE: Notes on Remembering",
-   "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": "15.00",
-    "lowPrice": "0.00",
-    "offerCount": 2,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "FOOD & FOOTAGE (Film inkl. Menü)",
-      "price": "15.00",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "FOOTAGE (nur Film)",
-      "price": "0.00",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
-   },
-   "startDate": "2027-01-27T18:30+0100"
-  }
- },
  "https://rausgegangen.de/events/house-of-pride-hop-berlin-the-main-party-of-berlin-pride-0/": {
   "fetched": "2026-12-24T20:00:33+01:00",
   "ld": {
@@ -668,16 +620,16 @@
   "tickets": "house-of-pride-hop-berlin-the-main-party-of-berlin-pride",
   "tickets_ok": true
  },
- "https://rausgegangen.de/events/jungle-by-night-20/": {
-  "fetched": "2026-12-24T20:00:33+01:00",
+ "https://rausgegangen.de/events/kammermusik-im-nicolaihaus-tsuzumi-namikawa-the-spirit-of-li-0/": {
+  "fetched": "2026-12-25T00:38:09+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Endlos durch Feeds scrollen und auf Bestätigung warten: Davon erzählen Jungle by Night auf ihrem Album Bar Dancing. Zum ersten Mal hörst Du die bisher instrumentale Band dabei auch singen 👀",
-   "endDate": "2027-04-16T22:00+0200",
+   "description": "Warum klingt Musik live anders?2007 spielte der Stargeiger Joshua Bell inkognito in einer U-Bahn-Station in Washington Bach – und kaum jemand blieb stehen. Was fehlt, wenn Musik nur nebenbei läuft? Und was geschieht, wenn wir ihr wirklich begegnen?Die Pianistin Tsuzumi Namikawa hat darüber einen TEDx-Vortrag gehalten: „The Spirit of Live Music“. Im Nicolaihaus verbindet sie ihre Gedanken mit einem Klavierabend, der die Antwort hörbar macht: Die Schwingungen eines Flügels erreichen nicht nur das Ohr, sondern den ganzen Körper – und das Publikum hört nicht nur zu, es gestaltet den Abend mit. Vorwissen braucht es dafür nicht, nur die Bereitschaft, ganz da zu sein.Auf dem Programm: die Barcarolle der Französin Mel Bonis, Brahms’ späte Intermezzi op. 117 – von ihm selbst „Wiegenlieder meiner Schmerzen“ genannt –, Ravels funkelnde „Jeux d’eau“, zwei Etüden, die Lutosławski im besetzten Warschau schrieb, und Chopins dramatisches Scherzo b-Moll.Tsuzumi Namikawa, 1997 in Japan geboren und in Deutschland aufgewachsen, studiert in der Soloklasse von Ewa Kupiec in Hannover, wo sie seit 2026 auch selbst unterrichtet. Sie gewann erste Preise beim Internationalen Chopin-Wettbewerb in Marienbad und beim Premio Napolinova in Neapel; 2026 gab sie ihr Japan-Debüt mit Chopins e-Moll-Konzert in der Symphony Hall Osaka.Ein Abend für alle, die Musik nicht nur hören, sondern erleben wollen – ganz nah, im historischen Nicolaihaus.",
+   "endDate": "2027-01-19T21:30+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/54717896913a47f9a5cfeeb7863f9732_jbn-bdt_1920x1080_de-dates.jpg"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/12675dd500d446f6abda3a9cb5967202_namikawa-_-the-spirit-of-live-music.png"
    ],
    "location": {
     "@type": "Place",
@@ -685,71 +637,25 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10997",
-     "streetAddress": "Cuvrystr. 7"
+     "postalCode": "10178",
+     "streetAddress": "Brüderstraße 13"
     },
-    "name": "Lido"
+    "name": "Kammermusik im Nicolaihaus"
    },
-   "name": "Jungle by Night",
+   "name": "KAMMERMUSIK IM NICOLAIHAUS: Tsuzumi Namikawa - \"The Spirit of Live Music\"",
    "offers": {
     "@type": "Offer",
-    "price": 0,
+    "price": "25.00",
     "priceCurrency": "EUR",
-    "url": "https://tingeltangel.berlin/shows/junglebynight",
-    "validFrom": "2027-04-16T20:00+0200"
+    "url": "https://www.feingeistmusik.de/270119-konzert-info",
+    "validFrom": "2027-01-19T19:30+0100"
    },
    "organizer": {
     "@type": "Organization",
-    "name": "TingelTangel",
-    "url": "https://rausgegangen.de/organizations/tingel-tangel-gmbh/"
+    "name": "KAMMERMUSIK IM NICOLAIHAUS",
+    "url": "https://rausgegangen.de/organizations/kammermusik-im-nicolaihaus-1/"
    },
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "Jungle By Night"
-   },
-   "startDate": "2027-04-16T20:00+0200"
-  }
- },
- "https://rausgegangen.de/events/mon-laferte-femme-fatale-tour-berlin-0/": {
-  "fetched": "2026-12-24T20:00:33+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Mon Laferte hält Widersprüche ziemlich locker zusammen: Bolero, Blues und Alternative Rock stehen bei ihr einfach nebeneinander. Für Deutschland bleibt es bei einem einzigen Termin, also eher seltene Gelegenheit als Routine 🎟️",
-   "endDate": "2027-01-24T23:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/vtallFEmTN2k2yw8a3RC_rbk-laferte-fb-eventheader10-30.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10243",
-     "streetAddress": "Uber-Platz"
-    },
-    "name": "Uber Eats Music Hall"
-   },
-   "name": "MON LAFERTE // FEMME FATALE TOUR // BERLIN",
-   "offers": {
-    "@type": "Offer",
-    "price": "60.00",
-    "priceCurrency": "EUR",
-    "url": "https://www.reservix.de/tickets-mon-laferte/bedd06484-a5ae-48c6-aceb-45c84144ef7d",
-    "validFrom": "2027-01-24T20:00+0100"
-   },
-   "organizer": {
-    "@type": "Organization",
-    "name": "RBK Fusion",
-    "url": "https://rausgegangen.de/organizations/rbk-fusion/"
-   },
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "Mon Laferte"
-   },
-   "startDate": "2027-01-24T20:00+0100"
+   "startDate": "2027-01-19T19:30+0100"
   }
  },
  "https://rausgegangen.de/events/movie2menu-presents-das-wandelnde-schloss-1/": {
@@ -834,49 +740,16 @@
    "startDate": "2027-03-19T18:30+0100"
   }
  },
- "https://rausgegangen.de/events/remote-bondage-10/": {
-  "fetched": "2026-12-24T20:00:33+01:00",
+ "https://rausgegangen.de/events/movie2menu-presents-kevin-allein-zu-haus-21/": {
+  "fetched": "2026-12-25T00:38:09+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Bei REMOTE BONDAGE teilen sich drei Sängerinnen die Bühne, begleitet von Bass und Schlagzeug. Die queerfeministische Formation kannst Du bei ihrem Konzert live erleben 🌈",
-   "endDate": "2027-11-19T06:00+0100",
+   "description": "Zwischen Kindheitserinnerung und Menüfolge läuft Kevin wieder durchs Haus, und die Teller kommen passend zur Szene an Deinen Platz. Kein normaler Kinoabend, eher ein Weihnachtsfilm mit Gängen und feuchter Banditenenergie 🍿",
+   "endDate": "2026-12-29T05:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://rausgegangen.s3.amazonaws.com/za7pw5e2e5oc.jpeg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10999",
-     "streetAddress": "Oranienstraße 190"
-    },
-    "name": "SO36 Sub Opus 36 e.V."
-   },
-   "name": "REMOTE BONDAGE",
-   "offers": {
-    "@type": "Offer",
-    "price": "32.50",
-    "priceCurrency": "EUR",
-    "url": "https://www.so36.com/produkte/103800-tickets-remote-bondage-so36-berlin-am-18-11-2027?utm_source=tt_rausgegangen_sync",
-    "validFrom": "2027-11-18T20:00+0100"
-   },
-   "startDate": "2027-11-18T20:00+0100"
-  }
- },
- "https://rausgegangen.de/events/skyline-bling-silvester-auf-dem-klunkerkranich-2026-0/": {
-  "fetched": "2026-12-24T20:00:33+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "895 Stufen vor Mitternacht, dann stehst Du zwischen drei Floors und einmal komplett Feuerwerk rundherum. Tickets gibt es nur im Vorverkauf, also kein spontanes Hochlaufen in Glitzer 🪩",
-   "endDate": "2027-01-01T07:30+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/X003uvlQSUpFrX70kn6f_kk-nye26-rausgegangen.jpg"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/PLKz2h38RG6t1kk16zU0_titelbildneueslogo.png"
    ],
    "location": {
     "@type": "Place",
@@ -885,54 +758,73 @@
      "addressCountry": "DE",
      "addressLocality": "Berlin",
      "postalCode": "12043",
-     "streetAddress": "Karl-Marx-Straße 66"
+     "streetAddress": "Ganghoferstraße 10"
     },
-    "name": "KLUNKERKRANICH"
+    "name": "Cherry on Top"
    },
-   "name": "SKYLINE BLING  * Silvester auf dem  Klunkerkranich 2026",
+   "name": "Movie2Menu presents: Kevin - Allein zu Haus",
    "offers": {
     "@type": "AggregateOffer",
     "highPrice": null,
     "lowPrice": null,
-    "offerCount": 3,
+    "offerCount": 4,
     "offers": [
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
-      "name": "Phase 1",
-      "price": "48.30",
+      "name": "Plant Based + Mit Alkohol",
+      "price": "158.54",
       "priceCurrency": "EUR"
      },
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
-      "name": "Phase 2",
-      "price": "53.60",
+      "name": "Plant Based + Ohne Alkohol",
+      "price": "158.54",
       "priceCurrency": "EUR"
      },
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
-      "name": "After Fireworks – Party Ticket",
-      "price": "19.68",
+      "name": "Mit Alkohol",
+      "price": "158.54",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Ohne Alkohol",
+      "price": "158.54",
       "priceCurrency": "EUR"
      }
     ],
     "priceCurrency": "EUR"
    },
-   "startDate": "2026-12-31T19:00+0100"
+   "organizer": [
+    {
+     "@type": "Organization",
+     "name": "Movie2Menu",
+     "url": "https://rausgegangen.de/organizations/movie2menu/"
+    },
+    {
+     "@type": "Organization",
+     "name": "Team - Leif Lüdtke & Paul Rost GbR",
+     "url": "https://rausgegangen.de/organizations/p-team-leif-ludtke-paul-rost-gbr/"
+    }
+   ],
+   "startDate": "2026-12-28T18:30+0100"
   }
  },
- "https://rausgegangen.de/events/tati-comedy---die-stand-up-comedy-show-41/": {
-  "fetched": "2026-12-24T20:00:33+01:00",
+ "https://rausgegangen.de/events/movie2menu-x-caramia-presents-goodfellas-2/": {
+  "fetched": "2026-12-25T00:38:09+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "LIVE Stand Up Comedy in der schönsten Ecke Berlins - dem Prenzlauer Berg.Wir präsentieren euch einen Mix aus erfahrenen Profi-Comedians und den heißesten Newcomern der Berliner Comedy-Szene.Das Ticket muss nicht ausgedruckt werden.Egal wer an diesem Abend auf der Bühne steht - euch erwartet absolut authentische Stand Up Comedy nach amerikanischem Vorbild!Der Einlass wird bis 5 Minuten nach Showbeginn gewährt.--Location--Der \"Comedyflash - Club\" in der Metzer Str. 2 im Prenzlauer Berg ist zwei Fußminuten entfernt von der U2 Station “Senefelder Platz”. Die Bar bietet die perfekte Atmosphäre für einen gelungenen Comedyabend. Eine gemütliche Einrichtung, freundliches Personal und gute Getränke runden dieses besondere Comedyevent für dich ab.Comedyflash - Der Standup ClubMetzer Str. 2, 10405 Berlin",
-   "endDate": "2026-12-25T20:30+0100",
+   "description": "Was auf dem Teller liegt, richtet sich nach dem Film. Bei Goodfellas bekommst Du ein eigens zusammengestelltes Mehrgangmenü, dessen Gänge passend zu ausgewählten Szenen serviert werden 🍿",
+   "endDate": "2027-01-18T05:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/gqlLXG8iSYKiUDo8pXMy_tati-comedy-club-berliner-stand-up-nacht.png"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/8093783e8dfc4825bcdc8fbb81f9262b_goodfellas.png"
    ],
    "location": {
     "@type": "Place",
@@ -940,12 +832,94 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10405",
-     "streetAddress": "Metzer Straße 2"
+     "postalCode": "10781",
+     "streetAddress": "Goltzstraße 32"
     },
-    "name": "Tati goes Underground"
+    "name": "studio32"
    },
-   "name": "Tati Comedy _ Die Stand Up Comedy Show",
+   "name": "Movie2Menu presents: Goodfellas - Special Edition",
+   "offers": {
+    "@type": "AggregateOffer",
+    "highPrice": null,
+    "lowPrice": null,
+    "offerCount": 5,
+    "offers": [
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Plant Based mit Alkohol",
+      "price": "129.98",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Plant Based ohne Alkohol",
+      "price": "129.98",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Klassisch mit Alkohol",
+      "price": "129.98",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Klassisch ohne Alkohol",
+      "price": "129.98",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Getränkepauschale",
+      "price": "28.56",
+      "priceCurrency": "EUR"
+     }
+    ],
+    "priceCurrency": "EUR"
+   },
+   "organizer": [
+    {
+     "@type": "Organization",
+     "name": "Movie2Menu",
+     "url": "https://rausgegangen.de/organizations/movie2menu/"
+    },
+    {
+     "@type": "Organization",
+     "name": "Team - Movie2Menu GmbH",
+     "url": "https://rausgegangen.de/organizations/p-team-movie2menu-gmbh/"
+    }
+   ],
+   "startDate": "2027-01-17T18:30+0100"
+  }
+ },
+ "https://rausgegangen.de/events/speed-dating-berlin-20-35-jahre-2/": {
+  "fetched": "2026-12-25T00:38:09+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Was fragst Du jemanden, den Du gerade erst kennengelernt hast? Bei dieser Ausgabe fürs heterosexuelle Dating bekommst Du Anregungen für die kurzen Gespräche, falls Dir der Einstieg schwerfällt 👀",
+   "endDate": "2027-01-19T23:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/YHsOcABSsCHTKph7xjgw_speeddating260806templatebannerapp-1-1.png"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10625",
+     "streetAddress": "Kantstraße 127"
+    },
+    "name": "Dufte Berlin"
+   },
+   "name": "SPEED DATING Berlin | 20 - 35 Jahre",
    "offers": {
     "@type": "AggregateOffer",
     "highPrice": null,
@@ -955,21 +929,33 @@
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
-      "name": "Regulär",
-      "price": "20.00",
+      "name": "Ticket | Ich bin ein Mann",
+      "price": "24.90",
       "priceCurrency": "EUR"
      },
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
-      "name": "early bird",
-      "price": "16.00",
+      "name": "Ticket | Ich bin eine Frau",
+      "price": "24.90",
       "priceCurrency": "EUR"
      }
     ],
     "priceCurrency": "EUR"
    },
-   "startDate": "2026-12-25T19:00+0100"
+   "organizer": [
+    {
+     "@type": "Organization",
+     "name": "Rausgegangen Events",
+     "url": "https://rausgegangen.de/organizations/rausgegangen-events/"
+    },
+    {
+     "@type": "Organization",
+     "name": "Speed Dating by Rausgegangen",
+     "url": "https://rausgegangen.de/organizations/speed-dating-by-rausgegangen/"
+    }
+   ],
+   "startDate": "2027-01-19T19:30+0100"
   }
  },
  "https://rausgegangen.de/events/tati-comedy---die-stand-up-comedy-show-42/": {
@@ -1019,48 +1005,6 @@
     "priceCurrency": "EUR"
    },
    "startDate": "2026-12-26T19:00+0100"
-  }
- },
- "https://rausgegangen.de/events/the-chemical-brothers-1/": {
-  "fetched": "2026-12-24T20:00:33+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Angefangen haben Tom Rowlands und Ed Simons als DJs auf Undergroundpartys. Heute kannst Du die beiden als The Chemical Brothers auf der Bühne erleben, mit elektronischer Musik und psychedelischen Bildern ⚡",
-   "endDate": "2027-08-06T22:00+0200",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/c670b0b4107247168c22e2ce29f74f53_chemical-brothers_germany_v2_16-9.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "13599",
-     "streetAddress": "Am Juliusturm 64"
-    },
-    "name": "Zitadelle Spandau"
-   },
-   "name": "The Chemical Brothers",
-   "offers": {
-    "@type": "Offer",
-    "price": "53.00",
-    "priceCurrency": "EUR",
-    "url": "https://tingeltangel.berlin/shows/thechemicalbrothers",
-    "validFrom": "2027-08-06T20:00+0200"
-   },
-   "organizer": {
-    "@type": "Organization",
-    "name": "TingelTangel",
-    "url": "https://rausgegangen.de/organizations/tingel-tangel-gmbh/"
-   },
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "The Chemical Brothers"
-   },
-   "startDate": "2027-08-06T20:00+0200"
   }
  }
 }

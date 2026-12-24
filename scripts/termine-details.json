@@ -1,11 +1,11 @@
 {
- "https://rausgegangen.de/events/blackblock-by-moderat-0/": {
-  "fetched": "2026-12-24T00:17:16+01:00",
+ "https://rausgegangen.de/events/blackblock-by-moderat-6/": {
+  "fetched": "2026-12-24T04:30:29+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
    "description": "Der Klang erreicht Dich aus allen Richtungen. Für BLACKBLOCK lösen Moderat die übliche Trennung zwischen sich und dem Publikum auf und teilen den Raum mit ihren Gästen 👀",
-   "endDate": "2027-10-01T22:00+0200",
+   "endDate": "2027-10-10T22:00+0200",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
     "https://s3.eu-central-1.amazonaws.com/rausgegangen/4c5427a734514e7aba3f65e4a68a56ee_blackblock_facebook_1920x1080.jpg"
@@ -26,55 +26,13 @@
     "@type": "Offer",
     "price": 0,
     "priceCurrency": "EUR",
-    "url": "https://blackblock.live/",
-    "validFrom": "2027-10-01T20:00+0200"
+    "validFrom": "2027-10-10T20:00+0200"
    },
-   "organizer": {
-    "@type": "Organization",
-    "name": "TingelTangel",
-    "url": "https://rausgegangen.de/organizations/tingel-tangel-gmbh/"
-   },
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "MODERAT"
-   },
-   "startDate": "2027-10-01T20:00+0200"
-  }
- },
- "https://rausgegangen.de/events/blackblock-by-moderat-8/": {
-  "fetched": "2026-12-24T00:17:16+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Der Klang erreicht Dich aus allen Richtungen. Für BLACKBLOCK lösen Moderat die übliche Trennung zwischen sich und dem Publikum auf und teilen den Raum mit ihren Gästen 👀",
-   "endDate": "2027-10-15T22:00+0200",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/4c5427a734514e7aba3f65e4a68a56ee_blackblock_facebook_1920x1080.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "12435",
-     "streetAddress": "Eichenstraße 4"
-    },
-    "name": "BLACKBLOCK"
-   },
-   "name": "BLACKBLOCK by MODERAT",
-   "offers": {
-    "@type": "Offer",
-    "price": 0,
-    "priceCurrency": "EUR",
-    "validFrom": "2027-10-15T20:00+0200"
-   },
-   "startDate": "2027-10-15T20:00+0200"
+   "startDate": "2027-10-10T20:00+0200"
   }
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-0/": {
-  "fetched": "2026-12-23T19:00:09+01:00",
+  "fetched": "2026-12-24T04:30:29+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -112,7 +70,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-23T19:00:09+01:00",
+  "fetched": "2026-12-24T04:30:29+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -150,7 +108,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-23T19:00:09+01:00",
+  "fetched": "2026-12-24T04:30:29+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -188,7 +146,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-23T19:00:09+01:00",
+  "fetched": "2026-12-24T04:30:29+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -226,7 +184,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-23T19:00:09+01:00",
+  "fetched": "2026-12-24T04:30:29+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -264,7 +222,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-23T19:00:09+01:00",
+  "fetched": "2026-12-24T04:30:29+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -302,7 +260,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-23T19:00:09+01:00",
+  "fetched": "2026-12-24T04:30:29+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -340,7 +298,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-4/": {
-  "fetched": "2026-12-23T19:00:09+01:00",
+  "fetched": "2026-12-24T04:30:29+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -378,7 +336,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-5/": {
-  "fetched": "2026-12-23T19:00:09+01:00",
+  "fetched": "2026-12-24T04:30:29+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -416,7 +374,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/duct-tape-11/": {
-  "fetched": "2026-12-23T19:00:09+01:00",
+  "fetched": "2026-12-24T04:30:29+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -455,8 +413,57 @@
   "tickets": "duct-tape-11",
   "tickets_ok": false
  },
+ "https://rausgegangen.de/events/food-footage-notes-on-remembering-0/": {
+  "fetched": "2026-12-24T04:30:29+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Was bleibt von einem Leben unter politischer Verfolgung? In A Memory in Khaki erzählen fünf Menschen von ihren Erinnerungen nach der syrischen Revolution. Du kannst den Film kostenlos sehen 👀",
+   "endDate": "2027-01-28T05:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/7686bd4f4b364ec68af8a5cf30c0e866_ff_notes-on-remembering_banner.jpg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10551",
+     "streetAddress": "Siemensstraße 27"
+    },
+    "name": "ZK/U - Zentrum für Kunst und Urbanistik"
+   },
+   "name": "FOOD & FOOTAGE: Notes on Remembering",
+   "offers": {
+    "@type": "AggregateOffer",
+    "highPrice": "15.00",
+    "lowPrice": "0.00",
+    "offerCount": 2,
+    "offers": [
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "FOOD & FOOTAGE (Film inkl. Menü)",
+      "price": "15.00",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "FOOTAGE (nur Film)",
+      "price": "0.00",
+      "priceCurrency": "EUR"
+     }
+    ],
+    "priceCurrency": "EUR"
+   },
+   "startDate": "2027-01-27T18:30+0100"
+  }
+ },
  "https://rausgegangen.de/events/house-of-pride-hop-berlin-the-main-party-of-berlin-pride-0/": {
-  "fetched": "2026-12-23T19:00:09+01:00",
+  "fetched": "2026-12-24T04:30:29+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -545,16 +552,16 @@
   "tickets": "house-of-pride-hop-berlin-the-main-party-of-berlin-pride",
   "tickets_ok": true
  },
- "https://rausgegangen.de/events/lucia-tallova-deutsche-bank-artist-of-the-year-2026-100/": {
-  "fetched": "2026-12-24T00:17:16+01:00",
+ "https://rausgegangen.de/events/kammermusik-im-nicolaihaus-tsuzumi-namikawa-the-spirit-of-li-0/": {
+  "fetched": "2026-12-24T04:30:29+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Die Deutsche Bank zeichnet Lucia Tallová als „Artist of the Year“ 2026 aus. 1985 in Bratislava geboren, absolvierte Tallová ihr Studium an der dortigen Kunstakademie und erlangte 2022 internationale Bekanntheit durch ihre Teilnahme an der Biennale in Lyon. Für ihre Collagen nutzt sie Fotografien aus alten Büchern und Zeitschriften, teils kombiniert mit Fundstücken wie Möbelfragmenten und Naturmaterialien. An der Schnittstelle von Malerei, Collage und Installation entfaltet sie eine eindrucksvolle Bildsprache. Dabei befasst sie sich mit Themen wie Ökologie, verdrängten weiblichen Geschichten, Moderne, Verlust und Utopie. Ihre Auszeichnung zur „Künstlerin des Jahres“ würdigt die Relevanz von Tallovás poetischer Auseinandersetzung mit der Fragilität von Erinnerung in einer beschleunigten, digitalen Gegenwart.Eine umfangreiche Einzelpräsentation der Werke von Lucia Tallová wird ab September 2026 im PalaisPopulaire in Berlin zu sehen sein.",
-   "endDate": "2027-01-04T18:00+0100",
+   "description": "Warum klingt Musik live anders?2007 spielte der Stargeiger Joshua Bell inkognito in einer U-Bahn-Station in Washington Bach – und kaum jemand blieb stehen. Was fehlt, wenn Musik nur nebenbei läuft? Und was geschieht, wenn wir ihr wirklich begegnen?Die Pianistin Tsuzumi Namikawa hat darüber einen TEDx-Vortrag gehalten: „The Spirit of Live Music“. Im Nicolaihaus verbindet sie ihre Gedanken mit einem Klavierabend, der die Antwort hörbar macht: Die Schwingungen eines Flügels erreichen nicht nur das Ohr, sondern den ganzen Körper – und das Publikum hört nicht nur zu, es gestaltet den Abend mit. Vorwissen braucht es dafür nicht, nur die Bereitschaft, ganz da zu sein.Auf dem Programm: die Barcarolle der Französin Mel Bonis, Brahms’ späte Intermezzi op. 117 – von ihm selbst „Wiegenlieder meiner Schmerzen“ genannt –, Ravels funkelnde „Jeux d’eau“, zwei Etüden, die Lutosławski im besetzten Warschau schrieb, und Chopins dramatisches Scherzo b-Moll.Tsuzumi Namikawa, 1997 in Japan geboren und in Deutschland aufgewachsen, studiert in der Soloklasse von Ewa Kupiec in Hannover, wo sie seit 2026 auch selbst unterrichtet. Sie gewann erste Preise beim Internationalen Chopin-Wettbewerb in Marienbad und beim Premio Napolinova in Neapel; 2026 gab sie ihr Japan-Debüt mit Chopins e-Moll-Konzert in der Symphony Hall Osaka.Ein Abend für alle, die Musik nicht nur hören, sondern erleben wollen – ganz nah, im historischen Nicolaihaus.",
+   "endDate": "2027-01-19T21:30+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/eMyqnZCNSKKtma66jSjB_tallova-photo-mironota.jpg"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/12675dd500d446f6abda3a9cb5967202_namikawa-_-the-spirit-of-live-music.png"
    ],
    "location": {
     "@type": "Place",
@@ -562,52 +569,25 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10117",
-     "streetAddress": "Unter den Linden 5"
+     "postalCode": "10178",
+     "streetAddress": "Brüderstraße 13"
     },
-    "name": "PalaisPopulaire"
+    "name": "Kammermusik im Nicolaihaus"
    },
-   "name": "Lucia Tallová: Moving Clouds",
+   "name": "KAMMERMUSIK IM NICOLAIHAUS: Tsuzumi Namikawa - \"The Spirit of Live Music\"",
    "offers": {
     "@type": "Offer",
-    "price": 0,
+    "price": "25.00",
     "priceCurrency": "EUR",
-    "validFrom": "2027-01-04T11:00+0100"
+    "url": "https://www.feingeistmusik.de/270119-konzert-info",
+    "validFrom": "2027-01-19T19:30+0100"
    },
-   "startDate": "2027-01-04T11:00+0100"
-  }
- },
- "https://rausgegangen.de/events/meo-wulf-therapie-1/": {
-  "fetched": "2026-12-24T00:17:16+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Stargäst*innen: Stargäst*innen:10.01.27 Aminata Belli02.04.27 Alex Mariah Peter14.07.27 Daniel ZillmannA-Prominente müssen zur Therapie. Das ist doch klar. Zum Glück gibt es Dr. Chris Darling ‒ eine Koryphäe auf ihrem Gebiet.Einmal pro Quartal lädt Dr. Darling einen Stargast in ihre Sprechstunde. Bevor den Promis aber Tabletten verschrieben werden, ist eine gründliche Anamnese notwendig.Das Erstgespräch. Und Sie dürfen dabei zuschauen!Die Vorbereitungen auf eine Therapiesitzung sind sehr aufschlussreich, bleiben jedoch vertraulich und sind nicht für die Öffentlichkeit bestimmt.  Nur so viel: Man muss viel schlucken – und zur richtigen Zeit die richtigen Fragen stellen: Was ist geschehen? Wann war das? Und warum tut das Herz manchmal so doll weh? Eine professionelle Diagnose verlangt viel Geschick. Und wenn es gut läuft, eine Menge Zupftücher.»Therapie« war bist jetzt mit den Stargäst:innen: Désirée Nick, Katja Riemann, Jochen Schropp und addeN.",
-   "endDate": "2027-01-11T05:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/dQ1A0YarRoWP6t5eACOw_meo-wulf-therapie-foto-maya-tuulia-frank-bb.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10961",
-     "streetAddress": "Mehringdamm 34"
-    },
-    "name": "BKA Theater"
+   "organizer": {
+    "@type": "Organization",
+    "name": "KAMMERMUSIK IM NICOLAIHAUS",
+    "url": "https://rausgegangen.de/organizations/kammermusik-im-nicolaihaus-1/"
    },
-   "name": "Meo Wulf: Therapie",
-   "offers": {
-    "@type": "Offer",
-    "price": "24.00",
-    "priceCurrency": "EUR",
-    "url": "https://bka-theater-webshop.comfortticket.de/de/produktion/0d60aa6d-479d-4320-8251-af131be95f9c/528",
-    "validFrom": "2027-01-10T19:00+0100"
-   },
-   "startDate": "2027-01-10T19:00+0100"
+   "startDate": "2027-01-19T19:30+0100"
   }
  },
  "https://rausgegangen.de/events/mon-laferte-femme-fatale-tour-berlin-0/": {
@@ -652,16 +632,16 @@
    "startDate": "2027-01-24T20:00+0100"
   }
  },
- "https://rausgegangen.de/events/movie2menu-x-caramia-presents-goodfellas-2/": {
-  "fetched": "2026-12-24T00:17:16+01:00",
+ "https://rausgegangen.de/events/movie2menu-presents-herr-der-ringe-film-3/": {
+  "fetched": "2026-12-24T04:30:29+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Was auf dem Teller liegt, richtet sich nach dem Film. Bei Goodfellas bekommst Du ein eigens zusammengestelltes Mehrgangmenü, dessen Gänge passend zu ausgewählten Szenen serviert werden 🍿",
-   "endDate": "2027-01-18T05:00+0100",
+   "description": "Herr der Ringe (Film) – Movie2Menu Experience Begleite Frodo und die Gefährten vom grünen Auenland bis nach Mordor und schmecke jede Station ihrer Reise. Genau in dem Augenblick, in dem die Speisen und Getränke Mittelerdes auf der Leinwand erscheinen, bringen wir sie frisch an deinen Platz. Ein Kinoabend für alle Sinne. Movie2Menu ist kein klassisches Dinner, sondern ein immersives Erlebnis, bei dem Kino und Kulinarik zu einer neuen Form der Erlebnisgastronomie verschmelzen. Filmbeginn ist immer 30 Minuten nach Einlass. Einlass: 18:30 Uhr - 18:45 UhrFilmbegin: 19:00 Uhr Dauer: ca. 3 Stunden 30 Minuten Wir bieten sowohl alkoholische als auch alkoholfreie Begleitung an – bitte bei der Buchung auswählen.",
+   "endDate": "2027-05-10T06:00+0200",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/8093783e8dfc4825bcdc8fbb81f9262b_goodfellas.png"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/561f3059fe8d4337a4f570ab2ff62336_titelbild_klein.png"
    ],
    "location": {
     "@type": "Place",
@@ -674,7 +654,7 @@
     },
     "name": "studio32"
    },
-   "name": "Movie2Menu presents: Goodfellas - Special Edition",
+   "name": "Movie2Menu presents: Herr der Ringe (Film)",
    "offers": {
     "@type": "AggregateOffer",
     "highPrice": null,
@@ -731,7 +711,157 @@
      "url": "https://rausgegangen.de/organizations/p-team-movie2menu-gmbh/"
     }
    ],
-   "startDate": "2027-01-17T18:30+0100"
+   "startDate": "2027-05-09T18:00+0200"
+  }
+ },
+ "https://rausgegangen.de/events/rachel-intervention-rachel-hat-talent-25/": {
+  "fetched": "2026-12-24T04:30:29+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "RACHEL HAT TALENT ist eine musikalische Drag-Supershow mit klassischen Rachel-Lipsync Performances, Comedy und exklusiven Livesongs – alles aus der Feder von Rachel Intervention.Es geht um nicht weniger als die große Frage nach dem Künstlerdasein, den steinigen Weg zum Erfolg und um Gewissensbisse:Rachel hat zwar Talent, aber die Karriere kommt einfach nicht richtig in Fahrt. Da kommt der jungen Künstlerin ein Aufruf zu einem Talent-Casting zu Ohren und gerade recht. Rachel nimmt teil und hofft auf ihren großen Durchbruch zum Superstar.Kann die Drag Queen sich durchsetzen und das Casting für sich entscheiden?",
+   "endDate": "2027-01-15T05:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/TLiSSACMS6GiAFOd5iSh_rachel-hat-talent-foto-julian-krissel-16-9.jpg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10961",
+     "streetAddress": "Mehringdamm 34"
+    },
+    "name": "BKA Theater"
+   },
+   "name": "Rachel Intervention: RACHEL HAT TALENT",
+   "offers": {
+    "@type": "Offer",
+    "price": 0,
+    "priceCurrency": "EUR",
+    "url": "https://bka-theater-webshop.comfortticket.de/de/produktion/0d60aa6d-479d-4320-8251-af131be95f9c/432",
+    "validFrom": "2027-01-14T20:00+0100"
+   },
+   "startDate": "2027-01-14T20:00+0100"
+  }
+ },
+ "https://rausgegangen.de/events/skyline-bling-silvester-auf-dem-klunkerkranich-2026-0/": {
+  "fetched": "2026-12-24T04:30:29+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "895 Stufen vor Mitternacht, dann stehst Du zwischen drei Floors und einmal komplett Feuerwerk rundherum. Tickets gibt es nur im Vorverkauf, also kein spontanes Hochlaufen in Glitzer 🪩",
+   "endDate": "2027-01-01T07:30+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/X003uvlQSUpFrX70kn6f_kk-nye26-rausgegangen.jpg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "12043",
+     "streetAddress": "Karl-Marx-Straße 66"
+    },
+    "name": "KLUNKERKRANICH"
+   },
+   "name": "SKYLINE BLING  * Silvester auf dem  Klunkerkranich 2026",
+   "offers": {
+    "@type": "AggregateOffer",
+    "highPrice": null,
+    "lowPrice": null,
+    "offerCount": 3,
+    "offers": [
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Phase 1",
+      "price": "48.30",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Phase 2",
+      "price": "53.60",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "After Fireworks – Party Ticket",
+      "price": "19.68",
+      "priceCurrency": "EUR"
+     }
+    ],
+    "priceCurrency": "EUR"
+   },
+   "startDate": "2026-12-31T19:00+0100"
+  }
+ },
+ "https://rausgegangen.de/events/speed-dating-berlin-20-35-jahre-2/": {
+  "fetched": "2026-12-24T04:30:29+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Was fragst Du jemanden, den Du gerade erst kennengelernt hast? Bei dieser Ausgabe fürs heterosexuelle Dating bekommst Du Anregungen für die kurzen Gespräche, falls Dir der Einstieg schwerfällt 👀",
+   "endDate": "2027-01-19T23:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/YHsOcABSsCHTKph7xjgw_speeddating260806templatebannerapp-1-1.png"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10625",
+     "streetAddress": "Kantstraße 127"
+    },
+    "name": "Dufte Berlin"
+   },
+   "name": "SPEED DATING Berlin | 20 - 35 Jahre",
+   "offers": {
+    "@type": "AggregateOffer",
+    "highPrice": null,
+    "lowPrice": null,
+    "offerCount": 2,
+    "offers": [
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Ticket | Ich bin ein Mann",
+      "price": "24.90",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Ticket | Ich bin eine Frau",
+      "price": "24.90",
+      "priceCurrency": "EUR"
+     }
+    ],
+    "priceCurrency": "EUR"
+   },
+   "organizer": [
+    {
+     "@type": "Organization",
+     "name": "Rausgegangen Events",
+     "url": "https://rausgegangen.de/organizations/rausgegangen-events/"
+    },
+    {
+     "@type": "Organization",
+     "name": "Speed Dating by Rausgegangen",
+     "url": "https://rausgegangen.de/organizations/speed-dating-by-rausgegangen/"
+    }
+   ],
+   "startDate": "2027-01-19T19:30+0100"
   }
  }
 }

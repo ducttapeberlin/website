@@ -1,11 +1,11 @@
 {
- "https://rausgegangen.de/events/blackblock-by-moderat-7/": {
-  "fetched": "2026-12-25T00:38:09+01:00",
+ "https://rausgegangen.de/events/blackblock-by-moderat-0/": {
+  "fetched": "2026-12-25T07:32:13+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
    "description": "Der Klang erreicht Dich aus allen Richtungen. Für BLACKBLOCK lösen Moderat die übliche Trennung zwischen sich und dem Publikum auf und teilen den Raum mit ihren Gästen 👀",
-   "endDate": "2027-10-14T22:00+0200",
+   "endDate": "2027-10-01T22:00+0200",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
     "https://s3.eu-central-1.amazonaws.com/rausgegangen/4c5427a734514e7aba3f65e4a68a56ee_blackblock_facebook_1920x1080.jpg"
@@ -26,21 +26,31 @@
     "@type": "Offer",
     "price": 0,
     "priceCurrency": "EUR",
-    "validFrom": "2027-10-14T20:00+0200"
+    "url": "https://blackblock.live/",
+    "validFrom": "2027-10-01T20:00+0200"
    },
-   "startDate": "2027-10-14T20:00+0200"
+   "organizer": {
+    "@type": "Organization",
+    "name": "TingelTangel",
+    "url": "https://rausgegangen.de/organizations/tingel-tangel-gmbh/"
+   },
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "MODERAT"
+   },
+   "startDate": "2027-10-01T20:00+0200"
   }
  },
- "https://rausgegangen.de/events/bruchbude-bis-keiner-mehr-kann-tour-2027-2/": {
-  "fetched": "2026-12-24T20:00:33+01:00",
+ "https://rausgegangen.de/events/blackblock-by-moderat-6/": {
+  "fetched": "2026-12-25T07:32:13+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Bevor BRUCHBUDE eine Band waren, machten die Zwillinge Finn und Jonas als Duo Musik. Auf der Bühne hörst Du sie jetzt mit Gitarren, die ordentlich knistern ⚡",
-   "endDate": "2027-10-25T23:00+0200",
+   "description": "Der Klang erreicht Dich aus allen Richtungen. Für BLACKBLOCK lösen Moderat die übliche Trennung zwischen sich und dem Publikum auf und teilen den Raum mit ihren Gästen 👀",
+   "endDate": "2027-10-10T22:00+0200",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/a36d1c51f9934950b0483b34ccbc3e06_facebook-event-header-bruchbude-bis-keiner-mehr-kann-tour-2027-1.jpg"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/4c5427a734514e7aba3f65e4a68a56ee_blackblock_facebook_1920x1080.jpg"
    ],
    "location": {
     "@type": "Place",
@@ -48,33 +58,23 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10997",
-     "streetAddress": "Cuvrystr. 7"
+     "postalCode": "12435",
+     "streetAddress": "Eichenstraße 4"
     },
-    "name": "Lido"
+    "name": "BLACKBLOCK"
    },
-   "name": "BRUCHBUDE • BIS KEINER MEHR KANN TOUR 2027",
+   "name": "BLACKBLOCK by MODERAT",
    "offers": {
     "@type": "Offer",
-    "price": "35.10",
+    "price": 0,
     "priceCurrency": "EUR",
-    "url": "https://bruchbude.krasserstoff.com",
-    "validFrom": "2027-10-25T19:00+0200"
+    "validFrom": "2027-10-10T20:00+0200"
    },
-   "organizer": {
-    "@type": "Organization",
-    "name": "LANDSTREICHER BOOKING",
-    "url": "https://rausgegangen.de/organizations/landstreicher-booking-ah-fk3y/"
-   },
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "BRUCHBUDE"
-   },
-   "startDate": "2027-10-25T19:00+0200"
+   "startDate": "2027-10-10T20:00+0200"
   }
  },
  "https://rausgegangen.de/events/charlotte-adigery-bolis-pupul-5/": {
-  "fetched": "2026-12-25T00:38:09+01:00",
+  "fetched": "2026-12-25T07:32:13+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -116,7 +116,7 @@
   }
  },
  "https://rausgegangen.de/events/das-blaue-licht-er-i-das-blaue-licht-sie-0/": {
-  "fetched": "2026-12-25T00:38:09+01:00",
+  "fetched": "2026-12-25T07:32:13+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -149,7 +149,7 @@
   }
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-0/": {
-  "fetched": "2026-12-24T20:00:33+01:00",
+  "fetched": "2026-12-25T07:32:13+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -187,7 +187,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-24T20:00:33+01:00",
+  "fetched": "2026-12-25T07:32:13+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -225,7 +225,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-24T20:00:33+01:00",
+  "fetched": "2026-12-25T07:32:13+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -263,7 +263,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-24T20:00:33+01:00",
+  "fetched": "2026-12-25T07:32:13+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -301,7 +301,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-24T20:00:33+01:00",
+  "fetched": "2026-12-25T07:32:13+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -339,7 +339,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-24T20:00:33+01:00",
+  "fetched": "2026-12-25T07:32:13+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -377,7 +377,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-24T20:00:33+01:00",
+  "fetched": "2026-12-25T07:32:13+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -415,7 +415,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-4/": {
-  "fetched": "2026-12-24T20:00:33+01:00",
+  "fetched": "2026-12-25T07:32:13+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -453,7 +453,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-5/": {
-  "fetched": "2026-12-24T20:00:33+01:00",
+  "fetched": "2026-12-25T07:32:13+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -491,7 +491,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/duct-tape-11/": {
-  "fetched": "2026-12-24T20:00:33+01:00",
+  "fetched": "2026-12-25T07:32:13+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -531,7 +531,7 @@
   "tickets_ok": false
  },
  "https://rausgegangen.de/events/house-of-pride-hop-berlin-the-main-party-of-berlin-pride-0/": {
-  "fetched": "2026-12-24T20:00:33+01:00",
+  "fetched": "2026-12-25T07:32:13+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -619,392 +619,5 @@
   "seen": "2026-11-15T18:52:24+01:00",
   "tickets": "house-of-pride-hop-berlin-the-main-party-of-berlin-pride",
   "tickets_ok": true
- },
- "https://rausgegangen.de/events/kammermusik-im-nicolaihaus-tsuzumi-namikawa-the-spirit-of-li-0/": {
-  "fetched": "2026-12-25T00:38:09+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Warum klingt Musik live anders?2007 spielte der Stargeiger Joshua Bell inkognito in einer U-Bahn-Station in Washington Bach – und kaum jemand blieb stehen. Was fehlt, wenn Musik nur nebenbei läuft? Und was geschieht, wenn wir ihr wirklich begegnen?Die Pianistin Tsuzumi Namikawa hat darüber einen TEDx-Vortrag gehalten: „The Spirit of Live Music“. Im Nicolaihaus verbindet sie ihre Gedanken mit einem Klavierabend, der die Antwort hörbar macht: Die Schwingungen eines Flügels erreichen nicht nur das Ohr, sondern den ganzen Körper – und das Publikum hört nicht nur zu, es gestaltet den Abend mit. Vorwissen braucht es dafür nicht, nur die Bereitschaft, ganz da zu sein.Auf dem Programm: die Barcarolle der Französin Mel Bonis, Brahms’ späte Intermezzi op. 117 – von ihm selbst „Wiegenlieder meiner Schmerzen“ genannt –, Ravels funkelnde „Jeux d’eau“, zwei Etüden, die Lutosławski im besetzten Warschau schrieb, und Chopins dramatisches Scherzo b-Moll.Tsuzumi Namikawa, 1997 in Japan geboren und in Deutschland aufgewachsen, studiert in der Soloklasse von Ewa Kupiec in Hannover, wo sie seit 2026 auch selbst unterrichtet. Sie gewann erste Preise beim Internationalen Chopin-Wettbewerb in Marienbad und beim Premio Napolinova in Neapel; 2026 gab sie ihr Japan-Debüt mit Chopins e-Moll-Konzert in der Symphony Hall Osaka.Ein Abend für alle, die Musik nicht nur hören, sondern erleben wollen – ganz nah, im historischen Nicolaihaus.",
-   "endDate": "2027-01-19T21:30+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/12675dd500d446f6abda3a9cb5967202_namikawa-_-the-spirit-of-live-music.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10178",
-     "streetAddress": "Brüderstraße 13"
-    },
-    "name": "Kammermusik im Nicolaihaus"
-   },
-   "name": "KAMMERMUSIK IM NICOLAIHAUS: Tsuzumi Namikawa - \"The Spirit of Live Music\"",
-   "offers": {
-    "@type": "Offer",
-    "price": "25.00",
-    "priceCurrency": "EUR",
-    "url": "https://www.feingeistmusik.de/270119-konzert-info",
-    "validFrom": "2027-01-19T19:30+0100"
-   },
-   "organizer": {
-    "@type": "Organization",
-    "name": "KAMMERMUSIK IM NICOLAIHAUS",
-    "url": "https://rausgegangen.de/organizations/kammermusik-im-nicolaihaus-1/"
-   },
-   "startDate": "2027-01-19T19:30+0100"
-  }
- },
- "https://rausgegangen.de/events/movie2menu-presents-das-wandelnde-schloss-1/": {
-  "fetched": "2026-12-24T20:00:33+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Den Filmfiguren beim Essen zuschauen und selbst Hunger bekommen? Das muss nicht sein. Bei Movie2Menu bekommst Du zu Das wandelnde Schloss die Gerichte und Getränke passend zu den Szenen serviert 🍿",
-   "endDate": "2027-03-20T05:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/7eb0a45c0cfb4dcb88e5a1607f3f9e76_das-wandelnde-schloss_titelbild.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10781",
-     "streetAddress": "Goltzstraße 32"
-    },
-    "name": "studio32"
-   },
-   "name": "Movie2Menu presents: Das wandelnde Schloss",
-   "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": null,
-    "lowPrice": null,
-    "offerCount": 5,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Plant Based mit Alkohol",
-      "price": "129.98",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Plant Based ohne Alkohol",
-      "price": "129.98",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Klassisch mit Alkohol",
-      "price": "129.98",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Klassisch ohne Alkohol",
-      "price": "129.98",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Getränkepauschale",
-      "price": "28.56",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
-   },
-   "organizer": [
-    {
-     "@type": "Organization",
-     "name": "Movie2Menu",
-     "url": "https://rausgegangen.de/organizations/movie2menu/"
-    },
-    {
-     "@type": "Organization",
-     "name": "Team - Movie2Menu GmbH",
-     "url": "https://rausgegangen.de/organizations/p-team-movie2menu-gmbh/"
-    }
-   ],
-   "startDate": "2027-03-19T18:30+0100"
-  }
- },
- "https://rausgegangen.de/events/movie2menu-presents-kevin-allein-zu-haus-21/": {
-  "fetched": "2026-12-25T00:38:09+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Zwischen Kindheitserinnerung und Menüfolge läuft Kevin wieder durchs Haus, und die Teller kommen passend zur Szene an Deinen Platz. Kein normaler Kinoabend, eher ein Weihnachtsfilm mit Gängen und feuchter Banditenenergie 🍿",
-   "endDate": "2026-12-29T05:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/PLKz2h38RG6t1kk16zU0_titelbildneueslogo.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "12043",
-     "streetAddress": "Ganghoferstraße 10"
-    },
-    "name": "Cherry on Top"
-   },
-   "name": "Movie2Menu presents: Kevin - Allein zu Haus",
-   "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": null,
-    "lowPrice": null,
-    "offerCount": 4,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Plant Based + Mit Alkohol",
-      "price": "158.54",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Plant Based + Ohne Alkohol",
-      "price": "158.54",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Mit Alkohol",
-      "price": "158.54",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Ohne Alkohol",
-      "price": "158.54",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
-   },
-   "organizer": [
-    {
-     "@type": "Organization",
-     "name": "Movie2Menu",
-     "url": "https://rausgegangen.de/organizations/movie2menu/"
-    },
-    {
-     "@type": "Organization",
-     "name": "Team - Leif Lüdtke & Paul Rost GbR",
-     "url": "https://rausgegangen.de/organizations/p-team-leif-ludtke-paul-rost-gbr/"
-    }
-   ],
-   "startDate": "2026-12-28T18:30+0100"
-  }
- },
- "https://rausgegangen.de/events/movie2menu-x-caramia-presents-goodfellas-2/": {
-  "fetched": "2026-12-25T00:38:09+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Was auf dem Teller liegt, richtet sich nach dem Film. Bei Goodfellas bekommst Du ein eigens zusammengestelltes Mehrgangmenü, dessen Gänge passend zu ausgewählten Szenen serviert werden 🍿",
-   "endDate": "2027-01-18T05:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/8093783e8dfc4825bcdc8fbb81f9262b_goodfellas.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10781",
-     "streetAddress": "Goltzstraße 32"
-    },
-    "name": "studio32"
-   },
-   "name": "Movie2Menu presents: Goodfellas - Special Edition",
-   "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": null,
-    "lowPrice": null,
-    "offerCount": 5,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Plant Based mit Alkohol",
-      "price": "129.98",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Plant Based ohne Alkohol",
-      "price": "129.98",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Klassisch mit Alkohol",
-      "price": "129.98",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Klassisch ohne Alkohol",
-      "price": "129.98",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Getränkepauschale",
-      "price": "28.56",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
-   },
-   "organizer": [
-    {
-     "@type": "Organization",
-     "name": "Movie2Menu",
-     "url": "https://rausgegangen.de/organizations/movie2menu/"
-    },
-    {
-     "@type": "Organization",
-     "name": "Team - Movie2Menu GmbH",
-     "url": "https://rausgegangen.de/organizations/p-team-movie2menu-gmbh/"
-    }
-   ],
-   "startDate": "2027-01-17T18:30+0100"
-  }
- },
- "https://rausgegangen.de/events/speed-dating-berlin-20-35-jahre-2/": {
-  "fetched": "2026-12-25T00:38:09+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Was fragst Du jemanden, den Du gerade erst kennengelernt hast? Bei dieser Ausgabe fürs heterosexuelle Dating bekommst Du Anregungen für die kurzen Gespräche, falls Dir der Einstieg schwerfällt 👀",
-   "endDate": "2027-01-19T23:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/YHsOcABSsCHTKph7xjgw_speeddating260806templatebannerapp-1-1.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10625",
-     "streetAddress": "Kantstraße 127"
-    },
-    "name": "Dufte Berlin"
-   },
-   "name": "SPEED DATING Berlin | 20 - 35 Jahre",
-   "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": null,
-    "lowPrice": null,
-    "offerCount": 2,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Ticket | Ich bin ein Mann",
-      "price": "24.90",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Ticket | Ich bin eine Frau",
-      "price": "24.90",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
-   },
-   "organizer": [
-    {
-     "@type": "Organization",
-     "name": "Rausgegangen Events",
-     "url": "https://rausgegangen.de/organizations/rausgegangen-events/"
-    },
-    {
-     "@type": "Organization",
-     "name": "Speed Dating by Rausgegangen",
-     "url": "https://rausgegangen.de/organizations/speed-dating-by-rausgegangen/"
-    }
-   ],
-   "startDate": "2027-01-19T19:30+0100"
-  }
- },
- "https://rausgegangen.de/events/tati-comedy---die-stand-up-comedy-show-42/": {
-  "fetched": "2026-12-24T20:00:33+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "LIVE Stand Up Comedy in der schönsten Ecke Berlins - dem Prenzlauer Berg.Wir präsentieren euch einen Mix aus erfahrenen Profi-Comedians und den heißesten Newcomern der Berliner Comedy-Szene.Das Ticket muss nicht ausgedruckt werden.Egal wer an diesem Abend auf der Bühne steht - euch erwartet absolut authentische Stand Up Comedy nach amerikanischem Vorbild!Der Einlass wird bis 5 Minuten nach Showbeginn gewährt.--Location--Der \"Comedyflash - Club\" in der Metzer Str. 2 im Prenzlauer Berg ist zwei Fußminuten entfernt von der U2 Station “Senefelder Platz”. Die Bar bietet die perfekte Atmosphäre für einen gelungenen Comedyabend. Eine gemütliche Einrichtung, freundliches Personal und gute Getränke runden dieses besondere Comedyevent für dich ab.Comedyflash - Der Standup ClubMetzer Str. 2, 10405 Berlin",
-   "endDate": "2026-12-26T20:30+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/gqlLXG8iSYKiUDo8pXMy_tati-comedy-club-berliner-stand-up-nacht.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10405",
-     "streetAddress": "Metzer Straße 2"
-    },
-    "name": "Tati goes Underground"
-   },
-   "name": "Tati Comedy _ Die Stand Up Comedy Show",
-   "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": null,
-    "lowPrice": null,
-    "offerCount": 2,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "early bird",
-      "price": "16.00",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Regulär",
-      "price": "20.00",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
-   },
-   "startDate": "2026-12-26T19:00+0100"
-  }
  }
 }

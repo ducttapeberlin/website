@@ -1,11 +1,11 @@
 {
- "https://rausgegangen.de/events/blackblock-by-moderat-0/": {
-  "fetched": "2026-12-25T21:42:28+01:00",
+ "https://rausgegangen.de/events/blackblock-by-moderat-7/": {
+  "fetched": "2026-12-26T02:24:17+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
    "description": "Der Klang erreicht Dich aus allen Richtungen. Für BLACKBLOCK lösen Moderat die übliche Trennung zwischen sich und dem Publikum auf und teilen den Raum mit ihren Gästen 👀",
-   "endDate": "2027-10-01T22:00+0200",
+   "endDate": "2027-10-14T22:00+0200",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
     "https://s3.eu-central-1.amazonaws.com/rausgegangen/4c5427a734514e7aba3f65e4a68a56ee_blackblock_facebook_1920x1080.jpg"
@@ -26,28 +26,18 @@
     "@type": "Offer",
     "price": 0,
     "priceCurrency": "EUR",
-    "url": "https://blackblock.live/",
-    "validFrom": "2027-10-01T20:00+0200"
+    "validFrom": "2027-10-14T20:00+0200"
    },
-   "organizer": {
-    "@type": "Organization",
-    "name": "TingelTangel",
-    "url": "https://rausgegangen.de/organizations/tingel-tangel-gmbh/"
-   },
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "MODERAT"
-   },
-   "startDate": "2027-10-01T20:00+0200"
+   "startDate": "2027-10-14T20:00+0200"
   }
  },
- "https://rausgegangen.de/events/blackblock-by-moderat-1/": {
-  "fetched": "2026-12-25T21:42:28+01:00",
+ "https://rausgegangen.de/events/blackblock-by-moderat-8/": {
+  "fetched": "2026-12-26T02:24:17+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
    "description": "Der Klang erreicht Dich aus allen Richtungen. Für BLACKBLOCK lösen Moderat die übliche Trennung zwischen sich und dem Publikum auf und teilen den Raum mit ihren Gästen 👀",
-   "endDate": "2027-10-02T22:00+0200",
+   "endDate": "2027-10-15T22:00+0200",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
     "https://s3.eu-central-1.amazonaws.com/rausgegangen/4c5427a734514e7aba3f65e4a68a56ee_blackblock_facebook_1920x1080.jpg"
@@ -68,28 +58,18 @@
     "@type": "Offer",
     "price": 0,
     "priceCurrency": "EUR",
-    "url": "https://blackblock.live/",
-    "validFrom": "2027-10-02T20:00+0200"
+    "validFrom": "2027-10-15T20:00+0200"
    },
-   "organizer": {
-    "@type": "Organization",
-    "name": "TingelTangel",
-    "url": "https://rausgegangen.de/organizations/tingel-tangel-gmbh/"
-   },
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "MODERAT"
-   },
-   "startDate": "2027-10-02T20:00+0200"
+   "startDate": "2027-10-15T20:00+0200"
   }
  },
- "https://rausgegangen.de/events/blackblock-by-moderat-5/": {
-  "fetched": "2026-12-25T21:42:28+01:00",
+ "https://rausgegangen.de/events/blackblock-by-moderat-9/": {
+  "fetched": "2026-12-26T02:24:17+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
    "description": "Der Klang erreicht Dich aus allen Richtungen. Für BLACKBLOCK lösen Moderat die übliche Trennung zwischen sich und dem Publikum auf und teilen den Raum mit ihren Gästen 👀",
-   "endDate": "2027-10-07T22:00+0200",
+   "endDate": "2027-10-16T22:00+0200",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
     "https://s3.eu-central-1.amazonaws.com/rausgegangen/4c5427a734514e7aba3f65e4a68a56ee_blackblock_facebook_1920x1080.jpg"
@@ -110,21 +90,21 @@
     "@type": "Offer",
     "price": 0,
     "priceCurrency": "EUR",
-    "validFrom": "2027-10-07T20:00+0200"
+    "validFrom": "2027-10-16T20:00+0200"
    },
-   "startDate": "2027-10-07T20:00+0200"
+   "startDate": "2027-10-16T20:00+0200"
   }
  },
- "https://rausgegangen.de/events/blackblock-by-moderat-6/": {
-  "fetched": "2026-12-25T21:42:28+01:00",
+ "https://rausgegangen.de/events/das-blaue-licht-er-i-das-blaue-licht-sie-0/": {
+  "fetched": "2026-12-26T02:24:17+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Der Klang erreicht Dich aus allen Richtungen. Für BLACKBLOCK lösen Moderat die übliche Trennung zwischen sich und dem Publikum auf und teilen den Raum mit ihren Gästen 👀",
-   "endDate": "2027-10-10T22:00+0200",
+   "description": "Das blaue LichtDas Hexenberg Ensemble zeigt an einem einzigen Abend zweimal dasselbe Märchen: einmal aus der Perspektive eines Mannes, einmal aus der Perspektive einer Frau. Zwei Solo-Inszenierungen von je rund 30 Minuten, zwei radikal verschiedene Erzählweisen – und am Ende entscheidet das Publikum.Ein entlassener Soldat, ein magisches Licht, eine Königstochter, die Nacht für Nacht entführt wird. Das Märchen, das die Brüder Grimm als „Das blaue Licht“ und Hans Christian Andersen als „Das Feuerzeug“ erzählt haben, handelt von einem Mann, dem Unrecht geschieht – und der, kaum dass er Macht besitzt, selbst Unrecht tut. Ist er Opfer, Täter oder beides? Das Hexenberg Ensemble stellt diese Frage gleich zweimal. Der Prozess – mit Vlad Chiriac: In der ersten Fassung steht Vlad Chiriac allein auf der Bühne. Der Abend ist ein Flashback innerhalb eines Gerichtsverfahrens: Der Soldat sitzt in seiner Zelle, wird verhört, live sind die Stimmen der Zeug*innen zu hören. Schritt für Schritt setzt sich zusammen, was er getan hat. Das Stück formt kein Urteil vor – es legt die Taten offen.Das Publikum stimmt selbst ab: Wird der Soldat freigesprochen – oder landet er am Galgen?Die Nacht vor dem Urteil – mit Samia Chancrin: In der zweiten Fassung erzählt Samia Chancrin dieselbe Geschichte – als Schauspielerin, Sängerin und DJane. Sie spielt alle Figuren, allen voran den Soldaten, und erzeugt den Sound des Abends live: mit Loops, vertonten Passagen aus dem Originaltext des Märchens, eigenen Texten und Liedern. Es entsteht ein neues Format zwischen Konzert, Performance und Monolog.Ihre Fassung rückt in den Mittelpunkt, was in der Märchentradition oft unsichtbar bleibt: männlichen Übergriffe und die Verletzungen der Frauen. Sie fragt, was ein verletzter Mann mit seinem Schmerz tut, sobald er Macht hat. Gibt er ihn als Rache weiter – oder kann er ihn annehmen und die Kette durchbrechen?»Das blaue Licht« macht das Theater zum Gerichtssaal und die Zuschauer*innen zu Geschworenen – ein einmaliges Theatererlebnis über Schuld, Macht und Verantwortung.  -----Nur für Erwachsene – Zutritt ab 14 Jahren",
+   "endDate": "2027-01-16T05:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/4c5427a734514e7aba3f65e4a68a56ee_blackblock_facebook_1920x1080.jpg"
+    "https://rausgegangen.s3.amazonaws.com/uywgxanzfhiy.jpg"
    ],
    "location": {
     "@type": "Place",
@@ -132,65 +112,24 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "12435",
-     "streetAddress": "Eichenstraße 4"
+     "postalCode": "10119",
+     "streetAddress": "Schönhauser Allee 176"
     },
-    "name": "BLACKBLOCK"
+    "name": "Pfefferberg Theater"
    },
-   "name": "BLACKBLOCK by MODERAT",
+   "name": "Das blaue Licht * ER  I Das blaue Licht * SIE",
    "offers": {
     "@type": "Offer",
     "price": 0,
     "priceCurrency": "EUR",
-    "validFrom": "2027-10-10T20:00+0200"
+    "url": "https://pfefferberg.billeto.net/basket/event/39/2038309121",
+    "validFrom": "2027-01-15T19:30+0100"
    },
-   "startDate": "2027-10-10T20:00+0200"
-  }
- },
- "https://rausgegangen.de/events/charlotte-adigery-bolis-pupul-5/": {
-  "fetched": "2026-12-25T21:42:28+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Der Titel Mainland Madinina verweist auf die familiären Wurzeln von Charlotte Adigéry und Bolis Pupul in China und auf Martinique. Auf dem neuen Album geht es auch um Trauer und Elternschaft 👀",
-   "endDate": "2027-03-11T22:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/d60e5aba4fed494aba014a7c9c88cee3_261025_cb_tour-poster_tt_germany_16x9.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10245",
-     "streetAddress": "Revaler Straße 99"
-    },
-    "name": "Astra Kulturhaus"
-   },
-   "name": "Charlotte Adigéry & Bolis Pupul",
-   "offers": {
-    "@type": "Offer",
-    "price": 0,
-    "priceCurrency": "EUR",
-    "url": "https://tingeltangel.berlin/shows/cabp",
-    "validFrom": "2027-03-11T20:00+0100"
-   },
-   "organizer": {
-    "@type": "Organization",
-    "name": "TingelTangel",
-    "url": "https://rausgegangen.de/organizations/tingel-tangel-gmbh/"
-   },
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "Charlotte Adigéry & Bolis Pupul"
-   },
-   "startDate": "2027-03-11T20:00+0100"
+   "startDate": "2027-01-15T19:30+0100"
   }
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-0/": {
-  "fetched": "2026-12-25T15:56:35+01:00",
+  "fetched": "2026-12-26T02:24:17+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -228,7 +167,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-25T15:56:35+01:00",
+  "fetched": "2026-12-26T02:24:17+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -266,7 +205,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-25T15:56:35+01:00",
+  "fetched": "2026-12-26T02:24:17+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -304,7 +243,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-25T15:56:35+01:00",
+  "fetched": "2026-12-26T02:24:17+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -342,7 +281,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-25T15:56:35+01:00",
+  "fetched": "2026-12-26T02:24:17+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -380,7 +319,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-25T15:56:35+01:00",
+  "fetched": "2026-12-26T02:24:17+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -418,7 +357,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-25T15:56:35+01:00",
+  "fetched": "2026-12-26T02:24:17+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -456,7 +395,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-4/": {
-  "fetched": "2026-12-25T15:56:35+01:00",
+  "fetched": "2026-12-26T02:24:17+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -494,7 +433,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-5/": {
-  "fetched": "2026-12-25T15:56:35+01:00",
+  "fetched": "2026-12-26T02:24:17+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -532,7 +471,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/duct-tape-11/": {
-  "fetched": "2026-12-25T15:56:35+01:00",
+  "fetched": "2026-12-26T02:24:17+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -570,44 +509,6 @@
   "seen": "2026-11-24T22:00:41+01:00",
   "tickets": "duct-tape-11",
   "tickets_ok": false
- },
- "https://rausgegangen.de/events/esther-graf-wofur-es-sich-zu-leben-lohnt-tour-2027-10/": {
-  "fetched": "2026-12-25T21:42:28+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Pop und Rock stehen bei Esther Graf nicht auf getrennten Seiten. Auf ihrer Tour kannst Du Songs aus ihrem neuen Album „wofür es sich zu leben lohnt“ live hören 🎟️",
-   "endDate": "2027-11-25T22:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/911b4a4324ee4c80b76139481ef014fa_esther-graf_tour2027_ticket.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10245",
-     "streetAddress": "Revaler Straße 99"
-    },
-    "name": "Astra Kulturhaus"
-   },
-   "name": "Esther Graf | wofür es sich zu leben lohnt Tour 2027",
-   "offers": {
-    "@type": "Offer",
-    "price": 0,
-    "priceCurrency": "EUR",
-    "url": "https://www.prk-dreamhaus.com/talent/esther-graf",
-    "validFrom": "2027-11-25T19:00+0100"
-   },
-   "organizer": {
-    "@type": "Organization",
-    "name": "PRK Dreamhaus",
-    "url": "https://rausgegangen.de/organizations/prk-dreamhaus/"
-   },
-   "startDate": "2027-11-25T19:00+0100"
-  }
  },
  "https://rausgegangen.de/events/geheimkonzert-berlin-25-by-rausgegangen-0/": {
   "fetched": "2026-12-25T21:42:28+01:00",
@@ -690,7 +591,7 @@
   }
  },
  "https://rausgegangen.de/events/house-of-pride-hop-berlin-the-main-party-of-berlin-pride-0/": {
-  "fetched": "2026-12-25T15:56:35+01:00",
+  "fetched": "2026-12-26T02:24:17+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -779,16 +680,16 @@
   "tickets": "house-of-pride-hop-berlin-the-main-party-of-berlin-pride",
   "tickets_ok": true
  },
- "https://rausgegangen.de/events/maliiik-friends-0/": {
-  "fetched": "2026-12-25T21:42:28+01:00",
+ "https://rausgegangen.de/events/queer-speed-friending-berlin-by-rausgegangen-0/": {
+  "fetched": "2026-12-26T02:24:17+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Rap und Bass gehören bei *maliiik zusammen. Der Berliner Musiker hat mit anderen Künstler:innen das Kollektiv GOODCOMPANY. gegründet, bei *maliiik & Friends kannst Du ihn live erleben 👀",
-   "endDate": "2027-04-02T22:00+0200",
+   "description": "Die erste Frage ist oft die schwierigste. Beim queeren Speed Friending bekommst Du Gesprächsimpulse für kurze Runden mit anderen queeren Menschen und musst Dir den Einstieg nicht allein ausdenken 🌈",
+   "endDate": "2027-02-09T22:30+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/1bd6363e66f349dd9047627c7edc4e5c_maliiik_smile2_sl3py_boy.png"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/0a8e7e354a2946d6aea85e376d5bb39c_speedfriending-queer-edition-16x9-1.jpg"
    ],
    "location": {
     "@type": "Place",
@@ -796,272 +697,42 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10243",
-     "streetAddress": "Am Wriezener Bahnhof"
+     "postalCode": "10625",
+     "streetAddress": "Kantstraße 127"
     },
-    "name": "Kantine am Berghain Berlin"
+    "name": "Dufte Berlin"
    },
-   "name": "*maliiik & Friends",
+   "name": "QUEER SPEED FRIENDING Berlin by Rausgegangen",
    "offers": {
     "@type": "Offer",
-    "price": "27.50",
+    "availability": "https://schema.org/InStock",
+    "price": "19.90",
     "priceCurrency": "EUR",
-    "url": "https://chimperator-tickets.de/maliiik",
-    "validFrom": "2027-04-02T19:00+0200"
-   },
-   "organizer": {
-    "@type": "Organization",
-    "name": "Chimperator Live GmbH - Touring",
-    "url": "https://rausgegangen.de/organizations/chimperator-live-gmbh-touring/"
-   },
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "*maliiik"
-   },
-   "startDate": "2027-04-02T19:00+0200"
-  }
- },
- "https://rausgegangen.de/events/movie2menu-presents-harry-potter-und-die-kammer-des-schrecke-4/": {
-  "fetched": "2026-12-25T21:42:28+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Harry Potter und die Kammer des Schreckens – Movie2Menu Experience Begleite Harry, Ron und Hermine zurück nach Hogwarts, wenn sich die Kammer des Schreckens öffnet und schmecke jedes Abenteuer mit. Genau in dem Augenblick, in dem die magischen Speisen und Getränke auf der Leinwand erscheinen, bringen wir sie frisch an deinen Platz. Movie2Menu ist kein klassisches Dinner, sondern ein immersives Erlebnis, bei dem Kino und Kulinarik zu einer neuen Form der Erlebnisgastronomie verschmelzen.Filmbeginn ist immer 30 Minuten nach Einlass.Einlass: 18:30 Uhr - 18:45 UhrFilmbegin: 19:00 Uhr Dauer: ca. 3 Stunden  Wir bieten sowohl alkoholische als auch alkoholfreie Begleitung an – bitte bei der Buchung auswählen.",
-   "endDate": "2027-06-25T06:00+0200",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/779d240c5aae4608ac7897e20d785163_titelbild.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10781",
-     "streetAddress": "Goltzstraße 32"
-    },
-    "name": "studio32"
-   },
-   "name": "Movie2Menu presents: Harry Potter und die Kammer des Schreckens",
-   "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": null,
-    "lowPrice": null,
-    "offerCount": 5,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Plant Based mit Alkohol",
-      "price": "129.98",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Plant Based ohne Alkohol",
-      "price": "129.98",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Klassisch mit Alkohol",
-      "price": "129.98",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Klassisch ohne Alkohol",
-      "price": "129.98",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Getränkepauschale",
-      "price": "28.56",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
+    "url": "https://t.rausgegangen.de/tickets/queer-speed-friending-berlin-by-rausgegangen",
+    "validFrom": "2026-12-17T00:00+0100"
    },
    "organizer": [
     {
      "@type": "Organization",
-     "name": "Movie2Menu",
-     "url": "https://rausgegangen.de/organizations/movie2menu/"
+     "name": "Rausgegangen Events",
+     "url": "https://rausgegangen.de/organizations/rausgegangen-events/"
     },
     {
      "@type": "Organization",
-     "name": "Team - Movie2Menu GmbH",
-     "url": "https://rausgegangen.de/organizations/p-team-movie2menu-gmbh/"
+     "name": "Speed Dating by Rausgegangen",
+     "url": "https://rausgegangen.de/organizations/speed-dating-by-rausgegangen/"
+    },
+    {
+     "@type": "Organization",
+     "name": "Speed Friending by Rausgegangen",
+     "url": "https://rausgegangen.de/organizations/speed-friending-by-rausgegangen/"
     }
    ],
-   "startDate": "2027-06-24T18:30+0200"
-  }
- },
- "https://rausgegangen.de/events/movie2menu-presents-kevin-allein-zu-haus-21/": {
-  "fetched": "2026-12-25T21:42:28+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Zwischen Kindheitserinnerung und Menüfolge läuft Kevin wieder durchs Haus, und die Teller kommen passend zur Szene an Deinen Platz. Kein normaler Kinoabend, eher ein Weihnachtsfilm mit Gängen und feuchter Banditenenergie 🍿",
-   "endDate": "2026-12-29T05:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/PLKz2h38RG6t1kk16zU0_titelbildneueslogo.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "12043",
-     "streetAddress": "Ganghoferstraße 10"
-    },
-    "name": "Cherry on Top"
-   },
-   "name": "Movie2Menu presents: Kevin - Allein zu Haus",
-   "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": null,
-    "lowPrice": null,
-    "offerCount": 4,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Plant Based + Mit Alkohol",
-      "price": "158.54",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Plant Based + Ohne Alkohol",
-      "price": "158.54",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Mit Alkohol",
-      "price": "158.54",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Ohne Alkohol",
-      "price": "158.54",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
-   },
-   "organizer": [
-    {
-     "@type": "Organization",
-     "name": "Movie2Menu",
-     "url": "https://rausgegangen.de/organizations/movie2menu/"
-    },
-    {
-     "@type": "Organization",
-     "name": "Team - Leif Lüdtke & Paul Rost GbR",
-     "url": "https://rausgegangen.de/organizations/p-team-leif-ludtke-paul-rost-gbr/"
-    }
-   ],
-   "startDate": "2026-12-28T18:30+0100"
-  }
- },
- "https://rausgegangen.de/events/movie2menu-x-caramia-presents-goodfellas-2/": {
-  "fetched": "2026-12-25T21:42:28+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Was auf dem Teller liegt, richtet sich nach dem Film. Bei Goodfellas bekommst Du ein eigens zusammengestelltes Mehrgangmenü, dessen Gänge passend zu ausgewählten Szenen serviert werden 🍿",
-   "endDate": "2027-01-18T05:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/8093783e8dfc4825bcdc8fbb81f9262b_goodfellas.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10781",
-     "streetAddress": "Goltzstraße 32"
-    },
-    "name": "studio32"
-   },
-   "name": "Movie2Menu presents: Goodfellas - Special Edition",
-   "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": null,
-    "lowPrice": null,
-    "offerCount": 5,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Plant Based mit Alkohol",
-      "price": "129.98",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Plant Based ohne Alkohol",
-      "price": "129.98",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Klassisch mit Alkohol",
-      "price": "129.98",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Klassisch ohne Alkohol",
-      "price": "129.98",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Getränkepauschale",
-      "price": "28.56",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
-   },
-   "organizer": [
-    {
-     "@type": "Organization",
-     "name": "Movie2Menu",
-     "url": "https://rausgegangen.de/organizations/movie2menu/"
-    },
-    {
-     "@type": "Organization",
-     "name": "Team - Movie2Menu GmbH",
-     "url": "https://rausgegangen.de/organizations/p-team-movie2menu-gmbh/"
-    }
-   ],
-   "startDate": "2027-01-17T18:30+0100"
+   "startDate": "2027-02-09T19:30+0100"
   }
  },
  "https://rausgegangen.de/events/rachel-intervention-rachel-hat-talent-25/": {
-  "fetched": "2026-12-25T15:56:35+01:00",
+  "fetched": "2026-12-26T02:24:17+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -1091,48 +762,6 @@
     "validFrom": "2027-01-14T20:00+0100"
    },
    "startDate": "2027-01-14T20:00+0100"
-  }
- },
- "https://rausgegangen.de/events/tosha-offscript-show-0/": {
-  "fetched": "2026-12-25T21:42:28+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Toshas Stimme pendelt zwischen Autotune und trockenem Flow. Bei ihrer ersten eigenen Show als Hauptact in Berlin kannst Du hören, wie sie das mit melodischem Trap verbindet 🎟️",
-   "endDate": "2027-04-29T06:00+0200",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/1ec8f2316de54f23aa9b105f4d70ba91_01_credit_keabartsch.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10999",
-     "streetAddress": "Skalitzer Str. 134"
-    },
-    "name": "Monarch"
-   },
-   "name": "tosha - OFFSCRIPT SHOW",
-   "offers": {
-    "@type": "Offer",
-    "price": "25.20",
-    "priceCurrency": "EUR",
-    "url": "https://vvk.link/4tgvt4g",
-    "validFrom": "2027-04-28T20:00+0200"
-   },
-   "organizer": {
-    "@type": "Organization",
-    "name": "eskapaden booking",
-    "url": "https://rausgegangen.de/organizations/page-for-team-eskapaden-booking-1/"
-   },
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "tosha"
-   },
-   "startDate": "2027-04-28T20:00+0200"
   }
  }
 }

@@ -1,6 +1,132 @@
 {
+ "https://rausgegangen.de/events/blackblock-by-moderat-1/": {
+  "fetched": "2026-12-26T16:47:21+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Der Klang erreicht Dich aus allen Richtungen. Für BLACKBLOCK lösen Moderat die übliche Trennung zwischen sich und dem Publikum auf und teilen den Raum mit ihren Gästen 👀",
+   "endDate": "2027-10-02T22:00+0200",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/4c5427a734514e7aba3f65e4a68a56ee_blackblock_facebook_1920x1080.jpg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "12435",
+     "streetAddress": "Eichenstraße 4"
+    },
+    "name": "BLACKBLOCK"
+   },
+   "name": "BLACKBLOCK by MODERAT",
+   "offers": {
+    "@type": "Offer",
+    "price": 0,
+    "priceCurrency": "EUR",
+    "url": "https://blackblock.live/",
+    "validFrom": "2027-10-02T20:00+0200"
+   },
+   "organizer": {
+    "@type": "Organization",
+    "name": "TingelTangel",
+    "url": "https://rausgegangen.de/organizations/tingel-tangel-gmbh/"
+   },
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "MODERAT"
+   },
+   "startDate": "2027-10-02T20:00+0200"
+  }
+ },
+ "https://rausgegangen.de/events/bruchbude-bis-keiner-mehr-kann-tour-2027-2/": {
+  "fetched": "2026-12-26T16:47:21+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Bevor BRUCHBUDE eine Band waren, machten die Zwillinge Finn und Jonas als Duo Musik. Auf der Bühne hörst Du sie jetzt mit Gitarren, die ordentlich knistern ⚡",
+   "endDate": "2027-10-25T23:00+0200",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/a36d1c51f9934950b0483b34ccbc3e06_facebook-event-header-bruchbude-bis-keiner-mehr-kann-tour-2027-1.jpg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10997",
+     "streetAddress": "Cuvrystr. 7"
+    },
+    "name": "Lido"
+   },
+   "name": "BRUCHBUDE • BIS KEINER MEHR KANN TOUR 2027",
+   "offers": {
+    "@type": "Offer",
+    "price": "35.10",
+    "priceCurrency": "EUR",
+    "url": "https://bruchbude.krasserstoff.com",
+    "validFrom": "2027-10-25T19:00+0200"
+   },
+   "organizer": {
+    "@type": "Organization",
+    "name": "LANDSTREICHER BOOKING",
+    "url": "https://rausgegangen.de/organizations/landstreicher-booking-ah-fk3y/"
+   },
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "BRUCHBUDE"
+   },
+   "startDate": "2027-10-25T19:00+0200"
+  }
+ },
+ "https://rausgegangen.de/events/charlotte-adigery-bolis-pupul-5/": {
+  "fetched": "2026-12-26T16:47:21+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Der Titel Mainland Madinina verweist auf die familiären Wurzeln von Charlotte Adigéry und Bolis Pupul in China und auf Martinique. Auf dem neuen Album geht es auch um Trauer und Elternschaft 👀",
+   "endDate": "2027-03-11T22:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/d60e5aba4fed494aba014a7c9c88cee3_261025_cb_tour-poster_tt_germany_16x9.jpg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10245",
+     "streetAddress": "Revaler Straße 99"
+    },
+    "name": "Astra Kulturhaus"
+   },
+   "name": "Charlotte Adigéry & Bolis Pupul",
+   "offers": {
+    "@type": "Offer",
+    "price": 0,
+    "priceCurrency": "EUR",
+    "url": "https://tingeltangel.berlin/shows/cabp",
+    "validFrom": "2027-03-11T20:00+0100"
+   },
+   "organizer": {
+    "@type": "Organization",
+    "name": "TingelTangel",
+    "url": "https://rausgegangen.de/organizations/tingel-tangel-gmbh/"
+   },
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "Charlotte Adigéry & Bolis Pupul"
+   },
+   "startDate": "2027-03-11T20:00+0100"
+  }
+ },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-0/": {
-  "fetched": "2026-12-26T09:49:55+01:00",
+  "fetched": "2026-12-26T16:47:21+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -38,7 +164,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-26T09:49:55+01:00",
+  "fetched": "2026-12-26T16:47:21+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -76,7 +202,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-26T09:49:55+01:00",
+  "fetched": "2026-12-26T16:47:21+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -114,7 +240,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-26T09:49:55+01:00",
+  "fetched": "2026-12-26T16:47:21+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -152,7 +278,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-26T09:49:55+01:00",
+  "fetched": "2026-12-26T16:47:21+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -190,7 +316,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-26T09:49:55+01:00",
+  "fetched": "2026-12-26T16:47:21+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -228,7 +354,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-26T09:49:55+01:00",
+  "fetched": "2026-12-26T16:47:21+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -266,7 +392,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-4/": {
-  "fetched": "2026-12-26T09:49:55+01:00",
+  "fetched": "2026-12-26T16:47:21+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -304,7 +430,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-5/": {
-  "fetched": "2026-12-26T09:49:55+01:00",
+  "fetched": "2026-12-26T16:47:21+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -342,7 +468,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/duct-tape-11/": {
-  "fetched": "2026-12-26T09:49:55+01:00",
+  "fetched": "2026-12-26T16:47:21+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -382,7 +508,7 @@
   "tickets_ok": false
  },
  "https://rausgegangen.de/events/food-footage-notes-on-remembering-0/": {
-  "fetched": "2026-12-26T09:49:55+01:00",
+  "fetched": "2026-12-26T16:47:21+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -431,7 +557,7 @@
   }
  },
  "https://rausgegangen.de/events/house-of-pride-hop-berlin-the-main-party-of-berlin-pride-0/": {
-  "fetched": "2026-12-26T09:49:55+01:00",
+  "fetched": "2026-12-26T16:47:21+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -520,16 +646,16 @@
   "tickets": "house-of-pride-hop-berlin-the-main-party-of-berlin-pride",
   "tickets_ok": true
  },
- "https://rausgegangen.de/events/movie2menu-x-caramia-presents-goodfellas-2/": {
-  "fetched": "2026-12-26T09:49:55+01:00",
+ "https://rausgegangen.de/events/jungle-by-night-20/": {
+  "fetched": "2026-12-26T16:47:21+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Was auf dem Teller liegt, richtet sich nach dem Film. Bei Goodfellas bekommst Du ein eigens zusammengestelltes Mehrgangmenü, dessen Gänge passend zu ausgewählten Szenen serviert werden 🍿",
-   "endDate": "2027-01-18T05:00+0100",
+   "description": "Endlos durch Feeds scrollen und auf Bestätigung warten: Davon erzählen Jungle by Night auf ihrem Album Bar Dancing. Zum ersten Mal hörst Du die bisher instrumentale Band dabei auch singen 👀",
+   "endDate": "2027-04-16T22:00+0200",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/8093783e8dfc4825bcdc8fbb81f9262b_goodfellas.png"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/54717896913a47f9a5cfeeb7863f9732_jbn-bdt_1920x1080_de-dates.jpg"
    ],
    "location": {
     "@type": "Place",
@@ -537,51 +663,128 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10781",
-     "streetAddress": "Goltzstraße 32"
+     "postalCode": "10997",
+     "streetAddress": "Cuvrystr. 7"
     },
-    "name": "studio32"
+    "name": "Lido"
    },
-   "name": "Movie2Menu presents: Goodfellas - Special Edition",
+   "name": "Jungle by Night",
+   "offers": {
+    "@type": "Offer",
+    "price": 0,
+    "priceCurrency": "EUR",
+    "url": "https://tingeltangel.berlin/shows/junglebynight",
+    "validFrom": "2027-04-16T20:00+0200"
+   },
+   "organizer": {
+    "@type": "Organization",
+    "name": "TingelTangel",
+    "url": "https://rausgegangen.de/organizations/tingel-tangel-gmbh/"
+   },
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "Jungle By Night"
+   },
+   "startDate": "2027-04-16T20:00+0200"
+  }
+ },
+ "https://rausgegangen.de/events/maliiik-friends-0/": {
+  "fetched": "2026-12-26T16:47:21+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Rap und Bass gehören bei *maliiik zusammen. Der Berliner Musiker hat mit anderen Künstler:innen das Kollektiv GOODCOMPANY. gegründet, bei *maliiik & Friends kannst Du ihn live erleben 👀",
+   "endDate": "2027-04-02T22:00+0200",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/1bd6363e66f349dd9047627c7edc4e5c_maliiik_smile2_sl3py_boy.png"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10243",
+     "streetAddress": "Am Wriezener Bahnhof"
+    },
+    "name": "Kantine am Berghain Berlin"
+   },
+   "name": "*maliiik & Friends",
+   "offers": {
+    "@type": "Offer",
+    "price": "27.50",
+    "priceCurrency": "EUR",
+    "url": "https://chimperator-tickets.de/maliiik",
+    "validFrom": "2027-04-02T19:00+0200"
+   },
+   "organizer": {
+    "@type": "Organization",
+    "name": "Chimperator Live GmbH - Touring",
+    "url": "https://rausgegangen.de/organizations/chimperator-live-gmbh-touring/"
+   },
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "*maliiik"
+   },
+   "startDate": "2027-04-02T19:00+0200"
+  }
+ },
+ "https://rausgegangen.de/events/movie2menu-presents-kevin-allein-zu-haus-21/": {
+  "fetched": "2026-12-26T16:47:21+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Zwischen Kindheitserinnerung und Menüfolge läuft Kevin wieder durchs Haus, und die Teller kommen passend zur Szene an Deinen Platz. Kein normaler Kinoabend, eher ein Weihnachtsfilm mit Gängen und feuchter Banditenenergie 🍿",
+   "endDate": "2026-12-29T05:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/PLKz2h38RG6t1kk16zU0_titelbildneueslogo.png"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "12043",
+     "streetAddress": "Ganghoferstraße 10"
+    },
+    "name": "Cherry on Top"
+   },
+   "name": "Movie2Menu presents: Kevin - Allein zu Haus",
    "offers": {
     "@type": "AggregateOffer",
     "highPrice": null,
     "lowPrice": null,
-    "offerCount": 5,
+    "offerCount": 4,
     "offers": [
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
-      "name": "Plant Based mit Alkohol",
-      "price": "129.98",
+      "name": "Plant Based + Mit Alkohol",
+      "price": "158.54",
       "priceCurrency": "EUR"
      },
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
-      "name": "Plant Based ohne Alkohol",
-      "price": "129.98",
+      "name": "Plant Based + Ohne Alkohol",
+      "price": "158.54",
       "priceCurrency": "EUR"
      },
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
-      "name": "Klassisch mit Alkohol",
-      "price": "129.98",
+      "name": "Mit Alkohol",
+      "price": "158.54",
       "priceCurrency": "EUR"
      },
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
-      "name": "Klassisch ohne Alkohol",
-      "price": "129.98",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Getränkepauschale",
-      "price": "28.56",
+      "name": "Ohne Alkohol",
+      "price": "158.54",
       "priceCurrency": "EUR"
      }
     ],
@@ -595,56 +798,23 @@
     },
     {
      "@type": "Organization",
-     "name": "Team - Movie2Menu GmbH",
-     "url": "https://rausgegangen.de/organizations/p-team-movie2menu-gmbh/"
+     "name": "Team - Leif Lüdtke & Paul Rost GbR",
+     "url": "https://rausgegangen.de/organizations/p-team-leif-ludtke-paul-rost-gbr/"
     }
    ],
-   "startDate": "2027-01-17T18:30+0100"
+   "startDate": "2026-12-28T18:30+0100"
   }
  },
- "https://rausgegangen.de/events/rebel-yell-last-xmas-edition-0/": {
-  "fetched": "2026-12-26T09:49:55+01:00",
+ "https://rausgegangen.de/events/remote-bondage-10/": {
+  "fetched": "2026-12-26T16:47:21+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Mainfloor: Hey my Commander (New Wave, Synthie Pop, NDW, Xmas Diamonds & Pearls)Zum Fest gönnen wir uns eine schöne Extra-Portion 80s Spirit!DJ \"Hey, my Commander\" legt uns noch einmal einen tanzbaren Wohlfühl - Teppich, gewebt aus Hits & Hymnne unseres Lieblingsjahzehnts, ergänzt um die eine oder andere Festtags- Schmonzette. Gönnt euch ein bisschen betreute rhythmische Tanzgymnastik, um die selige Trägheit der Weihnachtszeit aus den Knochen zu vertreiben! Ab 21Uhr geht s los!",
-   "endDate": "2026-12-27T05:00+0100",
+   "description": "Bei REMOTE BONDAGE teilen sich drei Sängerinnen die Bühne, begleitet von Bass und Schlagzeug. Die queerfeministische Formation kannst Du bei ihrem Konzert live erleben 🌈",
+   "endDate": "2027-11-19T06:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/5c8b0b0252c84679876eaa5b47f6687c_rebel-xmas.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10435",
-     "streetAddress": "Schönhauser Allee 36"
-    },
-    "name": "frannz club berlin"
-   },
-   "name": "Rebel Yell -🎄 (Last) XMas Edition! 🎄",
-   "offers": {
-    "@type": "Offer",
-    "price": "10.00",
-    "priceCurrency": "EUR",
-    "url": "https://shop.copilot.events/frannz/events/bc71a9cb-248c-4cde-a945-077b33912d30",
-    "validFrom": "2026-12-26T21:00+0100"
-   },
-   "startDate": "2026-12-26T21:00+0100"
-  }
- },
- "https://rausgegangen.de/events/tosha-offscript-show-0/": {
-  "fetched": "2026-12-26T09:49:55+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Toshas Stimme pendelt zwischen Autotune und trockenem Flow. Bei ihrer ersten eigenen Show als Hauptact in Berlin kannst Du hören, wie sie das mit melodischem Trap verbindet 🎟️",
-   "endDate": "2027-04-29T06:00+0200",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/1ec8f2316de54f23aa9b105f4d70ba91_01_credit_keabartsch.jpg"
+    "https://rausgegangen.s3.amazonaws.com/kjam3agvwehe.jpeg"
    ],
    "location": {
     "@type": "Place",
@@ -653,28 +823,80 @@
      "addressCountry": "DE",
      "addressLocality": "Berlin",
      "postalCode": "10999",
-     "streetAddress": "Skalitzer Str. 134"
+     "streetAddress": "Oranienstraße 190"
     },
-    "name": "Monarch"
+    "name": "SO36 Sub Opus 36 e.V."
    },
-   "name": "tosha - OFFSCRIPT SHOW",
+   "name": "REMOTE BONDAGE",
    "offers": {
     "@type": "Offer",
-    "price": "25.20",
+    "price": "32.50",
     "priceCurrency": "EUR",
-    "url": "https://vvk.link/4tgvt4g",
-    "validFrom": "2027-04-28T20:00+0200"
+    "url": "https://www.so36.com/produkte/103800-tickets-remote-bondage-so36-berlin-am-18-11-2027?utm_source=tt_rausgegangen_sync",
+    "validFrom": "2027-11-18T20:00+0100"
    },
-   "organizer": {
-    "@type": "Organization",
-    "name": "eskapaden booking",
-    "url": "https://rausgegangen.de/organizations/page-for-team-eskapaden-booking-1/"
+   "startDate": "2027-11-18T20:00+0100"
+  }
+ },
+ "https://rausgegangen.de/events/speed-dating-berlin-20-35-jahre-2/": {
+  "fetched": "2026-12-26T16:47:21+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Was fragst Du jemanden, den Du gerade erst kennengelernt hast? Bei dieser Ausgabe fürs heterosexuelle Dating bekommst Du Anregungen für die kurzen Gespräche, falls Dir der Einstieg schwerfällt 👀",
+   "endDate": "2027-01-19T23:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/YHsOcABSsCHTKph7xjgw_speeddating260806templatebannerapp-1-1.png"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10625",
+     "streetAddress": "Kantstraße 127"
+    },
+    "name": "Dufte Berlin"
    },
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "tosha"
+   "name": "SPEED DATING Berlin | 20 - 35 Jahre",
+   "offers": {
+    "@type": "AggregateOffer",
+    "highPrice": null,
+    "lowPrice": null,
+    "offerCount": 2,
+    "offers": [
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Ticket | Ich bin ein Mann",
+      "price": "24.90",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Ticket | Ich bin eine Frau",
+      "price": "24.90",
+      "priceCurrency": "EUR"
+     }
+    ],
+    "priceCurrency": "EUR"
    },
-   "startDate": "2027-04-28T20:00+0200"
+   "organizer": [
+    {
+     "@type": "Organization",
+     "name": "Rausgegangen Events",
+     "url": "https://rausgegangen.de/organizations/rausgegangen-events/"
+    },
+    {
+     "@type": "Organization",
+     "name": "Speed Dating by Rausgegangen",
+     "url": "https://rausgegangen.de/organizations/speed-dating-by-rausgegangen/"
+    }
+   ],
+   "startDate": "2027-01-19T19:30+0100"
   }
  }
 }

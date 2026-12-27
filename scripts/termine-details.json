@@ -1,6 +1,6 @@
 {
  "https://rausgegangen.de/events/blackblock-by-moderat-6/": {
-  "fetched": "2026-12-26T21:13:50+01:00",
+  "fetched": "2026-12-27T07:04:52+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -31,50 +31,8 @@
    "startDate": "2027-10-10T20:00+0200"
   }
  },
- "https://rausgegangen.de/events/bruchbude-bis-keiner-mehr-kann-tour-2027-2/": {
-  "fetched": "2026-12-27T00:48:49+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Bevor BRUCHBUDE eine Band waren, machten die Zwillinge Finn und Jonas als Duo Musik. Auf der Bühne hörst Du sie jetzt mit Gitarren, die ordentlich knistern ⚡",
-   "endDate": "2027-10-25T23:00+0200",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/a36d1c51f9934950b0483b34ccbc3e06_facebook-event-header-bruchbude-bis-keiner-mehr-kann-tour-2027-1.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10997",
-     "streetAddress": "Cuvrystr. 7"
-    },
-    "name": "Lido"
-   },
-   "name": "BRUCHBUDE • BIS KEINER MEHR KANN TOUR 2027",
-   "offers": {
-    "@type": "Offer",
-    "price": "35.10",
-    "priceCurrency": "EUR",
-    "url": "https://bruchbude.krasserstoff.com",
-    "validFrom": "2027-10-25T19:00+0200"
-   },
-   "organizer": {
-    "@type": "Organization",
-    "name": "LANDSTREICHER BOOKING",
-    "url": "https://rausgegangen.de/organizations/landstreicher-booking-ah-fk3y/"
-   },
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "BRUCHBUDE"
-   },
-   "startDate": "2027-10-25T19:00+0200"
-  }
- },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-0/": {
-  "fetched": "2026-12-27T00:48:49+01:00",
+  "fetched": "2026-12-27T07:04:52+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -112,7 +70,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-27T00:48:49+01:00",
+  "fetched": "2026-12-27T07:04:52+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -150,7 +108,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-27T00:48:49+01:00",
+  "fetched": "2026-12-27T07:04:52+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -188,7 +146,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-27T00:48:49+01:00",
+  "fetched": "2026-12-27T07:04:52+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -226,7 +184,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-27T00:48:49+01:00",
+  "fetched": "2026-12-27T07:04:52+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -264,7 +222,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-27T00:48:49+01:00",
+  "fetched": "2026-12-27T07:04:52+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -302,7 +260,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-27T00:48:49+01:00",
+  "fetched": "2026-12-27T07:04:52+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -340,7 +298,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-4/": {
-  "fetched": "2026-12-27T00:48:49+01:00",
+  "fetched": "2026-12-27T07:04:52+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -378,7 +336,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-5/": {
-  "fetched": "2026-12-27T00:48:49+01:00",
+  "fetched": "2026-12-27T07:04:52+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -416,7 +374,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/duct-tape-11/": {
-  "fetched": "2026-12-27T00:48:49+01:00",
+  "fetched": "2026-12-27T07:04:52+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -455,8 +413,57 @@
   "tickets": "duct-tape-11",
   "tickets_ok": false
  },
+ "https://rausgegangen.de/events/food-footage-notes-on-remembering-0/": {
+  "fetched": "2026-12-27T07:04:52+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Was bleibt von einem Leben unter politischer Verfolgung? In A Memory in Khaki erzählen fünf Menschen von ihren Erinnerungen nach der syrischen Revolution. Du kannst den Film kostenlos sehen 👀",
+   "endDate": "2027-01-28T05:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/7686bd4f4b364ec68af8a5cf30c0e866_ff_notes-on-remembering_banner.jpg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10551",
+     "streetAddress": "Siemensstraße 27"
+    },
+    "name": "ZK/U - Zentrum für Kunst und Urbanistik"
+   },
+   "name": "FOOD & FOOTAGE: Notes on Remembering",
+   "offers": {
+    "@type": "AggregateOffer",
+    "highPrice": "15.00",
+    "lowPrice": "0.00",
+    "offerCount": 2,
+    "offers": [
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "FOOD & FOOTAGE (Film inkl. Menü)",
+      "price": "15.00",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "FOOTAGE (nur Film)",
+      "price": "0.00",
+      "priceCurrency": "EUR"
+     }
+    ],
+    "priceCurrency": "EUR"
+   },
+   "startDate": "2027-01-27T18:30+0100"
+  }
+ },
  "https://rausgegangen.de/events/house-of-pride-hop-berlin-the-main-party-of-berlin-pride-0/": {
-  "fetched": "2026-12-27T00:48:49+01:00",
+  "fetched": "2026-12-27T07:04:52+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -545,16 +552,16 @@
   "tickets": "house-of-pride-hop-berlin-the-main-party-of-berlin-pride",
   "tickets_ok": true
  },
- "https://rausgegangen.de/events/love-at-first-slide-berlin-power-point-dating-by-rausgegange-15/": {
-  "fetched": "2026-12-27T00:48:49+01:00",
+ "https://rausgegangen.de/events/jungle-by-night-20/": {
+  "fetched": "2026-12-27T07:04:52+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Wir bringen mit LOVE AT FIRST SLIDE Dating auf die Bühne: Freund:innen stellen in kurzen Power Point Präsentationen ihre Lieblingssingle vor – charmant, humorvoll und ganz ohne Swipe. Nach den witzigen Pitches kannst du bei Speed-Dating und Barabend neue Begegnungen entdecken. 💘🎤💫",
-   "endDate": "2027-02-18T23:00+0100",
+   "description": "Endlos durch Feeds scrollen und auf Bestätigung warten: Davon erzählen Jungle by Night auf ihrem Album Bar Dancing. Zum ersten Mal hörst Du die bisher instrumentale Band dabei auch singen 👀",
+   "endDate": "2027-04-16T22:00+0200",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/G4DW5S6EQHOrXfM562GP_lafsbannerappstraight-2-5.png"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/54717896913a47f9a5cfeeb7863f9732_jbn-bdt_1920x1080_de-dates.jpg"
    ],
    "location": {
     "@type": "Place",
@@ -562,277 +569,33 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10625",
-     "streetAddress": "Kantstraße 127"
+     "postalCode": "10997",
+     "streetAddress": "Cuvrystr. 7"
     },
-    "name": "Dufte Berlin"
+    "name": "Lido"
    },
-   "name": "LOVE AT FIRST SLIDE Berlin | Power Point Dating by Rausgegangen 💖",
-   "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": "19.50",
-    "lowPrice": "10.00",
-    "offerCount": 5,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Presenterticket",
-      "price": "10.00",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Publikum Ticket | Ich bin eine hetero Frau",
-      "price": "19.50",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Publikum Ticket | Ich bin ein hetero Mann",
-      "price": "19.50",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Publikum Ticket | Ich bin queer",
-      "price": "19.50",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Mitgegangen",
-      "price": "3.80",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
-   },
-   "organizer": [
-    {
-     "@type": "Organization",
-     "name": "LOVE AT FIRST SLIDE BERLIN by Rausgegangen",
-     "url": "https://rausgegangen.de/organizations/love-at-first-slide-berlin-by-rausgegangen/"
-    },
-    {
-     "@type": "Organization",
-     "name": "LOVE AT FIRST SLIDE by Rausgegangen",
-     "url": "https://rausgegangen.de/organizations/love-at-first-slide-by-rausgegangen/"
-    }
-   ],
-   "startDate": "2027-02-18T19:00+0100"
-  }
- },
- "https://rausgegangen.de/events/maliiik-friends-0/": {
-  "fetched": "2026-12-27T00:48:49+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Rap und Bass gehören bei *maliiik zusammen. Der Berliner Musiker hat mit anderen Künstler:innen das Kollektiv GOODCOMPANY. gegründet, bei *maliiik & Friends kannst Du ihn live erleben 👀",
-   "endDate": "2027-04-02T22:00+0200",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/1bd6363e66f349dd9047627c7edc4e5c_maliiik_smile2_sl3py_boy.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10243",
-     "streetAddress": "Am Wriezener Bahnhof"
-    },
-    "name": "Kantine am Berghain Berlin"
-   },
-   "name": "*maliiik & Friends",
+   "name": "Jungle by Night",
    "offers": {
     "@type": "Offer",
-    "price": "27.50",
+    "price": 0,
     "priceCurrency": "EUR",
-    "url": "https://chimperator-tickets.de/maliiik",
-    "validFrom": "2027-04-02T19:00+0200"
+    "url": "https://tingeltangel.berlin/shows/junglebynight",
+    "validFrom": "2027-04-16T20:00+0200"
    },
    "organizer": {
     "@type": "Organization",
-    "name": "Chimperator Live GmbH - Touring",
-    "url": "https://rausgegangen.de/organizations/chimperator-live-gmbh-touring/"
+    "name": "TingelTangel",
+    "url": "https://rausgegangen.de/organizations/tingel-tangel-gmbh/"
    },
    "performer": {
     "@type": "PerformingGroup",
-    "name": "*maliiik"
+    "name": "Jungle By Night"
    },
-   "startDate": "2027-04-02T19:00+0200"
-  }
- },
- "https://rausgegangen.de/events/mental-health-mindroutineclub-willkommen-2/": {
-  "fetched": "2026-12-27T00:48:49+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Starte 2027 mit einem Raum, in dem du ankommen kannst.🌙 Donnerstagabend, 20 Uhr Du sitzt auf der Couch und denkst: Eigentlich wäre es schön, mal in Ruhe mit Menschen zu sprechen, die zuhören, ohne zu bewerten. Ohne Ratschläge, ohne Small Talk. Aber wo findet man das?Du hast viel im Kopf und niemanden, bei dem du es einfach sagen kannst, ohne dass gleich eine Lösung kommt.Das ist vollkommen normal. Und du bist damit nicht allein.Wir kümmern uns um Job, Wohnung und Kalender. Aber wo ist der Ort, an dem wir einfach mal ehrlich sagen können, wie es uns geht?🌱 Tu dir selbst was Gutes Lern den MindRoutineClub kostenlos kennen, ohne Vorwissen und ohne Druck, in einer kleinen Gruppe von bis zu 15 Personen. Starte mit Mental Health 2027 durch.💡 Warum das wichtig ist Wer sich in einer Gruppe sicher fühlt, kann offener sprechen und besser zuhören. Genau dafür legen wir hier die Grundlage.✅ Was nimmst du mit?🧭 Einen klaren Überblick, wie der MindRoutineClub funktioniert🤝 Die Grundhaltung der Gruppe: Erfahrung statt Rat, kein Urteil, Vertraulichkeit💬 Du übst direkt mit anderen, zuzuhören und von dir zu erzählen🌿 Du lernst, ein Gefühl genau zu benennen🎓 Ein erfahrener Coach führt dich durch den Abend📄 Das Material zum Mitnehmen, damit du zu Hause weitermachen kannst🌱 Du gehst danach gestärkt und mit mehr Klarheit nach Hause und hast etwas für dich getan🗓️ Warum du teilnehmen solltest Weil du die Grundhaltung nicht nur liest, sondern erlebst. Weil andere dir zeigen, wie sie es machen. Und weil ein Termin im Kalender oft der Unterschied ist, ob man etwas für sich tut oder nur darüber nachdenkt.🏡 Das ist der MindRoutineClub Der MindRoutineClub ist ein Raum für mentale Fitness in Berlin-Friedrichshain: moderierte Gruppen-Sessions, in denen du dich austauschst und Neues ausprobierst. Wir glauben, dass mentale Gesundheit nicht erst Behandlung braucht, sondern Pflege, ganz normal und im Alltag. Warm, modern und ohne Therapie-Ton. 👉 Mehr dazu auf https://mindroutineclub.de🕐 Ablauf19:55 Uhr: Treffen im Open Space, wir gehen gemeinsam in den Raum20:00 Uhr: pünktlicher Start21:30 Uhr: Ende📍 Wann und wo Dienstag, 8. Dezember 2026 und Montag, 14. Dezember 2026, jeweils 19:55 bis 21:30 Uhr Papillon Tanz, Boxhagener Str. 18, 2. HH, 1. OG, 10245 Berlin-Friedrichshain Bis zu 15 Personen⚠️ Wichtig: Bitte sei pünktlich. Wer zu spät kommt, kann leider nicht teilnehmen, weil das den Abend für alle stört. Bring dir bitte Hausschuhe oder dicke Wollsocken mit, denn im Space dürfen wir keine Straßenschuhe tragen.Der Abend ist eine Anregung für den Alltag und ersetzt keine Therapie.",
-   "endDate": "2027-01-05T21:30+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/b660f58ecc194236b384dc64f5c9762d_2026-11-19-rausgegangen-willkommen-16x9.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10245",
-     "streetAddress": "Boxhagener Straße 18"
-    },
-    "name": "MindRoutineClub Friedrichshain / Papillon Tanz"
-   },
-   "name": "Mental Health - MindRoutineClub Willkommen",
-   "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": null,
-    "lowPrice": null,
-    "offerCount": 2,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Standard",
-      "price": "0.00",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Supporter",
-      "price": "10.00",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
-   },
-   "organizer": {
-    "@type": "Organization",
-    "name": "MindRoutineClub",
-    "url": "https://rausgegangen.de/organizations/mindroutineclub/"
-   },
-   "startDate": "2027-01-05T19:55+0100"
-  }
- },
- "https://rausgegangen.de/events/meo-wulf-therapie-1/": {
-  "fetched": "2026-12-27T00:48:49+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Stargäst*innen: Stargäst*innen:10.01.27 Aminata Belli02.04.27 Alex Mariah Peter14.07.27 Daniel ZillmannA-Prominente müssen zur Therapie. Das ist doch klar. Zum Glück gibt es Dr. Chris Darling ‒ eine Koryphäe auf ihrem Gebiet.Einmal pro Quartal lädt Dr. Darling einen Stargast in ihre Sprechstunde. Bevor den Promis aber Tabletten verschrieben werden, ist eine gründliche Anamnese notwendig.Das Erstgespräch. Und Sie dürfen dabei zuschauen!Die Vorbereitungen auf eine Therapiesitzung sind sehr aufschlussreich, bleiben jedoch vertraulich und sind nicht für die Öffentlichkeit bestimmt.  Nur so viel: Man muss viel schlucken – und zur richtigen Zeit die richtigen Fragen stellen: Was ist geschehen? Wann war das? Und warum tut das Herz manchmal so doll weh? Eine professionelle Diagnose verlangt viel Geschick. Und wenn es gut läuft, eine Menge Zupftücher.»Therapie« war bist jetzt mit den Stargäst:innen: Désirée Nick, Katja Riemann, Jochen Schropp und addeN.",
-   "endDate": "2027-01-11T05:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/dQ1A0YarRoWP6t5eACOw_meo-wulf-therapie-foto-maya-tuulia-frank-bb.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10961",
-     "streetAddress": "Mehringdamm 34"
-    },
-    "name": "BKA Theater"
-   },
-   "name": "Meo Wulf: Therapie",
-   "offers": {
-    "@type": "Offer",
-    "price": "24.00",
-    "priceCurrency": "EUR",
-    "url": "https://bka-theater-webshop.comfortticket.de/de/produktion/0d60aa6d-479d-4320-8251-af131be95f9c/528",
-    "validFrom": "2027-01-10T19:00+0100"
-   },
-   "startDate": "2027-01-10T19:00+0100"
-  }
- },
- "https://rausgegangen.de/events/mon-laferte-femme-fatale-tour-berlin-0/": {
-  "fetched": "2026-12-27T00:48:49+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Mon Laferte hält Widersprüche ziemlich locker zusammen: Bolero, Blues und Alternative Rock stehen bei ihr einfach nebeneinander. Für Deutschland bleibt es bei einem einzigen Termin, also eher seltene Gelegenheit als Routine 🎟️",
-   "endDate": "2027-01-24T23:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/vtallFEmTN2k2yw8a3RC_rbk-laferte-fb-eventheader10-30.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10243",
-     "streetAddress": "Uber-Platz"
-    },
-    "name": "Uber Eats Music Hall"
-   },
-   "name": "MON LAFERTE // FEMME FATALE TOUR // BERLIN",
-   "offers": {
-    "@type": "Offer",
-    "price": "60.00",
-    "priceCurrency": "EUR",
-    "url": "https://www.reservix.de/tickets-mon-laferte/bedd06484-a5ae-48c6-aceb-45c84144ef7d",
-    "validFrom": "2027-01-24T20:00+0100"
-   },
-   "organizer": {
-    "@type": "Organization",
-    "name": "RBK Fusion",
-    "url": "https://rausgegangen.de/organizations/rbk-fusion/"
-   },
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "Mon Laferte"
-   },
-   "startDate": "2027-01-24T20:00+0100"
-  }
- },
- "https://rausgegangen.de/events/remote-bondage-10/": {
-  "fetched": "2026-12-27T00:48:49+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Bei REMOTE BONDAGE teilen sich drei Sängerinnen die Bühne, begleitet von Bass und Schlagzeug. Die queerfeministische Formation kannst Du bei ihrem Konzert live erleben 🌈",
-   "endDate": "2027-11-19T06:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://rausgegangen.s3.amazonaws.com/ugi4jhydzhtr.jpeg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10999",
-     "streetAddress": "Oranienstraße 190"
-    },
-    "name": "SO36 Sub Opus 36 e.V."
-   },
-   "name": "REMOTE BONDAGE",
-   "offers": {
-    "@type": "Offer",
-    "price": "32.50",
-    "priceCurrency": "EUR",
-    "url": "https://www.so36.com/produkte/103800-tickets-remote-bondage-so36-berlin-am-18-11-2027?utm_source=tt_rausgegangen_sync",
-    "validFrom": "2027-11-18T20:00+0100"
-   },
-   "startDate": "2027-11-18T20:00+0100"
+   "startDate": "2027-04-16T20:00+0200"
   }
  },
  "https://rausgegangen.de/events/skyline-bling-silvester-auf-dem-klunkerkranich-2026-0/": {
-  "fetched": "2026-12-27T00:48:49+01:00",
+  "fetched": "2026-12-27T07:04:52+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",

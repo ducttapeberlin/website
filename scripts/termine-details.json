@@ -1,11 +1,11 @@
 {
- "https://rausgegangen.de/events/blackblock-by-moderat-8/": {
-  "fetched": "2026-12-27T14:41:34+01:00",
+ "https://rausgegangen.de/events/blackblock-by-moderat-1/": {
+  "fetched": "2026-12-27T23:59:45+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
    "description": "Der Klang erreicht Dich aus allen Richtungen. Für BLACKBLOCK lösen Moderat die übliche Trennung zwischen sich und dem Publikum auf und teilen den Raum mit ihren Gästen 👀",
-   "endDate": "2027-10-15T22:00+0200",
+   "endDate": "2027-10-02T22:00+0200",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
     "https://s3.eu-central-1.amazonaws.com/rausgegangen/4c5427a734514e7aba3f65e4a68a56ee_blackblock_facebook_1920x1080.jpg"
@@ -26,18 +26,28 @@
     "@type": "Offer",
     "price": 0,
     "priceCurrency": "EUR",
-    "validFrom": "2027-10-15T20:00+0200"
+    "url": "https://blackblock.live/",
+    "validFrom": "2027-10-02T20:00+0200"
    },
-   "startDate": "2027-10-15T20:00+0200"
+   "organizer": {
+    "@type": "Organization",
+    "name": "TingelTangel",
+    "url": "https://rausgegangen.de/organizations/tingel-tangel-gmbh/"
+   },
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "MODERAT"
+   },
+   "startDate": "2027-10-02T20:00+0200"
   }
  },
- "https://rausgegangen.de/events/blackblock-by-moderat-9/": {
-  "fetched": "2026-12-27T19:58:27+01:00",
+ "https://rausgegangen.de/events/blackblock-by-moderat-3/": {
+  "fetched": "2026-12-27T23:59:45+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
    "description": "Der Klang erreicht Dich aus allen Richtungen. Für BLACKBLOCK lösen Moderat die übliche Trennung zwischen sich und dem Publikum auf und teilen den Raum mit ihren Gästen 👀",
-   "endDate": "2027-10-16T22:00+0200",
+   "endDate": "2027-10-08T22:00+0200",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
     "https://s3.eu-central-1.amazonaws.com/rausgegangen/4c5427a734514e7aba3f65e4a68a56ee_blackblock_facebook_1920x1080.jpg"
@@ -58,13 +68,65 @@
     "@type": "Offer",
     "price": 0,
     "priceCurrency": "EUR",
-    "validFrom": "2027-10-16T20:00+0200"
+    "url": "https://blackblock.live/",
+    "validFrom": "2027-10-08T20:00+0200"
    },
-   "startDate": "2027-10-16T20:00+0200"
+   "organizer": {
+    "@type": "Organization",
+    "name": "TingelTangel",
+    "url": "https://rausgegangen.de/organizations/tingel-tangel-gmbh/"
+   },
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "MODERAT"
+   },
+   "startDate": "2027-10-08T20:00+0200"
+  }
+ },
+ "https://rausgegangen.de/events/charlotte-adigery-bolis-pupul-5/": {
+  "fetched": "2026-12-27T23:59:45+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Der Titel Mainland Madinina verweist auf die familiären Wurzeln von Charlotte Adigéry und Bolis Pupul in China und auf Martinique. Auf dem neuen Album geht es auch um Trauer und Elternschaft 👀",
+   "endDate": "2027-03-11T22:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/d60e5aba4fed494aba014a7c9c88cee3_261025_cb_tour-poster_tt_germany_16x9.jpg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10245",
+     "streetAddress": "Revaler Straße 99"
+    },
+    "name": "Astra Kulturhaus"
+   },
+   "name": "Charlotte Adigéry & Bolis Pupul",
+   "offers": {
+    "@type": "Offer",
+    "price": 0,
+    "priceCurrency": "EUR",
+    "url": "https://tingeltangel.berlin/shows/cabp",
+    "validFrom": "2027-03-11T20:00+0100"
+   },
+   "organizer": {
+    "@type": "Organization",
+    "name": "TingelTangel",
+    "url": "https://rausgegangen.de/organizations/tingel-tangel-gmbh/"
+   },
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "Charlotte Adigéry & Bolis Pupul"
+   },
+   "startDate": "2027-03-11T20:00+0100"
   }
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-0/": {
-  "fetched": "2026-12-27T14:41:34+01:00",
+  "fetched": "2026-12-27T23:59:45+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -102,7 +164,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-27T14:41:34+01:00",
+  "fetched": "2026-12-27T23:59:45+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -140,7 +202,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-27T14:41:34+01:00",
+  "fetched": "2026-12-27T23:59:45+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -178,7 +240,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-27T14:41:34+01:00",
+  "fetched": "2026-12-27T23:59:45+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -216,7 +278,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-27T14:41:34+01:00",
+  "fetched": "2026-12-27T23:59:45+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -254,7 +316,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-27T14:41:34+01:00",
+  "fetched": "2026-12-27T23:59:45+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -292,7 +354,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-27T14:41:34+01:00",
+  "fetched": "2026-12-27T23:59:45+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -330,7 +392,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-4/": {
-  "fetched": "2026-12-27T14:41:34+01:00",
+  "fetched": "2026-12-27T23:59:45+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -368,7 +430,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-5/": {
-  "fetched": "2026-12-27T14:41:34+01:00",
+  "fetched": "2026-12-27T23:59:45+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -406,7 +468,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/duct-tape-11/": {
-  "fetched": "2026-12-27T14:41:34+01:00",
+  "fetched": "2026-12-27T23:59:45+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -445,88 +507,8 @@
   "tickets": "duct-tape-11",
   "tickets_ok": false
  },
- "https://rausgegangen.de/events/geheimkonzert-berlin-25-by-rausgegangen-0/": {
-  "fetched": "2026-12-27T19:58:27+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Na Hallo! Es ist wieder so weit: Ein Abend voller Überraschung - denn wer auf der Bühne steht, bleibt bis zum ersten Ton geheim. Wir hatten schon Blond, Berq, Ennio, Futurebae, Jassin, Anais, Katha Pauer & viele mehr zu Gast – und das schon bevor sie die großen Bühnen der Nation gestürmt haben. Also entdecke die Stars von morgen bei unseren Geheimkonzerten. 🪩",
-   "endDate": "2027-02-12T22:15+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/fa5397f4d47c4712bb1c0e6db81ca744_geheimkonzert-kv-hiphop-und-rap-edition-oval.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin"
-    },
-    "name": "Secret location"
-   },
-   "name": "Geheimkonzert Berlin | Rap & HipHop Edition",
-   "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": "27.90",
-    "lowPrice": "19.43",
-    "offerCount": 5,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "EARLY BIRD",
-      "price": "21.90",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "REGULAR",
-      "price": "25.90",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "4er FRIENDS BUNDLE",
-      "price": "19.43",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "LAST MINUTE",
-      "price": "27.90",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Mitgegangen",
-      "price": "3.80",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
-   },
-   "organizer": [
-    {
-     "@type": "Organization",
-     "name": "Rausgegangen Geheimkonzerte",
-     "url": "https://rausgegangen.de/organizations/rausgegangen-geheimkonzerte/"
-    },
-    {
-     "@type": "Organization",
-     "name": "Rausgegangen Geheimkonzerte Berlin",
-     "url": "https://rausgegangen.de/organizations/rausgegangen-geheimkonzerte-3/"
-    }
-   ],
-   "startDate": "2027-02-12T20:00+0100"
-  }
- },
  "https://rausgegangen.de/events/house-of-pride-hop-berlin-the-main-party-of-berlin-pride-0/": {
-  "fetched": "2026-12-27T14:41:34+01:00",
+  "fetched": "2026-12-27T23:59:45+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -614,143 +596,5 @@
   "seen": "2026-11-15T18:52:24+01:00",
   "tickets": "house-of-pride-hop-berlin-the-main-party-of-berlin-pride",
   "tickets_ok": true
- },
- "https://rausgegangen.de/events/movie2menu-presents-das-wandelnde-schloss-1/": {
-  "fetched": "2026-12-27T14:41:34+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Den Filmfiguren beim Essen zuschauen und selbst Hunger bekommen? Das muss nicht sein. Bei Movie2Menu bekommst Du zu Das wandelnde Schloss die Gerichte und Getränke passend zu den Szenen serviert 🍿",
-   "endDate": "2027-03-20T05:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/7eb0a45c0cfb4dcb88e5a1607f3f9e76_das-wandelnde-schloss_titelbild.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10781",
-     "streetAddress": "Goltzstraße 32"
-    },
-    "name": "studio32"
-   },
-   "name": "Movie2Menu presents: Das wandelnde Schloss",
-   "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": null,
-    "lowPrice": null,
-    "offerCount": 5,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Plant Based mit Alkohol",
-      "price": "129.98",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Plant Based ohne Alkohol",
-      "price": "129.98",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Klassisch mit Alkohol",
-      "price": "129.98",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Klassisch ohne Alkohol",
-      "price": "129.98",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Getränkepauschale",
-      "price": "28.56",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
-   },
-   "organizer": [
-    {
-     "@type": "Organization",
-     "name": "Movie2Menu",
-     "url": "https://rausgegangen.de/organizations/movie2menu/"
-    },
-    {
-     "@type": "Organization",
-     "name": "Team - Movie2Menu GmbH",
-     "url": "https://rausgegangen.de/organizations/p-team-movie2menu-gmbh/"
-    }
-   ],
-   "startDate": "2027-03-19T18:30+0100"
-  }
- },
- "https://rausgegangen.de/events/skyline-bling-silvester-auf-dem-klunkerkranich-2026-0/": {
-  "fetched": "2026-12-27T19:58:27+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "895 Stufen vor Mitternacht, dann stehst Du zwischen drei Floors und einmal komplett Feuerwerk rundherum. Tickets gibt es nur im Vorverkauf, also kein spontanes Hochlaufen in Glitzer 🪩",
-   "endDate": "2027-01-01T07:30+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/X003uvlQSUpFrX70kn6f_kk-nye26-rausgegangen.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "12043",
-     "streetAddress": "Karl-Marx-Straße 66"
-    },
-    "name": "KLUNKERKRANICH"
-   },
-   "name": "SKYLINE BLING  * Silvester auf dem  Klunkerkranich 2026",
-   "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": null,
-    "lowPrice": null,
-    "offerCount": 3,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Phase 1",
-      "price": "48.30",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Phase 2",
-      "price": "53.60",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Phase 3",
-      "price": "53.60",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
-   },
-   "startDate": "2026-12-31T19:00+0100"
-  }
  }
 }

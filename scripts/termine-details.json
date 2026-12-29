@@ -41,13 +41,13 @@
    "startDate": "2027-10-01T20:00+0200"
   }
  },
- "https://rausgegangen.de/events/blackblock-by-moderat-4/": {
-  "fetched": "2026-12-28T23:46:57+01:00",
+ "https://rausgegangen.de/events/blackblock-by-moderat-1/": {
+  "fetched": "2026-12-29T05:45:03+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
    "description": "Der Klang erreicht Dich aus allen Richtungen. Für BLACKBLOCK lösen Moderat die übliche Trennung zwischen sich und dem Publikum auf und teilen den Raum mit ihren Gästen 👀",
-   "endDate": "2027-10-09T22:00+0200",
+   "endDate": "2027-10-02T22:00+0200",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
     "https://s3.eu-central-1.amazonaws.com/rausgegangen/4c5427a734514e7aba3f65e4a68a56ee_blackblock_facebook_1920x1080.jpg"
@@ -69,7 +69,7 @@
     "price": 0,
     "priceCurrency": "EUR",
     "url": "https://blackblock.live/",
-    "validFrom": "2027-10-09T20:00+0200"
+    "validFrom": "2027-10-02T20:00+0200"
    },
    "organizer": {
     "@type": "Organization",
@@ -80,16 +80,16 @@
     "@type": "PerformingGroup",
     "name": "MODERAT"
    },
-   "startDate": "2027-10-09T20:00+0200"
+   "startDate": "2027-10-02T20:00+0200"
   }
  },
- "https://rausgegangen.de/events/blackblock-by-moderat-5/": {
-  "fetched": "2026-12-28T23:46:57+01:00",
+ "https://rausgegangen.de/events/blackblock-by-moderat-3/": {
+  "fetched": "2026-12-29T05:45:03+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
    "description": "Der Klang erreicht Dich aus allen Richtungen. Für BLACKBLOCK lösen Moderat die übliche Trennung zwischen sich und dem Publikum auf und teilen den Raum mit ihren Gästen 👀",
-   "endDate": "2027-10-07T22:00+0200",
+   "endDate": "2027-10-08T22:00+0200",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
     "https://s3.eu-central-1.amazonaws.com/rausgegangen/4c5427a734514e7aba3f65e4a68a56ee_blackblock_facebook_1920x1080.jpg"
@@ -110,73 +110,19 @@
     "@type": "Offer",
     "price": 0,
     "priceCurrency": "EUR",
-    "validFrom": "2027-10-07T20:00+0200"
+    "url": "https://blackblock.live/",
+    "validFrom": "2027-10-08T20:00+0200"
    },
-   "startDate": "2027-10-07T20:00+0200"
-  }
- },
- "https://rausgegangen.de/events/blackblock-by-moderat-6/": {
-  "fetched": "2026-12-28T23:46:57+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Der Klang erreicht Dich aus allen Richtungen. Für BLACKBLOCK lösen Moderat die übliche Trennung zwischen sich und dem Publikum auf und teilen den Raum mit ihren Gästen 👀",
-   "endDate": "2027-10-10T22:00+0200",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/4c5427a734514e7aba3f65e4a68a56ee_blackblock_facebook_1920x1080.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "12435",
-     "streetAddress": "Eichenstraße 4"
-    },
-    "name": "BLACKBLOCK"
+   "organizer": {
+    "@type": "Organization",
+    "name": "TingelTangel",
+    "url": "https://rausgegangen.de/organizations/tingel-tangel-gmbh/"
    },
-   "name": "BLACKBLOCK by MODERAT",
-   "offers": {
-    "@type": "Offer",
-    "price": 0,
-    "priceCurrency": "EUR",
-    "validFrom": "2027-10-10T20:00+0200"
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "MODERAT"
    },
-   "startDate": "2027-10-10T20:00+0200"
-  }
- },
- "https://rausgegangen.de/events/blackblock-by-moderat-8/": {
-  "fetched": "2026-12-28T23:46:57+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Der Klang erreicht Dich aus allen Richtungen. Für BLACKBLOCK lösen Moderat die übliche Trennung zwischen sich und dem Publikum auf und teilen den Raum mit ihren Gästen 👀",
-   "endDate": "2027-10-15T22:00+0200",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/4c5427a734514e7aba3f65e4a68a56ee_blackblock_facebook_1920x1080.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "12435",
-     "streetAddress": "Eichenstraße 4"
-    },
-    "name": "BLACKBLOCK"
-   },
-   "name": "BLACKBLOCK by MODERAT",
-   "offers": {
-    "@type": "Offer",
-    "price": 0,
-    "priceCurrency": "EUR",
-    "validFrom": "2027-10-15T20:00+0200"
-   },
-   "startDate": "2027-10-15T20:00+0200"
+   "startDate": "2027-10-08T20:00+0200"
   }
  },
  "https://rausgegangen.de/events/blackblock-by-moderat-9/": {
@@ -209,39 +155,6 @@
     "validFrom": "2027-10-16T20:00+0200"
    },
    "startDate": "2027-10-16T20:00+0200"
-  }
- },
- "https://rausgegangen.de/events/das-blaue-licht-er-i-das-blaue-licht-sie-0/": {
-  "fetched": "2026-12-28T23:46:57+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Das blaue LichtDas Hexenberg Ensemble zeigt an einem einzigen Abend zweimal dasselbe Märchen: einmal aus der Perspektive eines Mannes, einmal aus der Perspektive einer Frau. Zwei Solo-Inszenierungen von je rund 30 Minuten, zwei radikal verschiedene Erzählweisen – und am Ende entscheidet das Publikum.Ein entlassener Soldat, ein magisches Licht, eine Königstochter, die Nacht für Nacht entführt wird. Das Märchen, das die Brüder Grimm als „Das blaue Licht“ und Hans Christian Andersen als „Das Feuerzeug“ erzählt haben, handelt von einem Mann, dem Unrecht geschieht – und der, kaum dass er Macht besitzt, selbst Unrecht tut. Ist er Opfer, Täter oder beides? Das Hexenberg Ensemble stellt diese Frage gleich zweimal. Der Prozess – mit Vlad Chiriac: In der ersten Fassung steht Vlad Chiriac allein auf der Bühne. Der Abend ist ein Flashback innerhalb eines Gerichtsverfahrens: Der Soldat sitzt in seiner Zelle, wird verhört, live sind die Stimmen der Zeug*innen zu hören. Schritt für Schritt setzt sich zusammen, was er getan hat. Das Stück formt kein Urteil vor – es legt die Taten offen.Das Publikum stimmt selbst ab: Wird der Soldat freigesprochen – oder landet er am Galgen?Die Nacht vor dem Urteil – mit Samia Chancrin: In der zweiten Fassung erzählt Samia Chancrin dieselbe Geschichte – als Schauspielerin, Sängerin und DJane. Sie spielt alle Figuren, allen voran den Soldaten, und erzeugt den Sound des Abends live: mit Loops, vertonten Passagen aus dem Originaltext des Märchens, eigenen Texten und Liedern. Es entsteht ein neues Format zwischen Konzert, Performance und Monolog.Ihre Fassung rückt in den Mittelpunkt, was in der Märchentradition oft unsichtbar bleibt: männlichen Übergriffe und die Verletzungen der Frauen. Sie fragt, was ein verletzter Mann mit seinem Schmerz tut, sobald er Macht hat. Gibt er ihn als Rache weiter – oder kann er ihn annehmen und die Kette durchbrechen?»Das blaue Licht« macht das Theater zum Gerichtssaal und die Zuschauer*innen zu Geschworenen – ein einmaliges Theatererlebnis über Schuld, Macht und Verantwortung.  -----Nur für Erwachsene – Zutritt ab 14 Jahren",
-   "endDate": "2027-01-16T05:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://rausgegangen.s3.amazonaws.com/uywgxanzfhiy.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10119",
-     "streetAddress": "Schönhauser Allee 176"
-    },
-    "name": "Pfefferberg Theater"
-   },
-   "name": "Das blaue Licht * ER  I Das blaue Licht * SIE",
-   "offers": {
-    "@type": "Offer",
-    "price": 0,
-    "priceCurrency": "EUR",
-    "url": "https://pfefferberg.billeto.net/basket/event/39/2038309121",
-    "validFrom": "2027-01-15T19:30+0100"
-   },
-   "startDate": "2027-01-15T19:30+0100"
   }
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-0/": {
@@ -716,16 +629,16 @@
   "tickets": "house-of-pride-hop-berlin-the-main-party-of-berlin-pride",
   "tickets_ok": true
  },
- "https://rausgegangen.de/events/international-affairs-35/": {
-  "fetched": "2026-12-28T12:56:37+01:00",
+ "https://rausgegangen.de/events/mon-laferte-femme-fatale-tour-berlin-0/": {
+  "fetched": "2026-12-29T05:45:03+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Swingin ́ Playparty mit entspannter Bar - Lounge AtmosphäreDresscode: Sexy, Kinky, Fetisch Bitte Tickets an der Abendkasse kaufen.All inclusive* Getränke Paare 85€ · Herren 85€ · Damen 25€ Early Bird bis 20:00: 10€ Rabatt auf den Eintritt für Paare & FrauenInternational AffairsBerlin ist für viele der Ort, an dem plötzlich möglich wird, was zu Hause kompliziert ist.  Zu bekannt. Zu viele neugierige Augen. Keine passende Szene. Keine passenden Orte. Oder einfach keine Lust, dass Nachbarn, Kollegen oder das halbe Heimatdorf wissen, wie man seine Nächte wirklich gern verbringt.  In Berlin interessiert das niemanden. Und genau das ist ziemlich befreiend.  Bei International Affairs trifft die Berliner Szene auf Reisende, Expats, Business Traveller und neugierige Gäste aus aller Welt.  Ein Dienstagabend zwischen Bar Lounge, Whirlpool und Playgrounds – entspannt genug, um erst einmal einen Drink zu nehmen, und offen genug für alles, was sich danach entwickelt.  Man kommt ins Gespräch. Man flirtet. Man schaut sich um. Man findet sich.  Oder eben nicht.  Denn International Affairs ist keine Pflicht zum Spielen, sondern eine Einladung zur Begegnung.  Different languages. Same desires.  Manchmal ist die interessanteste internationale Begegnung eben nicht die, die im Reiseführer steht.  Open Bar • Whirlpool • Playgrounds • Swingin ́ Play Party  Bei uns gilt aktiver Konsens: Erst fragen, dann näherkommen.  Ein Nein ist ein Nein. Ein Zögern ist kein Ja. Wünsche dürfen ausgesprochen, Grenzen jederzeit gesetzt und Begegnungen jederzeit beendet werden.  What happens in Berlin doesn’t have to happen at home.   * außer Champagner & Cocktails",
-   "endDate": "2026-12-30T02:00+0100",
+   "description": "Mon Laferte hält Widersprüche ziemlich locker zusammen: Bolero, Blues und Alternative Rock stehen bei ihr einfach nebeneinander. Für Deutschland bleibt es bei einem einzigen Termin, also eher seltene Gelegenheit als Routine 🎟️",
+   "endDate": "2027-01-24T23:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/c11c40bf54164a2a956cf69e41534edb_international_affairs_rausgegangen_1920x1080_ohne_termin.jpg"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/vtallFEmTN2k2yw8a3RC_rbk-laferte-fb-eventheader10-30.jpg"
    ],
    "location": {
     "@type": "Place",
@@ -733,20 +646,144 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "12099",
-     "streetAddress": "Alt-Tempelhof 17-19"
+     "postalCode": "10243",
+     "streetAddress": "Uber-Platz"
     },
-    "name": "Insomnia Club Berlin"
+    "name": "Uber Eats Music Hall"
    },
-   "name": "International Affairs",
+   "name": "MON LAFERTE // FEMME FATALE TOUR // BERLIN",
    "offers": {
     "@type": "Offer",
-    "price": 0,
+    "price": "60.00",
     "priceCurrency": "EUR",
-    "url": "https://insomnia.berlin/lifestyle/5306",
-    "validFrom": "2026-12-29T20:00+0100"
+    "url": "https://www.reservix.de/tickets-mon-laferte/bedd06484-a5ae-48c6-aceb-45c84144ef7d",
+    "validFrom": "2027-01-24T20:00+0100"
    },
-   "startDate": "2026-12-29T20:00+0100"
+   "organizer": {
+    "@type": "Organization",
+    "name": "RBK Fusion",
+    "url": "https://rausgegangen.de/organizations/rbk-fusion/"
+   },
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "Mon Laferte"
+   },
+   "startDate": "2027-01-24T20:00+0100"
+  }
+ },
+ "https://rausgegangen.de/events/movie2menu-x-caramia-presents-goodfellas-2/": {
+  "fetched": "2026-12-29T05:45:03+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Was auf dem Teller liegt, richtet sich nach dem Film. Bei Goodfellas bekommst Du ein eigens zusammengestelltes Mehrgangmenü, dessen Gänge passend zu ausgewählten Szenen serviert werden 🍿",
+   "endDate": "2027-01-18T05:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/8093783e8dfc4825bcdc8fbb81f9262b_goodfellas.png"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10781",
+     "streetAddress": "Goltzstraße 32"
+    },
+    "name": "studio32"
+   },
+   "name": "Movie2Menu presents: Goodfellas - Special Edition",
+   "offers": {
+    "@type": "AggregateOffer",
+    "highPrice": null,
+    "lowPrice": null,
+    "offerCount": 5,
+    "offers": [
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Plant Based mit Alkohol",
+      "price": "129.98",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Plant Based ohne Alkohol",
+      "price": "129.98",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Klassisch mit Alkohol",
+      "price": "129.98",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Klassisch ohne Alkohol",
+      "price": "129.98",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Getränkepauschale",
+      "price": "28.56",
+      "priceCurrency": "EUR"
+     }
+    ],
+    "priceCurrency": "EUR"
+   },
+   "organizer": [
+    {
+     "@type": "Organization",
+     "name": "Movie2Menu",
+     "url": "https://rausgegangen.de/organizations/movie2menu/"
+    },
+    {
+     "@type": "Organization",
+     "name": "Team - Movie2Menu GmbH",
+     "url": "https://rausgegangen.de/organizations/p-team-movie2menu-gmbh/"
+    }
+   ],
+   "startDate": "2027-01-17T18:30+0100"
+  }
+ },
+ "https://rausgegangen.de/events/remote-bondage-10/": {
+  "fetched": "2026-12-29T05:45:03+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Bei REMOTE BONDAGE teilen sich drei Sängerinnen die Bühne, begleitet von Bass und Schlagzeug. Die queerfeministische Formation kannst Du bei ihrem Konzert live erleben 🌈",
+   "endDate": "2027-11-19T06:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://rausgegangen.s3.amazonaws.com/k04isbj5ydqy.jpeg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10999",
+     "streetAddress": "Oranienstraße 190"
+    },
+    "name": "SO36 Sub Opus 36 e.V."
+   },
+   "name": "REMOTE BONDAGE",
+   "offers": {
+    "@type": "Offer",
+    "price": "32.50",
+    "priceCurrency": "EUR",
+    "url": "https://www.so36.com/produkte/103800-tickets-remote-bondage-so36-berlin-am-18-11-2027?utm_source=tt_rausgegangen_sync",
+    "validFrom": "2027-11-18T20:00+0100"
+   },
+   "startDate": "2027-11-18T20:00+0100"
   }
  }
 }

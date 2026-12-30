@@ -378,7 +378,24 @@ def add_breaks(s):
         return s
     s = re.sub(r"([.!?…])(?=[A-ZÄÖÜ" + EMOJI + "])", "\\1\n\n", s)
     s = re.sub(r"([" + EMOJI + "]\ufe0f?)(?=[A-ZÄÖÜ])", "\\1\n\n", s)
-    return re.sub(r"(?<=[a-zäöüß])(?=[" + EMOJI + "] [A-ZÄÖÜ])", "\n\n", s)
+    s = re.sub(r"(?<=[a-zäöüß])(?=[" + EMOJI + "] [A-ZÄÖÜ])", "\n\n", s)
+    # Überschrift oder Zeile ohne Satzzeichen klebt am nächsten Wort ("Valentinstag mit DragAm 14. Februar",
+    # "Anytime StudiosMehr über"): klein direkt gefolgt von Groß ist ein Zeilenende. Markennamen bleiben ganz.
+    keep = {w: f"\0{i}\0" for i, w in enumerate(CAMEL_WORDS)}
+    for w, m in keep.items():
+        s = s.replace(w, m)
+    s = re.sub(r"(?<=[a-zäöüß])(?=[A-ZÄÖÜ][a-zäöüß])", "\n", s)
+    s = re.sub(r"(?<=:)(?=[A-ZÄÖÜ][a-zäöüß])", "\n", s)  # "ausklingen:Show #1"
+    s = re.sub(r"(?<=\d Uhr) (?=[A-ZÄÖÜ][a-zäöüß])", "\n", s)  # "Beginn 17 Uhr Danach bleibt …"
+    s = re.sub(r" (?=[A-Z][a-z]+: https?://)", "\n", s)  # "… Website: https://… Instagram: https://…"
+    s = re.sub(r"(?<=\w)\s+(?=(?:Präsentiert von|Presented by)\s)", "\n", s)  # "… 10961 Berlin Präsentiert von …"
+    for w, m in keep.items():
+        s = s.replace(m, w)
+    return s
+
+
+# Wörter mit Großbuchstaben in der Mitte, die add_breaks nicht trennen darf
+CAMEL_WORDS = ("OpenTable", "YouTube", "TikTok", "WhatsApp", "PayPal", "LinkedIn", "PalaisPopulaire", "DragQueen", "McDonald")
 
 
 CREW = {"EMI", "Symba", "Magda von Pfeffer"}

@@ -75,9 +75,16 @@ def esc(s):
     return html.escape(s, quote=True)
 
 
+# Eventseiten, deren englische Fassung einen anderen Namen hat (sonst gleicher Name unter /en/)
+EN_SLUGS = {"valentinstag-drag-show": "valentines-day-drag-show"}
+
+
 def own_page(url):
     """Eigene Eventseite auf ducttape.berlin: auf den englischen Seiten die englische Fassung."""
-    return SITE + "en/" + url[len(SITE):] if url.startswith(SITE) and L is EN and not url.startswith(SITE + "en/") else url
+    if url.startswith(SITE) and L is EN and not url.startswith(SITE + "en/"):
+        path = url[len(SITE):]
+        return SITE + "en/" + EN_SLUGS.get(path, path)
+    return url
 
 
 def href(url):

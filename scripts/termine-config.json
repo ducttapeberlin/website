@@ -1,6 +1,8 @@
 {
  "_hinweis": "Ergänzungen zu den Terminen von rausgegangen. Schlüssel sind die Eventseiten-Kürzel ohne die Nummer am Ende (gilt dann für alle Termine der Reihe) oder mit Nummer (nur dieser Termin).",
- "featured": {},
+ "featured": {
+  "valentinstag-drag-show-by-duct-tape-2-shows": "Valentinstag"
+ },
  "ergaenzungen": {
   "a-berlin-drag-queens-christmas-show": {
    "Einlass": "18:00",
@@ -20,6 +22,20 @@
   },
   "a-berlin-drag-queens-christmas-show-1": {
    "Ausverkauft": "ja"
+  },
+  "valentinstag-drag-show-by-duct-tape-2-shows": {
+   "Titel": "Valentinstag Drag Show",
+   "Eventseite": "https://ducttape.berlin/valentinstag-drag-show",
+   "Banner": "assets/video/vday-banner.mp4",
+   "Banner-Standbild": "assets/video/vday-banner.jpg"
+  },
+  "valentinstag-drag-show-by-duct-tape-2-shows-0": {
+   "Einlass": "16:00"
+  },
+  "valentinstag-drag-show-by-duct-tape-2-shows-1": {
+   "Beginn": "21:00",
+   "Ende": "23:00",
+   "Einlass": "20:00"
   }
  },
  "ausblenden": [],

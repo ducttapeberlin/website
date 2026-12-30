@@ -255,6 +255,10 @@ document.querySelectorAll('.xs-card').forEach(card => {
   const pick = b => {
     card.querySelectorAll('.xs-date').forEach(x => { x.classList.toggle('is-active', x === b); x.setAttribute('aria-pressed', x === b); });
     card.querySelector('.xs-day').textContent = b.dataset.day;
+    // zwei Shows am selben Tag: Uhrzeit und Einlass wechseln mit
+    const t = card.querySelector('.xs-time'), d = card.querySelector('.xs-doors');
+    if (t && b.dataset.time) t.textContent = b.dataset.time;
+    if (d && b.dataset.doors) d.textContent = b.dataset.doors;
     buy.dataset.tickets = b.dataset.slug;
     buy.href = shopUrl(b.dataset.slug);
     buy.dataset.label = b.dataset.label;

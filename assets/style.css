@@ -853,7 +853,7 @@ a.event-tag { text-decoration: none; } a.event-tag:hover { opacity: .85; }
 .xs-layout { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: clamp(24px, 3vw, 40px); align-items: start; }
 .xs-box { background: var(--ink); border: 1px solid var(--line); border-radius: 0; padding: clamp(20px, 2.4vw, 28px); }
 .xs-poster { margin: 0; }
-.xs-poster img { width: 100%; height: auto; border-radius: 0; }
+.xs-poster :is(img, video) { display: block; width: 100%; height: auto; border-radius: 0; }
 .xs-poster figcaption { margin-top: 8px; font-size: 13px; color: var(--grey); }
 .xs-title { font-size: calc((min(100vw, var(--max)) - 2 * var(--gutter) - 360px - clamp(24px, 3vw, 40px)) / 16.4); white-space: nowrap; margin: 18px 0 28px; }
 .xs-page h2 { font-size: 24px; margin: 0 0 14px; }
@@ -874,6 +874,8 @@ a.event-tag { text-decoration: none; } a.event-tag:hover { opacity: .85; }
 .xs-dates { display: flex; gap: 8px; margin-bottom: 18px; }
 .xs-date { flex: 1; padding: 9px 10px; border-radius: 0; border: 1px solid var(--line); background: transparent; color: var(--white); font: 700 15px var(--body); cursor: pointer; }
 .xs-date.is-active { background: var(--yellow); border-color: var(--yellow); color: var(--black); }
+.xs-date small { display: block; font: 600 11px var(--body); text-transform: uppercase; letter-spacing: .06em; opacity: .7; }
+.xs-desc + .xs-desc { margin-top: clamp(16px, 2vw, 24px); }
 .xs-soldout { display: block; font: 600 11px var(--body); text-transform: uppercase; letter-spacing: .06em; opacity: .7; }
 .xs-buy.is-soldout, .btn-soldout { --tape-c: var(--white); color: var(--white) !important; opacity: .6; cursor: default; pointer-events: none; }
 .xs-facts { list-style: none; margin: 0 0 20px; padding: 0; }

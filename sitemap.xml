@@ -169,6 +169,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://ducttape.berlin/en/drag-shows"/>
   </url>
   <url>
+    <loc>https://ducttape.berlin/valentinstag-drag-show</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ducttape.berlin/valentinstag-drag-show"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ducttape.berlin/en/valentines-day-drag-show"/>
+  </url>
+  <url>
+    <loc>https://ducttape.berlin/en/valentines-day-drag-show</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ducttape.berlin/valentinstag-drag-show"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ducttape.berlin/en/valentines-day-drag-show"/>
+  </url>
+  <url>
     <loc>https://ducttape.berlin/christmas-show</loc>
     <lastmod>2026-10-21</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://ducttape.berlin/christmas-show"/>

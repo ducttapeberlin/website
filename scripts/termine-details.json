@@ -1,11 +1,45 @@
 {
- "https://rausgegangen.de/events/blackblock-by-moderat-3/": {
-  "fetched": "2026-12-30T15:45:25+01:00",
+ "https://rausgegangen.de/events/berlins-biggest-haus-party-0/": {
+  "fetched": "2026-12-30T18:49:40+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Silvester, wie es sein soll: keine steife Gala, kein Clubstress, sondern eine richtig große Hausparty. Am 31. Dezember machen wir im LA18 in Reinickendorf die Türen auf und feiern bis morgens um sechs ins neue Jahr.🎤 Hip-Hop-Floor: Beats, Bars und Tracks, bei denen alle mitrappen. ⚡ Electro-Floor: Treibender Sound für alle, die bis zum Schluss tanzen wollen. 🎲 Games: Fordere deine Freunde heraus oder lern beim Spielen neue Leute kennen. 🛋️ Chill: Hinsetzen, durchatmen, quatschen. Und dann zurück auf den Floor.Dazu gibt's Drinks und viele Gründe, das Zimmer zu wechseln. Komm mit deiner Crew oder allein: Auf einer Hausparty bleibt niemand lange fremd.Wann: Donnerstag, 31. Dezember 2026, 20 bis 6 Uhr Wo: LA18 Foundation, Lindauer Allee 18, 13407 Berlin Tickets: 15 € im Vorverkauf, 20 € an der AbendkasseSichere dir dein Ticket im Vorverkauf und rutsch mit uns rein!",
+   "endDate": "2027-01-01T06:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/aed674e3d06d4076bc94551d6830daf2_la18_nye_hausparty_16x9.jpg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "13407",
+     "streetAddress": "Lindauer Allee 18"
+    },
+    "name": "LA18 Foundation e.V."
+   },
+   "name": "Berlins Biggest Hausparty – NYE 2026 @ LA18",
+   "offers": {
+    "@type": "Offer",
+    "availability": "https://schema.org/InStock",
+    "price": "15.00",
+    "priceCurrency": "EUR",
+    "url": "https://t.rausgegangen.de/tickets/berlins-biggest-hausparty-nye-2026-la18",
+    "validFrom": "2026-12-26T22:43+0100"
+   },
+   "startDate": "2026-12-31T20:00+0100"
+  }
+ },
+ "https://rausgegangen.de/events/blackblock-by-moderat-6/": {
+  "fetched": "2026-12-30T18:49:40+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
    "description": "Der Klang erreicht Dich aus allen Richtungen. Für BLACKBLOCK lösen Moderat die übliche Trennung zwischen sich und dem Publikum auf und teilen den Raum mit ihren Gästen 👀",
-   "endDate": "2027-10-08T22:00+0200",
+   "endDate": "2027-10-10T22:00+0200",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
     "https://s3.eu-central-1.amazonaws.com/rausgegangen/4c5427a734514e7aba3f65e4a68a56ee_blackblock_facebook_1920x1080.jpg"
@@ -26,8 +60,40 @@
     "@type": "Offer",
     "price": 0,
     "priceCurrency": "EUR",
-    "url": "https://blackblock.live/",
-    "validFrom": "2027-10-08T20:00+0200"
+    "validFrom": "2027-10-10T20:00+0200"
+   },
+   "startDate": "2027-10-10T20:00+0200"
+  }
+ },
+ "https://rausgegangen.de/events/charlotte-adigery-bolis-pupul-5/": {
+  "fetched": "2026-12-30T18:49:40+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Der Titel Mainland Madinina verweist auf die familiären Wurzeln von Charlotte Adigéry und Bolis Pupul in China und auf Martinique. Auf dem neuen Album geht es auch um Trauer und Elternschaft 👀",
+   "endDate": "2027-03-11T22:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/d60e5aba4fed494aba014a7c9c88cee3_261025_cb_tour-poster_tt_germany_16x9.jpg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10245",
+     "streetAddress": "Revaler Straße 99"
+    },
+    "name": "Astra Kulturhaus"
+   },
+   "name": "Charlotte Adigéry & Bolis Pupul",
+   "offers": {
+    "@type": "Offer",
+    "price": 0,
+    "priceCurrency": "EUR",
+    "url": "https://tingeltangel.berlin/shows/cabp",
+    "validFrom": "2027-03-11T20:00+0100"
    },
    "organizer": {
     "@type": "Organization",
@@ -36,9 +102,43 @@
    },
    "performer": {
     "@type": "PerformingGroup",
-    "name": "MODERAT"
+    "name": "Charlotte Adigéry & Bolis Pupul"
    },
-   "startDate": "2027-10-08T20:00+0200"
+   "startDate": "2027-03-11T20:00+0100"
+  }
+ },
+ "https://rausgegangen.de/events/die-u30-silvesterparty-unterm-berliner-fernsehturm-1/": {
+  "fetched": "2026-12-30T18:49:40+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Zum zweiten Mal feiert die Ü30 Party Berlin Silvester im Haus Ungarn – und lädt erneut zu einer der außergewöhnlichsten Silvesternächte der Hauptstadt ein! Am Donnerstag, den 31.12.2026 ab 21 Uhr, erwartet euch ein stilvoller Jahreswechsel in einer der spektakulärsten Locations Berlins – direkt am Alexanderplatz und mit einzigartigem Blick auf den Berliner Fernsehturm.Das Haus Ungarn begeistert mit großzügigen Innenbereichen, viel Platz zum Feiern und einem weitläufigen Außenbereich, der sich perfekt eignet, um um Mitternacht das beeindruckende Berliner Feuerwerk hautnah zu erleben. Für den passenden Empfang sorgt Concierge Gerry, der euch persönlich begrüßt und die Ü30-Gäste charmant auf eine unvergessliche Partynacht einstimmt.Freut euch auf eine ausgelassene Silvesterfeier mit bester Musik, stilvollem Ambiente, einem feierfreudigen Publikum und einer Atmosphäre, die den Jahreswechsel zu etwas ganz Besonderem macht. Begrüßt das neue Jahr an einem der schönsten Orte Berlins und erlebt eine Silvesternacht, die noch lange in Erinnerung bleibt – exklusiv für alle ab 30 Jahren. Datum: Do, 31.12.2026 ab 21 Uhr Location: Haus Ungarn Karl-Liebknecht-Straße 9 10178 Berlin Musik: House, Pop, RnB + 80s, 90s, 2000er & 2010er Classics VVK- Party-Tickets unter www.newyearseve.berlin und www.ue30party-berlin.de erhältlich:- VVK Partyticket: ab 24,99€ (Gruppentickets: 6für5) - Abendkasse ab 21 Uhr (sofern vorhanden)  Specials:- einzige Ü30 Silvesterparty in exklusiver Location in Berlin- Großer Außenbereich mit tollem Blick über das Berliner Feuerwerk- Silvester unterm Berliner Fernsehturm Silvester- Hotline: 030 - 319 88 18 60 oder 0177 – 576 56 38 Tischreservierung:info@newyearseve.berlin Webseiten:www.newyearseve.berlin and www.ue30party-berlin.de -Die Party ist ab 30 Jahren!-Gültigen Personalausweis/ Reisepass im Original für Zutritt notwendig!-Einlass unter Vorbehalt-EC Zahlung erst ab 30 Euro und nur an einer Bar möglich! Barzahlung wird empfohlen!-Das Türrecht obliegt der Haus Ungarn GmbH-selbstmitgebrachtes Feuerwerk/ Böller sind nicht erlaubt und werden von uns auch nicht aufbewahrt",
+   "endDate": "2027-01-01T05:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/eAkeC1fWRZ2pN5BI5HRH_260422-u30-silvesterparty-3112-teaser.jpg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10178",
+     "streetAddress": "Karl-Liebknecht-Strasse 9"
+    },
+    "name": "Haus Ungarn"
+   },
+   "name": "Die Ü30 Silvesterparty unterm Berliner Fernsehturm",
+   "offers": {
+    "@type": "Offer",
+    "availability": "https://schema.org/InStock",
+    "price": "39.99",
+    "priceCurrency": "EUR",
+    "url": "https://partytickets.ditix.shop/event/gk5ovh7goompefda?t=false",
+    "validFrom": "2026-06-14T12:46+0200"
+   },
+   "startDate": "2026-12-31T21:00+0100"
   }
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-0/": {
@@ -423,6 +523,86 @@
   "tickets": "duct-tape-11",
   "tickets_ok": false
  },
+ "https://rausgegangen.de/events/geheimkonzert-berlin-25-by-rausgegangen-0/": {
+  "fetched": "2026-12-30T18:49:40+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Na Hallo! Es ist wieder so weit: Ein Abend voller Überraschung - denn wer auf der Bühne steht, bleibt bis zum ersten Ton geheim. Wir hatten schon Blond, Berq, Ennio, Futurebae, Jassin, Anais, Katha Pauer & viele mehr zu Gast – und das schon bevor sie die großen Bühnen der Nation gestürmt haben. Also entdecke die Stars von morgen bei unseren Geheimkonzerten. 🪩",
+   "endDate": "2027-02-12T22:15+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/fa5397f4d47c4712bb1c0e6db81ca744_geheimkonzert-kv-hiphop-und-rap-edition-oval.png"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin"
+    },
+    "name": "Secret location"
+   },
+   "name": "Geheimkonzert Berlin | Rap & HipHop Edition",
+   "offers": {
+    "@type": "AggregateOffer",
+    "highPrice": "27.90",
+    "lowPrice": "19.43",
+    "offerCount": 5,
+    "offers": [
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "EARLY BIRD",
+      "price": "21.90",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "REGULAR",
+      "price": "25.90",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "4er FRIENDS BUNDLE",
+      "price": "19.43",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "LAST MINUTE",
+      "price": "27.90",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Mitgegangen",
+      "price": "3.80",
+      "priceCurrency": "EUR"
+     }
+    ],
+    "priceCurrency": "EUR"
+   },
+   "organizer": [
+    {
+     "@type": "Organization",
+     "name": "Rausgegangen Geheimkonzerte",
+     "url": "https://rausgegangen.de/organizations/rausgegangen-geheimkonzerte/"
+    },
+    {
+     "@type": "Organization",
+     "name": "Rausgegangen Geheimkonzerte Berlin",
+     "url": "https://rausgegangen.de/organizations/rausgegangen-geheimkonzerte-3/"
+    }
+   ],
+   "startDate": "2027-02-12T20:00+0100"
+  }
+ },
  "https://rausgegangen.de/events/house-of-pride-hop-berlin-the-main-party-of-berlin-pride-0/": {
   "fetched": "2026-12-30T15:45:25+01:00",
   "ld": {
@@ -513,16 +693,16 @@
   "tickets": "house-of-pride-hop-berlin-the-main-party-of-berlin-pride",
   "tickets_ok": true
  },
- "https://rausgegangen.de/events/lucia-tallova-deutsche-bank-artist-of-the-year-2026-100/": {
-  "fetched": "2026-12-30T15:45:25+01:00",
+ "https://rausgegangen.de/events/kalin-brothers-first-time-in-berlin-mad-series-0/": {
+  "fetched": "2026-12-30T18:49:40+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Die Deutsche Bank zeichnet Lucia Tallová als „Artist of the Year“ 2026 aus. 1985 in Bratislava geboren, absolvierte Tallová ihr Studium an der dortigen Kunstakademie und erlangte 2022 internationale Bekanntheit durch ihre Teilnahme an der Biennale in Lyon. Für ihre Collagen nutzt sie Fotografien aus alten Büchern und Zeitschriften, teils kombiniert mit Fundstücken wie Möbelfragmenten und Naturmaterialien. An der Schnittstelle von Malerei, Collage und Installation entfaltet sie eine eindrucksvolle Bildsprache. Dabei befasst sie sich mit Themen wie Ökologie, verdrängten weiblichen Geschichten, Moderne, Verlust und Utopie. Ihre Auszeichnung zur „Künstlerin des Jahres“ würdigt die Relevanz von Tallovás poetischer Auseinandersetzung mit der Fragilität von Erinnerung in einer beschleunigten, digitalen Gegenwart.Eine umfangreiche Einzelpräsentation der Werke von Lucia Tallová wird ab September 2026 im PalaisPopulaire in Berlin zu sehen sein.",
-   "endDate": "2027-01-04T18:00+0100",
+   "description": "KALIN BROTHERS – First Time in Berlin by MAD SERIES Zum ersten Mal in Berlin: Am 2. Januar 2027 bringt MAD SERIES die @kalinbrothersofficial aus Belgien ins THE CLOUD.Feiert mit uns ihre Berlin-Premiere und startet mit House, Afro House & Global Sound ins neue Jahr!DJ Line-up: @kalinbrothersofficial (Belgien), @alexanderdagreat.ofc (Berlin), @miguel_wave (Berlin), @this.is_kj (Leipzig)Location: THE CLOUD, Alexanderstraße 7, Berlin – Eingang Otto-Braun-StraßeEinlass: Samstag, 02.01.2027 ab 23 Uhr, ab 18 JahrenSound: House, Afro House, Global SoundNur begrenztes Ticketkontingen",
+   "endDate": "2027-01-03T05:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/eMyqnZCNSKKtma66jSjB_tallova-photo-mironota.jpg"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/d855457bee2a4404a3525378ca087032_8761d6cf-5c16-4e12-bdbf-4e2c041c6773.png"
    ],
    "location": {
     "@type": "Place",
@@ -530,31 +710,33 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10117",
-     "streetAddress": "Unter den Linden 5"
+     "postalCode": "10178",
+     "streetAddress": "Alexanderstraße 7"
     },
-    "name": "PalaisPopulaire"
+    "name": "The Cloud"
    },
-   "name": "Lucia Tallová: Moving Clouds",
+   "name": "Kalin Brothers – First Time in Berlin | Mad Series",
    "offers": {
-    "@type": "Offer",
-    "price": 0,
-    "priceCurrency": "EUR",
-    "validFrom": "2027-01-04T11:00+0100"
+    "@type": "AggregateOffer",
+    "highPrice": null,
+    "lowPrice": null,
+    "offerCount": 0,
+    "offers": [],
+    "priceCurrency": "EUR"
    },
-   "startDate": "2027-01-04T11:00+0100"
+   "startDate": "2027-01-02T23:00+0100"
   }
  },
- "https://rausgegangen.de/events/movie2menu-presents-harry-potter-und-die-kammer-des-schrecke-4/": {
-  "fetched": "2026-12-30T15:45:25+01:00",
+ "https://rausgegangen.de/events/movie2menu-x-caramia-presents-goodfellas-1/": {
+  "fetched": "2026-12-30T18:49:40+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Harry Potter und die Kammer des Schreckens – Movie2Menu Experience Begleite Harry, Ron und Hermine zurück nach Hogwarts, wenn sich die Kammer des Schreckens öffnet und schmecke jedes Abenteuer mit. Genau in dem Augenblick, in dem die magischen Speisen und Getränke auf der Leinwand erscheinen, bringen wir sie frisch an deinen Platz. Movie2Menu ist kein klassisches Dinner, sondern ein immersives Erlebnis, bei dem Kino und Kulinarik zu einer neuen Form der Erlebnisgastronomie verschmelzen.Filmbeginn ist immer 30 Minuten nach Einlass.Einlass: 18:30 Uhr - 18:45 UhrFilmbegin: 19:00 Uhr Dauer: ca. 3 Stunden  Wir bieten sowohl alkoholische als auch alkoholfreie Begleitung an – bitte bei der Buchung auswählen.",
-   "endDate": "2027-06-25T06:00+0200",
+   "description": "Was auf dem Teller liegt, richtet sich nach dem Film. Bei Goodfellas bekommst Du ein eigens zusammengestelltes Mehrgangmenü, dessen Gänge passend zu ausgewählten Szenen serviert werden 🍿",
+   "endDate": "2027-01-11T05:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/779d240c5aae4608ac7897e20d785163_titelbild.png"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/8093783e8dfc4825bcdc8fbb81f9262b_goodfellas.png"
    ],
    "location": {
     "@type": "Place",
@@ -567,7 +749,7 @@
     },
     "name": "studio32"
    },
-   "name": "Movie2Menu presents: Harry Potter und die Kammer des Schreckens",
+   "name": "Movie2Menu presents: Goodfellas - Special Edition",
    "offers": {
     "@type": "AggregateOffer",
     "highPrice": null,
@@ -624,19 +806,19 @@
      "url": "https://rausgegangen.de/organizations/p-team-movie2menu-gmbh/"
     }
    ],
-   "startDate": "2027-06-24T18:30+0200"
+   "startDate": "2027-01-10T18:30+0100"
   }
  },
- "https://rausgegangen.de/events/skyline-bling-silvester-auf-dem-klunkerkranich-2026-0/": {
-  "fetched": "2026-12-30T15:45:25+01:00",
+ "https://rausgegangen.de/events/speed-dating-berlin-20-35-jahre-2/": {
+  "fetched": "2026-12-30T18:49:40+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "895 Stufen vor Mitternacht, dann stehst Du zwischen drei Floors und einmal komplett Feuerwerk rundherum. Tickets gibt es nur im Vorverkauf, also kein spontanes Hochlaufen in Glitzer 🪩",
-   "endDate": "2027-01-01T07:30+0100",
+   "description": "Was fragst Du jemanden, den Du gerade erst kennengelernt hast? Bei dieser Ausgabe fürs heterosexuelle Dating bekommst Du Anregungen für die kurzen Gespräche, falls Dir der Einstieg schwerfällt 👀",
+   "endDate": "2027-01-19T23:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/X003uvlQSUpFrX70kn6f_kk-nye26-rausgegangen.jpg"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/YHsOcABSsCHTKph7xjgw_speeddating260806templatebannerapp-1-1.png"
    ],
    "location": {
     "@type": "Place",
@@ -644,88 +826,48 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "12043",
-     "streetAddress": "Karl-Marx-Straße 66"
+     "postalCode": "10625",
+     "streetAddress": "Kantstraße 127"
     },
-    "name": "KLUNKERKRANICH"
+    "name": "Dufte Berlin"
    },
-   "name": "SKYLINE BLING  * Silvester auf dem  Klunkerkranich 2026",
+   "name": "SPEED DATING Berlin | 20 - 35 Jahre",
    "offers": {
     "@type": "AggregateOffer",
     "highPrice": null,
     "lowPrice": null,
-    "offerCount": 4,
+    "offerCount": 2,
     "offers": [
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
-      "name": "Phase 3",
-      "price": "53.60",
+      "name": "Ticket | Ich bin ein Mann",
+      "price": "24.90",
       "priceCurrency": "EUR"
      },
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
-      "name": "Phase 1",
-      "price": "48.30",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Phase 2",
-      "price": "53.60",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "After Fireworks – Party Ticket",
-      "price": "19.68",
+      "name": "Ticket | Ich bin eine Frau",
+      "price": "24.90",
       "priceCurrency": "EUR"
      }
     ],
     "priceCurrency": "EUR"
    },
-   "startDate": "2026-12-31T19:00+0100"
-  }
- },
- "https://rausgegangen.de/events/stop-over-6-large-ensembles-part-2-0/": {
-  "fetched": "2026-12-30T15:45:25+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Mit STOP OVER 6 – Large Ensembles widmet sich die Pilotphase Zentrum Under Construction groß besetzten Jazz- und Improvisationsensembles. Das Format rückt herausragende Komponist*innen und Ensembles der Freien Szene in den Mittelpunkt, stellt die notwendigen organisatorischen und finanziellen Ressourcen bereit, die für Projekte dieser Größenordnung erforderlich sind und eröffnet damit die Möglichkeit für künstlerische Kooperationen und Positionen außerhalb etablierter Institutionen wie Rundfunk-Bigbands. Für STOP OVER 6 entwickeln insgesamt fünf Komponist*innen im Vorfeld neue Programme für Ensembles mit 12 bis 18 Musiker*innen, die nach einer intensiven Probenphase am 26. und 27. Januar 2027 im Konzerthaus Berlin zur Uraufführung kommen. Die Projekte wurden von einem unabhängigen Kuratorium ausgewählt und stehen exemplarisch für die künstlerische Vielfalt und Innovationskraft der aktuellen Jazz- und Improvisationsszene. Von traditionell geprägten Big-Band-Konzepten bis hin zu experimentellen Large-Ensemble-Formaten soll die Bandbreite aktueller Jazzpositionen sichtbar werden. STOP OVER 6 schafft den Raum, großformatige künstlerische Visionen unter professionellen Bedingungen zu realisieren und präsentieren. Kuratorium Peter Ehwald, Niels Klein und Lisa Wulff27. Januar 2027 | 19 Uhr | Konzerthaus Berlin | Werner-Otto-Saal SET 1Spielvereinigung Sued – Rebecca Trescher Rebecca Trescher: Komposition Lukas Diller: AltsaxophonSimon Bodensiek: AltsaxophonJohannes Moritz: TenorsaxophonLorenz Bergler: TenorsaxophonFriederike Bartel: Baritonsaxophon Patrick Schanze: TrompeteLuke Strange: TrompeteFrida Beck: TrompeteJannicke Hagen: Trompete Stephan Krause: PosauneAndreas Uhlmann: PosauneLudwig Kociok: PosauneMaxine Troglauer: Posaune Andreas Feith: KlavierMax Löbner: GitarreLorenz Heigenhuber: KontrabassMax Stadtfeld: Schlagzeug ",
-   "endDate": "2027-01-27T21:15+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/fd706c2f3eed41378f7e6d81e5cb39fa_so6_keyvisual_lineup_jan27.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10117",
-     "streetAddress": "Gendarmenmarkt"
+   "organizer": [
+    {
+     "@type": "Organization",
+     "name": "Rausgegangen Events",
+     "url": "https://rausgegangen.de/organizations/rausgegangen-events/"
     },
-    "name": "Konzerthaus Berlin"
-   },
-   "name": "STOP OVER 6 – Large Ensembles | Part 2",
-   "offers": {
-    "@type": "Offer",
-    "price": "27.30",
-    "priceCurrency": "EUR",
-    "url": "https://tickets.konzerthaus.de/eventim.webshop/webticket/shop?da=27.01.2027&uz=19%3A00&spst=20",
-    "validFrom": "2027-01-27T19:00+0100"
-   },
-   "organizer": {
-    "@type": "Organization",
-    "name": "ZENTRUM UNDER CONSTRUCTION – Ein Zentrum für Jazz und Improvisierte Musik in Berlin – STOP OVER SERIES",
-    "url": "https://rausgegangen.de/organizations/zentrum-under-construction/"
-   },
-   "startDate": "2027-01-27T19:00+0100"
+    {
+     "@type": "Organization",
+     "name": "Speed Dating by Rausgegangen",
+     "url": "https://rausgegangen.de/organizations/speed-dating-by-rausgegangen/"
+    }
+   ],
+   "startDate": "2027-01-19T19:30+0100"
   }
  },
  "https://rausgegangen.de/events/valentinstag-drag-show-by-duct-tape-2-shows-0/": {

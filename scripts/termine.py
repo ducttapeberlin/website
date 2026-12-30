@@ -288,6 +288,23 @@ def theme_class(value):
     return " theme-" + re.sub(r"[^a-z0-9]+", "-", v).strip("-")
 
 
+def featured_media(row):
+    """Optionales Banner über der Highlight-Karte (Config-Ergänzung "Banner"): .mp4 läuft stumm in Schleife wie ein GIF,
+    "Banner-Standbild" ist das Vorschaubild (und für Leute mit reduzierter Bewegung). Sonst ein normales Bild."""
+    src = (row.get("Banner") or "").strip()
+    if not src:
+        return []
+    still = (row.get("Banner-Standbild") or "").strip()
+    alt = esc(f'Banner: {(row.get("Titel") or "").strip()}')
+    p = L["prefix"]
+    if src.endswith(".mp4"):
+        poster = f' poster="{p}{still}"' if still else ""
+        inner = f'<video src="{p}{src}"{poster} autoplay muted loop playsinline preload="metadata" aria-label="{alt}"></video>'
+    else:
+        inner = f'<img src="{p}{src}" alt="{alt}" loading="lazy">'
+    return [f'  <div class="featured-media">{inner}</div>']
+
+
 def render_featured(rows):
     """Eine Highlight-Karte für alle Termine mit gleichem Titel, z. B. beide Christmas-Show-Tage."""
     first = rows[0]
@@ -300,6 +317,7 @@ def render_featured(rows):
         f"    <h3>{title_html(first)}</h3>",
         *([f"    <p>{sub}</p>"] if sub else []),
         "  </div>",
+        *featured_media(first),
         '  <ul class="featured-dates">',
     ]
     for r in rows:

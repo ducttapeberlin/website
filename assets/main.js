@@ -58,6 +58,8 @@ document.querySelectorAll('.event[data-date], .featured-dates li[data-date], .te
 });
 document.querySelectorAll('.month').forEach(m => { if (!m.querySelector('.tevent')) m.remove(); });
 document.querySelectorAll('.featured').forEach(f => { if (!f.querySelector('.featured-dates li')) f.remove(); });
+// Banner-Video im Highlight: bei reduzierter Bewegung nur das Standbild
+if (matchMedia('(prefers-reduced-motion: reduce)').matches) document.querySelectorAll('.featured-media video').forEach(v => { v.removeAttribute('autoplay'); v.pause(); });
 const upcoming = [...document.querySelectorAll('.event[data-date]')];
 const list = document.querySelector('.events');
 if (list && !upcoming.length && !document.querySelector('.featured') && !list.querySelector('.events-empty')) {

@@ -191,6 +191,25 @@ section { padding: clamp(56px, 8vw, 104px) 0; border-bottom: 1px solid var(--lin
   .featured.theme-weihnachten .featured-dates li { flex-direction: column; align-items: stretch; gap: 10px; padding: 14px; }
   .featured.theme-weihnachten .featured-dates .btn { width: 100%; justify-content: center; }
 }
+/* Thema Valentinstag: animiertes Show-Banner oben über die ganze Breite, darunter Text und Termine in den Bannerfarben */
+.featured.theme-valentinstag { --accent: #F2C200; --accent-ink: #111; grid-template-columns: 1fr 1fr; grid-template-rows: auto auto; row-gap: 0; column-gap: clamp(24px, 4vw, 48px);
+  padding: 0; border: 0; background: #C8102E; color: #fff; }
+.featured.theme-valentinstag .featured-media { grid-column: 1 / -1; grid-row: 1; aspect-ratio: 16 / 9; background: #C8102E; }
+.featured.theme-valentinstag .featured-media :is(video, img) { display: block; width: 100%; height: 100%; object-fit: cover; }
+.featured.theme-valentinstag .featured-body { grid-column: 1; grid-row: 2; padding: clamp(24px, 3.5vw, 44px) 0 clamp(24px, 3.5vw, 44px) clamp(24px, 3.5vw, 44px); }
+.featured.theme-valentinstag .featured-dates { grid-column: 2; grid-row: 2; padding: clamp(24px, 3.5vw, 44px) clamp(24px, 3.5vw, 44px) clamp(24px, 3.5vw, 44px) 0; }
+.featured.theme-valentinstag .event-tag { background: #111; color: #fff; }
+.featured.theme-valentinstag h3 a:hover { color: #111; }
+.featured.theme-valentinstag h3 a::after { background: #111; }
+.featured.theme-valentinstag .featured-body p { color: #fff; font-weight: 600; }
+.featured.theme-valentinstag .featured-dates li { background: #fff; color: #111; backdrop-filter: none; }
+.featured.theme-valentinstag .featured-dates small { color: #5A5A55; }
+.featured.theme-valentinstag .btn-primary:hover { background: #111; border-color: #111; color: #fff; }
+@media (max-width: 760px) {
+  .featured.theme-valentinstag { grid-template-columns: 1fr; grid-template-rows: auto auto auto; }
+  .featured.theme-valentinstag .featured-body { grid-column: 1; grid-row: 2; padding: 22px 20px 16px; }
+  .featured.theme-valentinstag .featured-dates { grid-column: 1; grid-row: 3; padding: 0 20px 22px; }
+}
 @media (max-width: 720px) {
   /* Handy: Datum links, Tag/Name/Ort rechts daneben, Button kompakt darunter */
   .event { grid-template-columns: 92px 1fr; gap: 6px 16px; align-items: start; padding: 22px 0; }

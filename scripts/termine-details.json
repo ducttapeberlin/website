@@ -1,11 +1,11 @@
 {
- "https://rausgegangen.de/events/blackblock-by-moderat-0/": {
-  "fetched": "2026-12-30T03:02:07+01:00",
+ "https://rausgegangen.de/events/blackblock-by-moderat-3/": {
+  "fetched": "2026-12-30T15:45:25+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
    "description": "Der Klang erreicht Dich aus allen Richtungen. Für BLACKBLOCK lösen Moderat die übliche Trennung zwischen sich und dem Publikum auf und teilen den Raum mit ihren Gästen 👀",
-   "endDate": "2027-10-01T22:00+0200",
+   "endDate": "2027-10-08T22:00+0200",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
     "https://s3.eu-central-1.amazonaws.com/rausgegangen/4c5427a734514e7aba3f65e4a68a56ee_blackblock_facebook_1920x1080.jpg"
@@ -27,7 +27,7 @@
     "price": 0,
     "priceCurrency": "EUR",
     "url": "https://blackblock.live/",
-    "validFrom": "2027-10-01T20:00+0200"
+    "validFrom": "2027-10-08T20:00+0200"
    },
    "organizer": {
     "@type": "Organization",
@@ -38,109 +38,11 @@
     "@type": "PerformingGroup",
     "name": "MODERAT"
    },
-   "startDate": "2027-10-01T20:00+0200"
-  }
- },
- "https://rausgegangen.de/events/blackblock-by-moderat-6/": {
-  "fetched": "2026-12-30T03:02:07+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Der Klang erreicht Dich aus allen Richtungen. Für BLACKBLOCK lösen Moderat die übliche Trennung zwischen sich und dem Publikum auf und teilen den Raum mit ihren Gästen 👀",
-   "endDate": "2027-10-10T22:00+0200",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/4c5427a734514e7aba3f65e4a68a56ee_blackblock_facebook_1920x1080.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "12435",
-     "streetAddress": "Eichenstraße 4"
-    },
-    "name": "BLACKBLOCK"
-   },
-   "name": "BLACKBLOCK by MODERAT",
-   "offers": {
-    "@type": "Offer",
-    "price": 0,
-    "priceCurrency": "EUR",
-    "validFrom": "2027-10-10T20:00+0200"
-   },
-   "startDate": "2027-10-10T20:00+0200"
-  }
- },
- "https://rausgegangen.de/events/blackblock-by-moderat-8/": {
-  "fetched": "2026-12-29T22:23:23+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Der Klang erreicht Dich aus allen Richtungen. Für BLACKBLOCK lösen Moderat die übliche Trennung zwischen sich und dem Publikum auf und teilen den Raum mit ihren Gästen 👀",
-   "endDate": "2027-10-15T22:00+0200",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/4c5427a734514e7aba3f65e4a68a56ee_blackblock_facebook_1920x1080.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "12435",
-     "streetAddress": "Eichenstraße 4"
-    },
-    "name": "BLACKBLOCK"
-   },
-   "name": "BLACKBLOCK by MODERAT",
-   "offers": {
-    "@type": "Offer",
-    "price": 0,
-    "priceCurrency": "EUR",
-    "validFrom": "2027-10-15T20:00+0200"
-   },
-   "startDate": "2027-10-15T20:00+0200"
-  }
- },
- "https://rausgegangen.de/events/discotheque-die-groe-silvesterparty-im-spindler-klatt-0/": {
-  "fetched": "2026-12-30T03:02:07+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Feiert mit uns den Jahreswechsel in einer der außergewöhnlichsten Locations Berlins.Unter dem Motto DISCOTHÈQUE verwandelt sich das Spindler & Klatt direkt an der Spree erneut in eine stilvolle Silvesternacht voller Musik, Atmosphäre und besonderer Momente.Freut euch auf zwei abwechslungsreiche Dancefloors, erstklassige DJs und einen großzügigen beheizten Außenbereich mit direktem Blick auf die Spree.Die einzigartige Kombination aus urbanem Berlin-Flair, moderner Clubatmosphäre und einmaliger Wasserlage macht diese Nacht zu einem ganz besonderen Erlebnis.Wenn um Mitternacht die Korken knallen, bietet unsere weitläufige Terrasse direkt an der Spree die perfekte Kulisse, um das neue Jahr zu begrüßen. Erlebt den Blick auf das spektakuläre Berliner Feuerwerk und genießt einen der schönsten Silvestermomente der Hauptstadt.DISCOTHÈQUE steht für stilvolles Feiern, gute Musik, ein attraktives Publikum und eine Nacht, die weit über den Jahreswechsel hinaus in Erinnerung bleibt.Willkommen zu einer der schönsten Silvesterpartys Berlins – willkommen bei DISCOTHÈQUE im Spindler & Klatt. Datum: Do, 31.12.2026 ab 21 Uhr Location: Spindler & Klatt Köpenicker Str. 16-17 10997 Berlin Nähe U-Bhf Schlesisches Tor Musik: Main Floor: House, RnB, Pop, Partyhits & Classics 2nd Floor: Hip, RnB, 90er & 2000er Classics Specials: - Party auf zwei Floors- beheizte Outdoor Terrasse direkt an der Spree  VVK-Party-Tickets unter www.newyearseve.berlin erhältlich: - VVK Partytickets: ab 29,99€ - Abendkasse ab 21 Uhr (sofern vorhanden) Silvester- Hotline: 030 – 319 88 18 60 oder 0176-20117720 Tischreservierung:table@newyearseve.berlin Webseite:www.newyearseve.berlin -Die Party ist ab 18 Jahren!-Gültigen Personalausweis/ Reisepass im Original für Zutritt notwendig!-Einlass unter Vorbehalt-EC Zahlung erst ab 30 Euro an den Bars möglich-Das Türrecht obliegt der Spindler & Klatt GmbH-selbstmitgebrachtes Feuerwerk/ Böller sind nicht erlaubt und werden von uns auch nicht aufbewahrt",
-   "endDate": "2027-01-01T05:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/ogcTv50QzOiBEm3vR9eG_260520-discotheque-new-year-spindler-teaser.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10997",
-     "streetAddress": "Köpenicker Straße 16"
-    },
-    "name": "Spindler & Klatt"
-   },
-   "name": "DISCOTHÈQUE – Die große Silvesterparty im Spindler & Klatt",
-   "offers": {
-    "@type": "Offer",
-    "availability": "https://schema.org/InStock",
-    "price": "49.99",
-    "priceCurrency": "EUR",
-    "url": "https://partytickets.ditix.shop/event/2cy5myh7ob107e7n?t=false",
-    "validFrom": "2026-06-14T12:39+0200"
-   },
-   "startDate": "2026-12-31T21:00+0100"
+   "startDate": "2027-10-08T20:00+0200"
   }
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-0/": {
-  "fetched": "2026-12-29T22:23:23+01:00",
+  "fetched": "2026-12-30T15:45:25+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -178,7 +80,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-29T22:23:23+01:00",
+  "fetched": "2026-12-30T15:45:25+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -216,7 +118,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-29T22:23:23+01:00",
+  "fetched": "2026-12-30T15:45:25+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -254,7 +156,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-29T22:23:23+01:00",
+  "fetched": "2026-12-30T15:45:25+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -292,7 +194,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-29T22:23:23+01:00",
+  "fetched": "2026-12-30T15:45:25+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -330,7 +232,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-29T22:23:23+01:00",
+  "fetched": "2026-12-30T15:45:25+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -368,7 +270,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-29T22:23:23+01:00",
+  "fetched": "2026-12-30T15:45:25+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -406,7 +308,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-4/": {
-  "fetched": "2026-12-29T22:23:23+01:00",
+  "fetched": "2026-12-30T15:45:25+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -444,7 +346,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-5/": {
-  "fetched": "2026-12-29T22:23:23+01:00",
+  "fetched": "2026-12-30T15:45:25+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -482,7 +384,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/duct-tape-11/": {
-  "fetched": "2026-12-29T22:23:23+01:00",
+  "fetched": "2026-12-30T15:45:25+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -521,42 +423,8 @@
   "tickets": "duct-tape-11",
   "tickets_ok": false
  },
- "https://rausgegangen.de/events/espresso-martini-workshop-17/": {
-  "fetched": "2026-12-30T03:02:07+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Der eleganteste Drink der Welt – Espresso Martini WorkshopIn unserem Workshop lernst du, wie du diesen ikonischen Cocktail perfekt zubereitest: cremig, stark und perfekt balanciert. Unter professioneller Anleitung erfährst du, worauf es bei Espresso, Kaffeelikör und Shaking-Technik wirklich ankommt. Neu dabei: leichte vegetarische und vegane Flammkuchen – frisch, knusprig und ideal zum Teilen während des Kurses.Ein Abend zwischen Workshop und Bar – voller Geschmack, Atmosphäre und Koffein.Wie läuft der Kurs ab?Nach einem herzlichen Empfang starten wir mit einer kurzen Einführung in die Geschichte und den Hype rund um den Espresso Martini. Anschließend geht’s direkt an den Shaker:Einführung in die Zutaten und Mixtechnik Schritt-für-Schritt-Anleitung für den klassischen Espresso Martini Individuelle Variationen (z. B. Salted Caramel, Coconut Cream oder Classic) Tasting der Drinks mit passenden Snacks und frischen, vegetarischen sowie veganen FlammkuchenZiele des KursesNach dem Kurs weißt du, wie du den perfekten Espresso Martini zubereitest und welche kleinen Handgriffe ihn auf Bar-Niveau bringen. Du lernst, Aromen zu balancieren, Texturen und Crema zu kontrollieren und deinen eigenen Signature-Style zu entwickeln.Inklusivleistungen2-stündiger Cocktailkurs mit professioneller Anleitung Welcome Drink Zubereitung von 3 Espresso-Martini-Variationen Mineralwasser und Snacks Vegetarische und vegane Flammkuchen als Snack – frisch, knusprig, ideal zum Teilen Tipps und Tricks vom Profi-BarkeeperWas du mit nach Hause nimmstDas Know-how für den perfekten Espresso Martini Eine Rezeptkarte zum Nachmixen Tipps zu Espresso, Equipment und Variationen Inspiration für deinen eigenen CocktailabendFür wen ist der Kurs geeignet?Für alle, die Espresso Martini lieben oder ihn endlich verstehen wollen – egal, ob Einsteiger:in oder Hobby-Mixolog:in. Perfekt für Freundesgruppen, Paare, Kolleg:innen oder als besonderes Geschenk.Ort und TeilnahmeDer Kurs findet ab sofort immer in unserer neuen Bar-Location statt. Adresse: Großbeerenstraße 32, 10965 Berlin-Kreuzberg.Bitte plane deine Anreise entsprechend ein. Weitere organisatorische Informationen erhältst du rechtzeitig vor deinem Event per E-Mail (bitte auch den SPAM-Ordner im Blick behalten).HinweisDie Teilnahme ist ab 18 Jahren möglich. Der Kurs beinhaltet die Verkostung alkoholischer Getränke und ist daher nicht für Minderjährige oder Personen geeignet, die keinen Alkohol konsumieren möchten.",
-   "endDate": "2027-01-10T17:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/4eac7b20f176431fab1dbd3cf1ccc763_design-ohne-titel.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10965",
-     "streetAddress": "Großbeerenstraße 32"
-    },
-    "name": "baracademy studio32"
-   },
-   "name": "Espresso Martini Workshop",
-   "offers": {
-    "@type": "Offer",
-    "availability": "https://schema.org/InStock",
-    "price": "65.00",
-    "priceCurrency": "EUR",
-    "url": "https://t.rausgegangen.de/tickets/espresso-martini-workshop-17",
-    "validFrom": "2026-12-29T09:20+0100"
-   },
-   "startDate": "2027-01-10T15:00+0100"
-  }
- },
  "https://rausgegangen.de/events/house-of-pride-hop-berlin-the-main-party-of-berlin-pride-0/": {
-  "fetched": "2026-12-29T22:23:23+01:00",
+  "fetched": "2026-12-30T15:45:25+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -645,16 +513,16 @@
   "tickets": "house-of-pride-hop-berlin-the-main-party-of-berlin-pride",
   "tickets_ok": true
  },
- "https://rausgegangen.de/events/mon-laferte-femme-fatale-tour-berlin-0/": {
-  "fetched": "2026-12-30T03:02:07+01:00",
+ "https://rausgegangen.de/events/lucia-tallova-deutsche-bank-artist-of-the-year-2026-100/": {
+  "fetched": "2026-12-30T15:45:25+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Mon Laferte hält Widersprüche ziemlich locker zusammen: Bolero, Blues und Alternative Rock stehen bei ihr einfach nebeneinander. Für Deutschland bleibt es bei einem einzigen Termin, also eher seltene Gelegenheit als Routine 🎟️",
-   "endDate": "2027-01-24T23:00+0100",
+   "description": "Die Deutsche Bank zeichnet Lucia Tallová als „Artist of the Year“ 2026 aus. 1985 in Bratislava geboren, absolvierte Tallová ihr Studium an der dortigen Kunstakademie und erlangte 2022 internationale Bekanntheit durch ihre Teilnahme an der Biennale in Lyon. Für ihre Collagen nutzt sie Fotografien aus alten Büchern und Zeitschriften, teils kombiniert mit Fundstücken wie Möbelfragmenten und Naturmaterialien. An der Schnittstelle von Malerei, Collage und Installation entfaltet sie eine eindrucksvolle Bildsprache. Dabei befasst sie sich mit Themen wie Ökologie, verdrängten weiblichen Geschichten, Moderne, Verlust und Utopie. Ihre Auszeichnung zur „Künstlerin des Jahres“ würdigt die Relevanz von Tallovás poetischer Auseinandersetzung mit der Fragilität von Erinnerung in einer beschleunigten, digitalen Gegenwart.Eine umfangreiche Einzelpräsentation der Werke von Lucia Tallová wird ab September 2026 im PalaisPopulaire in Berlin zu sehen sein.",
+   "endDate": "2027-01-04T18:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/vtallFEmTN2k2yw8a3RC_rbk-laferte-fb-eventheader10-30.jpg"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/eMyqnZCNSKKtma66jSjB_tallova-photo-mironota.jpg"
    ],
    "location": {
     "@type": "Place",
@@ -662,197 +530,23 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10243",
-     "streetAddress": "Uber-Platz"
+     "postalCode": "10117",
+     "streetAddress": "Unter den Linden 5"
     },
-    "name": "Uber Eats Music Hall"
+    "name": "PalaisPopulaire"
    },
-   "name": "MON LAFERTE // FEMME FATALE TOUR // BERLIN",
+   "name": "Lucia Tallová: Moving Clouds",
    "offers": {
     "@type": "Offer",
-    "price": "60.00",
+    "price": 0,
     "priceCurrency": "EUR",
-    "url": "https://www.reservix.de/tickets-mon-laferte/bedd06484-a5ae-48c6-aceb-45c84144ef7d",
-    "validFrom": "2027-01-24T20:00+0100"
+    "validFrom": "2027-01-04T11:00+0100"
    },
-   "organizer": {
-    "@type": "Organization",
-    "name": "RBK Fusion",
-    "url": "https://rausgegangen.de/organizations/rbk-fusion/"
-   },
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "Mon Laferte"
-   },
-   "startDate": "2027-01-24T20:00+0100"
-  }
- },
- "https://rausgegangen.de/events/movie2menu-presents-das-wandelnde-schloss-1/": {
-  "fetched": "2026-12-30T03:02:07+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Den Filmfiguren beim Essen zuschauen und selbst Hunger bekommen? Das muss nicht sein. Bei Movie2Menu bekommst Du zu Das wandelnde Schloss die Gerichte und Getränke passend zu den Szenen serviert 🍿",
-   "endDate": "2027-03-20T05:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/7eb0a45c0cfb4dcb88e5a1607f3f9e76_das-wandelnde-schloss_titelbild.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10781",
-     "streetAddress": "Goltzstraße 32"
-    },
-    "name": "studio32"
-   },
-   "name": "Movie2Menu presents: Das wandelnde Schloss",
-   "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": null,
-    "lowPrice": null,
-    "offerCount": 5,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Plant Based mit Alkohol",
-      "price": "129.98",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Plant Based ohne Alkohol",
-      "price": "129.98",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Klassisch mit Alkohol",
-      "price": "129.98",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Klassisch ohne Alkohol",
-      "price": "129.98",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Getränkepauschale",
-      "price": "28.56",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
-   },
-   "organizer": [
-    {
-     "@type": "Organization",
-     "name": "Movie2Menu",
-     "url": "https://rausgegangen.de/organizations/movie2menu/"
-    },
-    {
-     "@type": "Organization",
-     "name": "Team - Movie2Menu GmbH",
-     "url": "https://rausgegangen.de/organizations/p-team-movie2menu-gmbh/"
-    }
-   ],
-   "startDate": "2027-03-19T18:30+0100"
-  }
- },
- "https://rausgegangen.de/events/movie2menu-presents-harry-potter-und-der-stein-der-weisen-59/": {
-  "fetched": "2026-12-30T03:02:07+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Harry Potter und der Stein der Weisen – Movie2Menu ExperienceTauche ein in die Welt von Hogwarts – Szene für Szene, Geschmack für Geschmack.Während Harry, Hermine und Ron ihr erstes Abenteuer erleben, servieren wir die Gerichte und Getränke, die im Film selbst vorkommen – zur gleichen Zeit auf der Leinwand und auf deinem Teller.Movie2Menu ist kein klassisches Dinner, sondern ein immersives Erlebnis, bei dem Kino und Kulinarik zu einer neuen Form der Erlebnisgastronomie verschmelzen.  Filmbeginn ist immer 30 Minuten nach Einlass. Einlass: 18:30 Uhr - 18:45 Uhr Filmbegin: 19:00 UhrDauer: ca. 2 Stunden 31 MinutenWir bieten sowohl alkoholische als auch alkoholfreie Begleitung an – bitte bei der Buchung auswählen.",
-   "endDate": "2027-01-09T05:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/213cc775e2f64565b927c8f064b2c992_titelbild.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "12043",
-     "streetAddress": "Ganghoferstraße 10"
-    },
-    "name": "Cherry on Top"
-   },
-   "name": "Movie2Menu presents: Harry Potter und der Stein der Weisen",
-   "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": null,
-    "lowPrice": null,
-    "offerCount": 5,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Plant Based mit Alkohol",
-      "price": "129.98",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Plant Based ohne Alkohol",
-      "price": "129.98",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Klassisch mit Alkohol",
-      "price": "129.98",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Klassisch ohne Alkohol",
-      "price": "129.98",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Getränkepauschale",
-      "price": "28.56",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
-   },
-   "organizer": [
-    {
-     "@type": "Organization",
-     "name": "Movie2Menu",
-     "url": "https://rausgegangen.de/organizations/movie2menu/"
-    },
-    {
-     "@type": "Organization",
-     "name": "Team - Movie2Menu GmbH",
-     "url": "https://rausgegangen.de/organizations/p-team-movie2menu-gmbh/"
-    }
-   ],
-   "startDate": "2027-01-08T18:30+0100"
+   "startDate": "2027-01-04T11:00+0100"
   }
  },
  "https://rausgegangen.de/events/movie2menu-presents-harry-potter-und-die-kammer-des-schrecke-4/": {
-  "fetched": "2026-12-30T03:02:07+01:00",
+  "fetched": "2026-12-30T15:45:25+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -933,16 +627,117 @@
    "startDate": "2027-06-24T18:30+0200"
   }
  },
- "https://rausgegangen.de/events/rachel-intervention-rachel-hat-talent-25/": {
-  "fetched": "2026-12-30T03:02:07+01:00",
+ "https://rausgegangen.de/events/skyline-bling-silvester-auf-dem-klunkerkranich-2026-0/": {
+  "fetched": "2026-12-30T15:45:25+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "RACHEL HAT TALENT ist eine musikalische Drag-Supershow mit klassischen Rachel-Lipsync Performances, Comedy und exklusiven Livesongs – alles aus der Feder von Rachel Intervention.Es geht um nicht weniger als die große Frage nach dem Künstlerdasein, den steinigen Weg zum Erfolg und um Gewissensbisse:Rachel hat zwar Talent, aber die Karriere kommt einfach nicht richtig in Fahrt. Da kommt der jungen Künstlerin ein Aufruf zu einem Talent-Casting zu Ohren und gerade recht. Rachel nimmt teil und hofft auf ihren großen Durchbruch zum Superstar.Kann die Drag Queen sich durchsetzen und das Casting für sich entscheiden?",
-   "endDate": "2027-01-15T05:00+0100",
+   "description": "895 Stufen vor Mitternacht, dann stehst Du zwischen drei Floors und einmal komplett Feuerwerk rundherum. Tickets gibt es nur im Vorverkauf, also kein spontanes Hochlaufen in Glitzer 🪩",
+   "endDate": "2027-01-01T07:30+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/TLiSSACMS6GiAFOd5iSh_rachel-hat-talent-foto-julian-krissel-16-9.jpg"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/X003uvlQSUpFrX70kn6f_kk-nye26-rausgegangen.jpg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "12043",
+     "streetAddress": "Karl-Marx-Straße 66"
+    },
+    "name": "KLUNKERKRANICH"
+   },
+   "name": "SKYLINE BLING  * Silvester auf dem  Klunkerkranich 2026",
+   "offers": {
+    "@type": "AggregateOffer",
+    "highPrice": null,
+    "lowPrice": null,
+    "offerCount": 4,
+    "offers": [
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Phase 3",
+      "price": "53.60",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Phase 1",
+      "price": "48.30",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Phase 2",
+      "price": "53.60",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "After Fireworks – Party Ticket",
+      "price": "19.68",
+      "priceCurrency": "EUR"
+     }
+    ],
+    "priceCurrency": "EUR"
+   },
+   "startDate": "2026-12-31T19:00+0100"
+  }
+ },
+ "https://rausgegangen.de/events/stop-over-6-large-ensembles-part-2-0/": {
+  "fetched": "2026-12-30T15:45:25+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Mit STOP OVER 6 – Large Ensembles widmet sich die Pilotphase Zentrum Under Construction groß besetzten Jazz- und Improvisationsensembles. Das Format rückt herausragende Komponist*innen und Ensembles der Freien Szene in den Mittelpunkt, stellt die notwendigen organisatorischen und finanziellen Ressourcen bereit, die für Projekte dieser Größenordnung erforderlich sind und eröffnet damit die Möglichkeit für künstlerische Kooperationen und Positionen außerhalb etablierter Institutionen wie Rundfunk-Bigbands. Für STOP OVER 6 entwickeln insgesamt fünf Komponist*innen im Vorfeld neue Programme für Ensembles mit 12 bis 18 Musiker*innen, die nach einer intensiven Probenphase am 26. und 27. Januar 2027 im Konzerthaus Berlin zur Uraufführung kommen. Die Projekte wurden von einem unabhängigen Kuratorium ausgewählt und stehen exemplarisch für die künstlerische Vielfalt und Innovationskraft der aktuellen Jazz- und Improvisationsszene. Von traditionell geprägten Big-Band-Konzepten bis hin zu experimentellen Large-Ensemble-Formaten soll die Bandbreite aktueller Jazzpositionen sichtbar werden. STOP OVER 6 schafft den Raum, großformatige künstlerische Visionen unter professionellen Bedingungen zu realisieren und präsentieren. Kuratorium Peter Ehwald, Niels Klein und Lisa Wulff27. Januar 2027 | 19 Uhr | Konzerthaus Berlin | Werner-Otto-Saal SET 1Spielvereinigung Sued – Rebecca Trescher Rebecca Trescher: Komposition Lukas Diller: AltsaxophonSimon Bodensiek: AltsaxophonJohannes Moritz: TenorsaxophonLorenz Bergler: TenorsaxophonFriederike Bartel: Baritonsaxophon Patrick Schanze: TrompeteLuke Strange: TrompeteFrida Beck: TrompeteJannicke Hagen: Trompete Stephan Krause: PosauneAndreas Uhlmann: PosauneLudwig Kociok: PosauneMaxine Troglauer: Posaune Andreas Feith: KlavierMax Löbner: GitarreLorenz Heigenhuber: KontrabassMax Stadtfeld: Schlagzeug ",
+   "endDate": "2027-01-27T21:15+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/fd706c2f3eed41378f7e6d81e5cb39fa_so6_keyvisual_lineup_jan27.png"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10117",
+     "streetAddress": "Gendarmenmarkt"
+    },
+    "name": "Konzerthaus Berlin"
+   },
+   "name": "STOP OVER 6 – Large Ensembles | Part 2",
+   "offers": {
+    "@type": "Offer",
+    "price": "27.30",
+    "priceCurrency": "EUR",
+    "url": "https://tickets.konzerthaus.de/eventim.webshop/webticket/shop?da=27.01.2027&uz=19%3A00&spst=20",
+    "validFrom": "2027-01-27T19:00+0100"
+   },
+   "organizer": {
+    "@type": "Organization",
+    "name": "ZENTRUM UNDER CONSTRUCTION – Ein Zentrum für Jazz und Improvisierte Musik in Berlin – STOP OVER SERIES",
+    "url": "https://rausgegangen.de/organizations/zentrum-under-construction/"
+   },
+   "startDate": "2027-01-27T19:00+0100"
+  }
+ },
+ "https://rausgegangen.de/events/valentinstag-drag-show-by-duct-tape-2-shows-0/": {
+  "fetched": "2026-12-30T15:45:25+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Valentinstag mit DragAm 14. Februar 2027 spielt DUCT TAPE im Rauschgold am Mehringdamm eine intime Drag Show, und das gleich zweimal. 💋Kommt mit eurem Date, mit den Besties, mit der großen Liebe oder ganz allein. Singles sind genauso willkommen wie Paare, denn dieser Valentinstag ist für alle da. ❤️Startet euren Abend mit uns oder lasst ihn mit uns ausklingen:Show #1: Einlass 16 Uhr, Beginn 17 Uhr Danach bleibt noch genug Zeit fürs Dinner.Show #2: Einlass 20 Uhr, Beginn 21 Uhr Erst das Date, dann die Queens.Euch erwarten Drag, Comedy und Live-Performances mit den Queens von DUCT TAPE.Rauschgold, Mehringdamm 62, 10961 Berlin Präsentiert von Anytime StudiosMehr über DUCT TAPE: Website: https://ducttape.berlin Instagram: https://www.instagram.com/ducttapeberlin",
+   "endDate": "2027-02-14T19:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/f1a5b070b1f4466d89526e69b16acb98_vday-promo-v2.jpg"
    ],
    "location": {
     "@type": "Place",
@@ -951,31 +746,62 @@
      "addressCountry": "DE",
      "addressLocality": "Berlin",
      "postalCode": "10961",
-     "streetAddress": "Mehringdamm 34"
+     "streetAddress": "Mehringdamm 62"
     },
-    "name": "BKA Theater"
+    "name": "Rauschgold"
    },
-   "name": "Rachel Intervention: RACHEL HAT TALENT",
+   "name": "Valentinstag Drag Show by DUCT TAPE // 2 Shows",
    "offers": {
-    "@type": "Offer",
-    "price": 0,
-    "priceCurrency": "EUR",
-    "url": "https://bka-theater-webshop.comfortticket.de/de/produktion/0d60aa6d-479d-4320-8251-af131be95f9c/432",
-    "validFrom": "2027-01-14T20:00+0100"
+    "@type": "AggregateOffer",
+    "highPrice": "47.24",
+    "lowPrice": "19.68",
+    "offerCount": 3,
+    "offers": [
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Early Bird",
+      "price": "19.68",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Regulär",
+      "price": "26.04",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Valentins-Duo",
+      "price": "47.24",
+      "priceCurrency": "EUR"
+     }
+    ],
+    "priceCurrency": "EUR"
    },
-   "startDate": "2027-01-14T20:00+0100"
-  }
+   "organizer": {
+    "@type": "Organization",
+    "name": "DUCT TAPE",
+    "url": "https://rausgegangen.de/organizations/duct-tape/"
+   },
+   "startDate": "2027-02-14T17:00+0100"
+  },
+  "seen": "2026-12-30T15:45:25+01:00",
+  "tickets": "valentinstag-drag-show-by-duct-tape-2-shows",
+  "tickets_ok": true
  },
- "https://rausgegangen.de/events/tosha-offscript-show-0/": {
-  "fetched": "2026-12-30T03:02:07+01:00",
+ "https://rausgegangen.de/events/valentinstag-drag-show-by-duct-tape-2-shows-1/": {
+  "fetched": "2026-12-30T15:45:25+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Toshas Stimme pendelt zwischen Autotune und trockenem Flow. Bei ihrer ersten eigenen Show als Hauptact in Berlin kannst Du hören, wie sie das mit melodischem Trap verbindet 🎟️",
-   "endDate": "2027-04-29T06:00+0200",
+   "description": "Valentinstag mit DragAm 14. Februar 2027 spielt DUCT TAPE im Rauschgold am Mehringdamm eine intime Drag Show, und das gleich zweimal. 💋Kommt mit eurem Date, mit den Besties, mit der großen Liebe oder ganz allein. Singles sind genauso willkommen wie Paare, denn dieser Valentinstag ist für alle da. ❤️Startet euren Abend mit uns oder lasst ihn mit uns ausklingen:Show #1: Einlass 16 Uhr, Beginn 17 Uhr Danach bleibt noch genug Zeit fürs Dinner.Show #2: Einlass 20 Uhr, Beginn 21 Uhr Erst das Date, dann die Queens.Euch erwarten Drag, Comedy und Live-Performances mit den Queens von DUCT TAPE.Rauschgold, Mehringdamm 62, 10961 Berlin Präsentiert von Anytime StudiosMehr über DUCT TAPE: Website: https://ducttape.berlin Instagram: https://www.instagram.com/ducttapeberlin",
+   "endDate": "2027-02-14T22:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/1ec8f2316de54f23aa9b105f4d70ba91_01_credit_keabartsch.jpg"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/f1a5b070b1f4466d89526e69b16acb98_vday-promo-v2.jpg"
    ],
    "location": {
     "@type": "Place",
@@ -983,29 +809,51 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10999",
-     "streetAddress": "Skalitzer Str. 134"
+     "postalCode": "10961",
+     "streetAddress": "Mehringdamm 62"
     },
-    "name": "Monarch"
+    "name": "Rauschgold"
    },
-   "name": "tosha - OFFSCRIPT SHOW",
+   "name": "Valentinstag Drag Show by DUCT TAPE // 2 Shows",
    "offers": {
-    "@type": "Offer",
-    "price": "25.20",
-    "priceCurrency": "EUR",
-    "url": "https://vvk.link/4tgvt4g",
-    "validFrom": "2027-04-28T20:00+0200"
+    "@type": "AggregateOffer",
+    "highPrice": null,
+    "lowPrice": null,
+    "offerCount": 3,
+    "offers": [
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Early Bird",
+      "price": "19.68",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Regulär",
+      "price": "26.04",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Valentins-Duo",
+      "price": "47.24",
+      "priceCurrency": "EUR"
+     }
+    ],
+    "priceCurrency": "EUR"
    },
    "organizer": {
     "@type": "Organization",
-    "name": "eskapaden booking",
-    "url": "https://rausgegangen.de/organizations/page-for-team-eskapaden-booking-1/"
+    "name": "DUCT TAPE",
+    "url": "https://rausgegangen.de/organizations/duct-tape/"
    },
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "tosha"
-   },
-   "startDate": "2027-04-28T20:00+0200"
-  }
+   "startDate": "2027-02-14T20:00+0100"
+  },
+  "seen": "2026-12-30T15:45:25+01:00",
+  "tickets": "valentinstag-drag-show-by-duct-tape-2-shows-1",
+  "tickets_ok": true
  }
 }

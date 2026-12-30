@@ -1,11 +1,11 @@
 {
- "https://rausgegangen.de/events/blackblock-by-moderat-2/": {
-  "fetched": "2026-12-29T22:23:23+01:00",
+ "https://rausgegangen.de/events/blackblock-by-moderat-0/": {
+  "fetched": "2026-12-30T03:02:07+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
    "description": "Der Klang erreicht Dich aus allen Richtungen. Für BLACKBLOCK lösen Moderat die übliche Trennung zwischen sich und dem Publikum auf und teilen den Raum mit ihren Gästen 👀",
-   "endDate": "2027-10-03T22:00+0200",
+   "endDate": "2027-10-01T22:00+0200",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
     "https://s3.eu-central-1.amazonaws.com/rausgegangen/4c5427a734514e7aba3f65e4a68a56ee_blackblock_facebook_1920x1080.jpg"
@@ -27,7 +27,7 @@
     "price": 0,
     "priceCurrency": "EUR",
     "url": "https://blackblock.live/",
-    "validFrom": "2027-10-03T20:00+0200"
+    "validFrom": "2027-10-01T20:00+0200"
    },
    "organizer": {
     "@type": "Organization",
@@ -38,7 +38,39 @@
     "@type": "PerformingGroup",
     "name": "MODERAT"
    },
-   "startDate": "2027-10-03T20:00+0200"
+   "startDate": "2027-10-01T20:00+0200"
+  }
+ },
+ "https://rausgegangen.de/events/blackblock-by-moderat-6/": {
+  "fetched": "2026-12-30T03:02:07+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Der Klang erreicht Dich aus allen Richtungen. Für BLACKBLOCK lösen Moderat die übliche Trennung zwischen sich und dem Publikum auf und teilen den Raum mit ihren Gästen 👀",
+   "endDate": "2027-10-10T22:00+0200",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/4c5427a734514e7aba3f65e4a68a56ee_blackblock_facebook_1920x1080.jpg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "12435",
+     "streetAddress": "Eichenstraße 4"
+    },
+    "name": "BLACKBLOCK"
+   },
+   "name": "BLACKBLOCK by MODERAT",
+   "offers": {
+    "@type": "Offer",
+    "price": 0,
+    "priceCurrency": "EUR",
+    "validFrom": "2027-10-10T20:00+0200"
+   },
+   "startDate": "2027-10-10T20:00+0200"
   }
  },
  "https://rausgegangen.de/events/blackblock-by-moderat-8/": {
@@ -73,81 +105,16 @@
    "startDate": "2027-10-15T20:00+0200"
   }
  },
- "https://rausgegangen.de/events/blackblock-by-moderat-9/": {
-  "fetched": "2026-12-29T22:23:23+01:00",
+ "https://rausgegangen.de/events/discotheque-die-groe-silvesterparty-im-spindler-klatt-0/": {
+  "fetched": "2026-12-30T03:02:07+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Der Klang erreicht Dich aus allen Richtungen. Für BLACKBLOCK lösen Moderat die übliche Trennung zwischen sich und dem Publikum auf und teilen den Raum mit ihren Gästen 👀",
-   "endDate": "2027-10-16T22:00+0200",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/4c5427a734514e7aba3f65e4a68a56ee_blackblock_facebook_1920x1080.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "12435",
-     "streetAddress": "Eichenstraße 4"
-    },
-    "name": "BLACKBLOCK"
-   },
-   "name": "BLACKBLOCK by MODERAT",
-   "offers": {
-    "@type": "Offer",
-    "price": 0,
-    "priceCurrency": "EUR",
-    "validFrom": "2027-10-16T20:00+0200"
-   },
-   "startDate": "2027-10-16T20:00+0200"
-  }
- },
- "https://rausgegangen.de/events/das-blaue-licht-er-i-das-blaue-licht-sie-0/": {
-  "fetched": "2026-12-29T22:23:23+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Das blaue LichtDas Hexenberg Ensemble zeigt an einem einzigen Abend zweimal dasselbe Märchen: einmal aus der Perspektive eines Mannes, einmal aus der Perspektive einer Frau. Zwei Solo-Inszenierungen von je rund 30 Minuten, zwei radikal verschiedene Erzählweisen – und am Ende entscheidet das Publikum.Ein entlassener Soldat, ein magisches Licht, eine Königstochter, die Nacht für Nacht entführt wird. Das Märchen, das die Brüder Grimm als „Das blaue Licht“ und Hans Christian Andersen als „Das Feuerzeug“ erzählt haben, handelt von einem Mann, dem Unrecht geschieht – und der, kaum dass er Macht besitzt, selbst Unrecht tut. Ist er Opfer, Täter oder beides? Das Hexenberg Ensemble stellt diese Frage gleich zweimal. Der Prozess – mit Vlad Chiriac: In der ersten Fassung steht Vlad Chiriac allein auf der Bühne. Der Abend ist ein Flashback innerhalb eines Gerichtsverfahrens: Der Soldat sitzt in seiner Zelle, wird verhört, live sind die Stimmen der Zeug*innen zu hören. Schritt für Schritt setzt sich zusammen, was er getan hat. Das Stück formt kein Urteil vor – es legt die Taten offen.Das Publikum stimmt selbst ab: Wird der Soldat freigesprochen – oder landet er am Galgen?Die Nacht vor dem Urteil – mit Samia Chancrin: In der zweiten Fassung erzählt Samia Chancrin dieselbe Geschichte – als Schauspielerin, Sängerin und DJane. Sie spielt alle Figuren, allen voran den Soldaten, und erzeugt den Sound des Abends live: mit Loops, vertonten Passagen aus dem Originaltext des Märchens, eigenen Texten und Liedern. Es entsteht ein neues Format zwischen Konzert, Performance und Monolog.Ihre Fassung rückt in den Mittelpunkt, was in der Märchentradition oft unsichtbar bleibt: männlichen Übergriffe und die Verletzungen der Frauen. Sie fragt, was ein verletzter Mann mit seinem Schmerz tut, sobald er Macht hat. Gibt er ihn als Rache weiter – oder kann er ihn annehmen und die Kette durchbrechen?»Das blaue Licht« macht das Theater zum Gerichtssaal und die Zuschauer*innen zu Geschworenen – ein einmaliges Theatererlebnis über Schuld, Macht und Verantwortung.  -----Nur für Erwachsene – Zutritt ab 14 Jahren",
-   "endDate": "2027-01-16T05:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://rausgegangen.s3.amazonaws.com/uywgxanzfhiy.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10119",
-     "streetAddress": "Schönhauser Allee 176"
-    },
-    "name": "Pfefferberg Theater"
-   },
-   "name": "Das blaue Licht * ER  I Das blaue Licht * SIE",
-   "offers": {
-    "@type": "Offer",
-    "price": 0,
-    "priceCurrency": "EUR",
-    "url": "https://pfefferberg.billeto.net/basket/event/39/2038309121",
-    "validFrom": "2027-01-15T19:30+0100"
-   },
-   "startDate": "2027-01-15T19:30+0100"
-  }
- },
- "https://rausgegangen.de/events/die-u30-silvesterparty-unterm-berliner-fernsehturm-1/": {
-  "fetched": "2026-12-29T22:23:23+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Zum zweiten Mal feiert die Ü30 Party Berlin Silvester im Haus Ungarn – und lädt erneut zu einer der außergewöhnlichsten Silvesternächte der Hauptstadt ein! Am Donnerstag, den 31.12.2026 ab 21 Uhr, erwartet euch ein stilvoller Jahreswechsel in einer der spektakulärsten Locations Berlins – direkt am Alexanderplatz und mit einzigartigem Blick auf den Berliner Fernsehturm.Das Haus Ungarn begeistert mit großzügigen Innenbereichen, viel Platz zum Feiern und einem weitläufigen Außenbereich, der sich perfekt eignet, um um Mitternacht das beeindruckende Berliner Feuerwerk hautnah zu erleben. Für den passenden Empfang sorgt Concierge Gerry, der euch persönlich begrüßt und die Ü30-Gäste charmant auf eine unvergessliche Partynacht einstimmt.Freut euch auf eine ausgelassene Silvesterfeier mit bester Musik, stilvollem Ambiente, einem feierfreudigen Publikum und einer Atmosphäre, die den Jahreswechsel zu etwas ganz Besonderem macht. Begrüßt das neue Jahr an einem der schönsten Orte Berlins und erlebt eine Silvesternacht, die noch lange in Erinnerung bleibt – exklusiv für alle ab 30 Jahren. Datum: Do, 31.12.2026 ab 21 Uhr Location: Haus Ungarn Karl-Liebknecht-Straße 9 10178 Berlin Musik: House, Pop, RnB + 80s, 90s, 2000er & 2010er Classics VVK- Party-Tickets unter www.newyearseve.berlin und www.ue30party-berlin.de erhältlich:- VVK Partyticket: ab 24,99€ (Gruppentickets: 6für5) - Abendkasse ab 21 Uhr (sofern vorhanden)  Specials:- einzige Ü30 Silvesterparty in exklusiver Location in Berlin- Großer Außenbereich mit tollem Blick über das Berliner Feuerwerk- Silvester unterm Berliner Fernsehturm Silvester- Hotline: 030 - 319 88 18 60 oder 0177 – 576 56 38 Tischreservierung:info@newyearseve.berlin Webseiten:www.newyearseve.berlin and www.ue30party-berlin.de -Die Party ist ab 30 Jahren!-Gültigen Personalausweis/ Reisepass im Original für Zutritt notwendig!-Einlass unter Vorbehalt-EC Zahlung erst ab 30 Euro und nur an einer Bar möglich! Barzahlung wird empfohlen!-Das Türrecht obliegt der Haus Ungarn GmbH-selbstmitgebrachtes Feuerwerk/ Böller sind nicht erlaubt und werden von uns auch nicht aufbewahrt",
+   "description": "Feiert mit uns den Jahreswechsel in einer der außergewöhnlichsten Locations Berlins.Unter dem Motto DISCOTHÈQUE verwandelt sich das Spindler & Klatt direkt an der Spree erneut in eine stilvolle Silvesternacht voller Musik, Atmosphäre und besonderer Momente.Freut euch auf zwei abwechslungsreiche Dancefloors, erstklassige DJs und einen großzügigen beheizten Außenbereich mit direktem Blick auf die Spree.Die einzigartige Kombination aus urbanem Berlin-Flair, moderner Clubatmosphäre und einmaliger Wasserlage macht diese Nacht zu einem ganz besonderen Erlebnis.Wenn um Mitternacht die Korken knallen, bietet unsere weitläufige Terrasse direkt an der Spree die perfekte Kulisse, um das neue Jahr zu begrüßen. Erlebt den Blick auf das spektakuläre Berliner Feuerwerk und genießt einen der schönsten Silvestermomente der Hauptstadt.DISCOTHÈQUE steht für stilvolles Feiern, gute Musik, ein attraktives Publikum und eine Nacht, die weit über den Jahreswechsel hinaus in Erinnerung bleibt.Willkommen zu einer der schönsten Silvesterpartys Berlins – willkommen bei DISCOTHÈQUE im Spindler & Klatt. Datum: Do, 31.12.2026 ab 21 Uhr Location: Spindler & Klatt Köpenicker Str. 16-17 10997 Berlin Nähe U-Bhf Schlesisches Tor Musik: Main Floor: House, RnB, Pop, Partyhits & Classics 2nd Floor: Hip, RnB, 90er & 2000er Classics Specials: - Party auf zwei Floors- beheizte Outdoor Terrasse direkt an der Spree  VVK-Party-Tickets unter www.newyearseve.berlin erhältlich: - VVK Partytickets: ab 29,99€ - Abendkasse ab 21 Uhr (sofern vorhanden) Silvester- Hotline: 030 – 319 88 18 60 oder 0176-20117720 Tischreservierung:table@newyearseve.berlin Webseite:www.newyearseve.berlin -Die Party ist ab 18 Jahren!-Gültigen Personalausweis/ Reisepass im Original für Zutritt notwendig!-Einlass unter Vorbehalt-EC Zahlung erst ab 30 Euro an den Bars möglich-Das Türrecht obliegt der Spindler & Klatt GmbH-selbstmitgebrachtes Feuerwerk/ Böller sind nicht erlaubt und werden von uns auch nicht aufbewahrt",
    "endDate": "2027-01-01T05:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/eAkeC1fWRZ2pN5BI5HRH_260422-u30-silvesterparty-3112-teaser.jpg"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/ogcTv50QzOiBEm3vR9eG_260520-discotheque-new-year-spindler-teaser.jpg"
    ],
    "location": {
     "@type": "Place",
@@ -155,19 +122,19 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10178",
-     "streetAddress": "Karl-Liebknecht-Strasse 9"
+     "postalCode": "10997",
+     "streetAddress": "Köpenicker Straße 16"
     },
-    "name": "Haus Ungarn"
+    "name": "Spindler & Klatt"
    },
-   "name": "Die Ü30 Silvesterparty unterm Berliner Fernsehturm",
+   "name": "DISCOTHÈQUE – Die große Silvesterparty im Spindler & Klatt",
    "offers": {
     "@type": "Offer",
     "availability": "https://schema.org/InStock",
-    "price": "39.99",
+    "price": "49.99",
     "priceCurrency": "EUR",
-    "url": "https://partytickets.ditix.shop/event/gk5ovh7goompefda?t=false",
-    "validFrom": "2026-06-14T12:46+0200"
+    "url": "https://partytickets.ditix.shop/event/2cy5myh7ob107e7n?t=false",
+    "validFrom": "2026-06-14T12:39+0200"
    },
    "startDate": "2026-12-31T21:00+0100"
   }
@@ -554,16 +521,16 @@
   "tickets": "duct-tape-11",
   "tickets_ok": false
  },
- "https://rausgegangen.de/events/elysium-the-drag-show-0/": {
-  "fetched": "2026-12-29T22:23:23+01:00",
+ "https://rausgegangen.de/events/espresso-martini-workshop-17/": {
+  "fetched": "2026-12-30T03:02:07+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "ELYSIUM – A Drag Show by Angel De VilEin Sonntag, sieben Drag-Artists und eine Bühne voller Glamour!Bei ELYSIUM treffen vier Berliner Drag-Sensationen auf drei aufstrebende Artists, die die Chance bekommen, gemeinsam mit erfahrenen Profis die Bühne zu erobern. Freu dich auf einen abwechslungsreichen Abend voller Lip-Sync, extravaganten Looks, großer Persönlichkeiten und jeder Menge Drag-Magie!Ob eingefleischter Drag-Fan oder neugieriger Neuling, komm vorbei, genieß die Show und feier mit uns im Privatclub Berlin.Und das Beste: Wir starten früh!Einlass ist um 17:30 Uhr, Showbeginn um 18:00 Uhr. So bleibt noch genug vom Sonntag übrig, ganz ohne schlechtes Gewissen am nächsten Morgen. Sieben Artists. Eine Bühne. Ein Abend voller Drag. Wir sehen uns im ELYSIUM!",
-   "endDate": "2027-01-24T21:30+0100",
+   "description": "Der eleganteste Drink der Welt – Espresso Martini WorkshopIn unserem Workshop lernst du, wie du diesen ikonischen Cocktail perfekt zubereitest: cremig, stark und perfekt balanciert. Unter professioneller Anleitung erfährst du, worauf es bei Espresso, Kaffeelikör und Shaking-Technik wirklich ankommt. Neu dabei: leichte vegetarische und vegane Flammkuchen – frisch, knusprig und ideal zum Teilen während des Kurses.Ein Abend zwischen Workshop und Bar – voller Geschmack, Atmosphäre und Koffein.Wie läuft der Kurs ab?Nach einem herzlichen Empfang starten wir mit einer kurzen Einführung in die Geschichte und den Hype rund um den Espresso Martini. Anschließend geht’s direkt an den Shaker:Einführung in die Zutaten und Mixtechnik Schritt-für-Schritt-Anleitung für den klassischen Espresso Martini Individuelle Variationen (z. B. Salted Caramel, Coconut Cream oder Classic) Tasting der Drinks mit passenden Snacks und frischen, vegetarischen sowie veganen FlammkuchenZiele des KursesNach dem Kurs weißt du, wie du den perfekten Espresso Martini zubereitest und welche kleinen Handgriffe ihn auf Bar-Niveau bringen. Du lernst, Aromen zu balancieren, Texturen und Crema zu kontrollieren und deinen eigenen Signature-Style zu entwickeln.Inklusivleistungen2-stündiger Cocktailkurs mit professioneller Anleitung Welcome Drink Zubereitung von 3 Espresso-Martini-Variationen Mineralwasser und Snacks Vegetarische und vegane Flammkuchen als Snack – frisch, knusprig, ideal zum Teilen Tipps und Tricks vom Profi-BarkeeperWas du mit nach Hause nimmstDas Know-how für den perfekten Espresso Martini Eine Rezeptkarte zum Nachmixen Tipps zu Espresso, Equipment und Variationen Inspiration für deinen eigenen CocktailabendFür wen ist der Kurs geeignet?Für alle, die Espresso Martini lieben oder ihn endlich verstehen wollen – egal, ob Einsteiger:in oder Hobby-Mixolog:in. Perfekt für Freundesgruppen, Paare, Kolleg:innen oder als besonderes Geschenk.Ort und TeilnahmeDer Kurs findet ab sofort immer in unserer neuen Bar-Location statt. Adresse: Großbeerenstraße 32, 10965 Berlin-Kreuzberg.Bitte plane deine Anreise entsprechend ein. Weitere organisatorische Informationen erhältst du rechtzeitig vor deinem Event per E-Mail (bitte auch den SPAM-Ordner im Blick behalten).HinweisDie Teilnahme ist ab 18 Jahren möglich. Der Kurs beinhaltet die Verkostung alkoholischer Getränke und ist daher nicht für Minderjährige oder Personen geeignet, die keinen Alkohol konsumieren möchten.",
+   "endDate": "2027-01-10T17:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/94b8fbb957e14b6881d433f1c34c5638_design-ohne-titel.png"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/4eac7b20f176431fab1dbd3cf1ccc763_design-ohne-titel.png"
    ],
    "location": {
     "@type": "Place",
@@ -571,25 +538,21 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10997",
-     "streetAddress": "Skalitzer Strasse 85-86"
+     "postalCode": "10965",
+     "streetAddress": "Großbeerenstraße 32"
     },
-    "name": "Privatclub Berlin"
+    "name": "baracademy studio32"
    },
-   "name": "Elysium - The Drag Show",
+   "name": "Espresso Martini Workshop",
    "offers": {
     "@type": "Offer",
-    "price": "9.45",
+    "availability": "https://schema.org/InStock",
+    "price": "65.00",
     "priceCurrency": "EUR",
-    "url": "https://www.universe.com/events/elysium-tickets-3Z61T8?ref=Rausgegangen",
-    "validFrom": "2027-01-24T17:30+0100"
+    "url": "https://t.rausgegangen.de/tickets/espresso-martini-workshop-17",
+    "validFrom": "2026-12-29T09:20+0100"
    },
-   "organizer": {
-    "@type": "Organization",
-    "name": "Angel De Vil",
-    "url": "https://rausgegangen.de/organizations/angel-de-vil/"
-   },
-   "startDate": "2027-01-24T17:30+0100"
+   "startDate": "2027-01-10T15:00+0100"
   }
  },
  "https://rausgegangen.de/events/house-of-pride-hop-berlin-the-main-party-of-berlin-pride-0/": {
@@ -682,16 +645,304 @@
   "tickets": "house-of-pride-hop-berlin-the-main-party-of-berlin-pride",
   "tickets_ok": true
  },
- "https://rausgegangen.de/events/meo-wulf-therapie-1/": {
-  "fetched": "2026-12-29T22:23:23+01:00",
+ "https://rausgegangen.de/events/mon-laferte-femme-fatale-tour-berlin-0/": {
+  "fetched": "2026-12-30T03:02:07+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Stargäst*innen: Stargäst*innen:10.01.27 Aminata Belli02.04.27 Alex Mariah Peter14.07.27 Daniel ZillmannA-Prominente müssen zur Therapie. Das ist doch klar. Zum Glück gibt es Dr. Chris Darling ‒ eine Koryphäe auf ihrem Gebiet.Einmal pro Quartal lädt Dr. Darling einen Stargast in ihre Sprechstunde. Bevor den Promis aber Tabletten verschrieben werden, ist eine gründliche Anamnese notwendig.Das Erstgespräch. Und Sie dürfen dabei zuschauen!Die Vorbereitungen auf eine Therapiesitzung sind sehr aufschlussreich, bleiben jedoch vertraulich und sind nicht für die Öffentlichkeit bestimmt.  Nur so viel: Man muss viel schlucken – und zur richtigen Zeit die richtigen Fragen stellen: Was ist geschehen? Wann war das? Und warum tut das Herz manchmal so doll weh? Eine professionelle Diagnose verlangt viel Geschick. Und wenn es gut läuft, eine Menge Zupftücher.»Therapie« war bist jetzt mit den Stargäst:innen: Désirée Nick, Katja Riemann, Jochen Schropp und addeN.",
-   "endDate": "2027-01-11T05:00+0100",
+   "description": "Mon Laferte hält Widersprüche ziemlich locker zusammen: Bolero, Blues und Alternative Rock stehen bei ihr einfach nebeneinander. Für Deutschland bleibt es bei einem einzigen Termin, also eher seltene Gelegenheit als Routine 🎟️",
+   "endDate": "2027-01-24T23:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/dQ1A0YarRoWP6t5eACOw_meo-wulf-therapie-foto-maya-tuulia-frank-bb.jpg"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/vtallFEmTN2k2yw8a3RC_rbk-laferte-fb-eventheader10-30.jpg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10243",
+     "streetAddress": "Uber-Platz"
+    },
+    "name": "Uber Eats Music Hall"
+   },
+   "name": "MON LAFERTE // FEMME FATALE TOUR // BERLIN",
+   "offers": {
+    "@type": "Offer",
+    "price": "60.00",
+    "priceCurrency": "EUR",
+    "url": "https://www.reservix.de/tickets-mon-laferte/bedd06484-a5ae-48c6-aceb-45c84144ef7d",
+    "validFrom": "2027-01-24T20:00+0100"
+   },
+   "organizer": {
+    "@type": "Organization",
+    "name": "RBK Fusion",
+    "url": "https://rausgegangen.de/organizations/rbk-fusion/"
+   },
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "Mon Laferte"
+   },
+   "startDate": "2027-01-24T20:00+0100"
+  }
+ },
+ "https://rausgegangen.de/events/movie2menu-presents-das-wandelnde-schloss-1/": {
+  "fetched": "2026-12-30T03:02:07+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Den Filmfiguren beim Essen zuschauen und selbst Hunger bekommen? Das muss nicht sein. Bei Movie2Menu bekommst Du zu Das wandelnde Schloss die Gerichte und Getränke passend zu den Szenen serviert 🍿",
+   "endDate": "2027-03-20T05:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/7eb0a45c0cfb4dcb88e5a1607f3f9e76_das-wandelnde-schloss_titelbild.png"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10781",
+     "streetAddress": "Goltzstraße 32"
+    },
+    "name": "studio32"
+   },
+   "name": "Movie2Menu presents: Das wandelnde Schloss",
+   "offers": {
+    "@type": "AggregateOffer",
+    "highPrice": null,
+    "lowPrice": null,
+    "offerCount": 5,
+    "offers": [
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Plant Based mit Alkohol",
+      "price": "129.98",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Plant Based ohne Alkohol",
+      "price": "129.98",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Klassisch mit Alkohol",
+      "price": "129.98",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Klassisch ohne Alkohol",
+      "price": "129.98",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Getränkepauschale",
+      "price": "28.56",
+      "priceCurrency": "EUR"
+     }
+    ],
+    "priceCurrency": "EUR"
+   },
+   "organizer": [
+    {
+     "@type": "Organization",
+     "name": "Movie2Menu",
+     "url": "https://rausgegangen.de/organizations/movie2menu/"
+    },
+    {
+     "@type": "Organization",
+     "name": "Team - Movie2Menu GmbH",
+     "url": "https://rausgegangen.de/organizations/p-team-movie2menu-gmbh/"
+    }
+   ],
+   "startDate": "2027-03-19T18:30+0100"
+  }
+ },
+ "https://rausgegangen.de/events/movie2menu-presents-harry-potter-und-der-stein-der-weisen-59/": {
+  "fetched": "2026-12-30T03:02:07+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Harry Potter und der Stein der Weisen – Movie2Menu ExperienceTauche ein in die Welt von Hogwarts – Szene für Szene, Geschmack für Geschmack.Während Harry, Hermine und Ron ihr erstes Abenteuer erleben, servieren wir die Gerichte und Getränke, die im Film selbst vorkommen – zur gleichen Zeit auf der Leinwand und auf deinem Teller.Movie2Menu ist kein klassisches Dinner, sondern ein immersives Erlebnis, bei dem Kino und Kulinarik zu einer neuen Form der Erlebnisgastronomie verschmelzen.  Filmbeginn ist immer 30 Minuten nach Einlass. Einlass: 18:30 Uhr - 18:45 Uhr Filmbegin: 19:00 UhrDauer: ca. 2 Stunden 31 MinutenWir bieten sowohl alkoholische als auch alkoholfreie Begleitung an – bitte bei der Buchung auswählen.",
+   "endDate": "2027-01-09T05:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/213cc775e2f64565b927c8f064b2c992_titelbild.png"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "12043",
+     "streetAddress": "Ganghoferstraße 10"
+    },
+    "name": "Cherry on Top"
+   },
+   "name": "Movie2Menu presents: Harry Potter und der Stein der Weisen",
+   "offers": {
+    "@type": "AggregateOffer",
+    "highPrice": null,
+    "lowPrice": null,
+    "offerCount": 5,
+    "offers": [
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Plant Based mit Alkohol",
+      "price": "129.98",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Plant Based ohne Alkohol",
+      "price": "129.98",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Klassisch mit Alkohol",
+      "price": "129.98",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Klassisch ohne Alkohol",
+      "price": "129.98",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Getränkepauschale",
+      "price": "28.56",
+      "priceCurrency": "EUR"
+     }
+    ],
+    "priceCurrency": "EUR"
+   },
+   "organizer": [
+    {
+     "@type": "Organization",
+     "name": "Movie2Menu",
+     "url": "https://rausgegangen.de/organizations/movie2menu/"
+    },
+    {
+     "@type": "Organization",
+     "name": "Team - Movie2Menu GmbH",
+     "url": "https://rausgegangen.de/organizations/p-team-movie2menu-gmbh/"
+    }
+   ],
+   "startDate": "2027-01-08T18:30+0100"
+  }
+ },
+ "https://rausgegangen.de/events/movie2menu-presents-harry-potter-und-die-kammer-des-schrecke-4/": {
+  "fetched": "2026-12-30T03:02:07+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Harry Potter und die Kammer des Schreckens – Movie2Menu Experience Begleite Harry, Ron und Hermine zurück nach Hogwarts, wenn sich die Kammer des Schreckens öffnet und schmecke jedes Abenteuer mit. Genau in dem Augenblick, in dem die magischen Speisen und Getränke auf der Leinwand erscheinen, bringen wir sie frisch an deinen Platz. Movie2Menu ist kein klassisches Dinner, sondern ein immersives Erlebnis, bei dem Kino und Kulinarik zu einer neuen Form der Erlebnisgastronomie verschmelzen.Filmbeginn ist immer 30 Minuten nach Einlass.Einlass: 18:30 Uhr - 18:45 UhrFilmbegin: 19:00 Uhr Dauer: ca. 3 Stunden  Wir bieten sowohl alkoholische als auch alkoholfreie Begleitung an – bitte bei der Buchung auswählen.",
+   "endDate": "2027-06-25T06:00+0200",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/779d240c5aae4608ac7897e20d785163_titelbild.png"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10781",
+     "streetAddress": "Goltzstraße 32"
+    },
+    "name": "studio32"
+   },
+   "name": "Movie2Menu presents: Harry Potter und die Kammer des Schreckens",
+   "offers": {
+    "@type": "AggregateOffer",
+    "highPrice": null,
+    "lowPrice": null,
+    "offerCount": 5,
+    "offers": [
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Plant Based mit Alkohol",
+      "price": "129.98",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Plant Based ohne Alkohol",
+      "price": "129.98",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Klassisch mit Alkohol",
+      "price": "129.98",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Klassisch ohne Alkohol",
+      "price": "129.98",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Getränkepauschale",
+      "price": "28.56",
+      "priceCurrency": "EUR"
+     }
+    ],
+    "priceCurrency": "EUR"
+   },
+   "organizer": [
+    {
+     "@type": "Organization",
+     "name": "Movie2Menu",
+     "url": "https://rausgegangen.de/organizations/movie2menu/"
+    },
+    {
+     "@type": "Organization",
+     "name": "Team - Movie2Menu GmbH",
+     "url": "https://rausgegangen.de/organizations/p-team-movie2menu-gmbh/"
+    }
+   ],
+   "startDate": "2027-06-24T18:30+0200"
+  }
+ },
+ "https://rausgegangen.de/events/rachel-intervention-rachel-hat-talent-25/": {
+  "fetched": "2026-12-30T03:02:07+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "RACHEL HAT TALENT ist eine musikalische Drag-Supershow mit klassischen Rachel-Lipsync Performances, Comedy und exklusiven Livesongs – alles aus der Feder von Rachel Intervention.Es geht um nicht weniger als die große Frage nach dem Künstlerdasein, den steinigen Weg zum Erfolg und um Gewissensbisse:Rachel hat zwar Talent, aber die Karriere kommt einfach nicht richtig in Fahrt. Da kommt der jungen Künstlerin ein Aufruf zu einem Talent-Casting zu Ohren und gerade recht. Rachel nimmt teil und hofft auf ihren großen Durchbruch zum Superstar.Kann die Drag Queen sich durchsetzen und das Casting für sich entscheiden?",
+   "endDate": "2027-01-15T05:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/TLiSSACMS6GiAFOd5iSh_rachel-hat-talent-foto-julian-krissel-16-9.jpg"
    ],
    "location": {
     "@type": "Place",
@@ -704,15 +955,57 @@
     },
     "name": "BKA Theater"
    },
-   "name": "Meo Wulf: Therapie",
+   "name": "Rachel Intervention: RACHEL HAT TALENT",
    "offers": {
     "@type": "Offer",
-    "price": "24.00",
+    "price": 0,
     "priceCurrency": "EUR",
-    "url": "https://bka-theater-webshop.comfortticket.de/de/produktion/0d60aa6d-479d-4320-8251-af131be95f9c/528",
-    "validFrom": "2027-01-10T19:00+0100"
+    "url": "https://bka-theater-webshop.comfortticket.de/de/produktion/0d60aa6d-479d-4320-8251-af131be95f9c/432",
+    "validFrom": "2027-01-14T20:00+0100"
    },
-   "startDate": "2027-01-10T19:00+0100"
+   "startDate": "2027-01-14T20:00+0100"
+  }
+ },
+ "https://rausgegangen.de/events/tosha-offscript-show-0/": {
+  "fetched": "2026-12-30T03:02:07+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Toshas Stimme pendelt zwischen Autotune und trockenem Flow. Bei ihrer ersten eigenen Show als Hauptact in Berlin kannst Du hören, wie sie das mit melodischem Trap verbindet 🎟️",
+   "endDate": "2027-04-29T06:00+0200",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/1ec8f2316de54f23aa9b105f4d70ba91_01_credit_keabartsch.jpg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10999",
+     "streetAddress": "Skalitzer Str. 134"
+    },
+    "name": "Monarch"
+   },
+   "name": "tosha - OFFSCRIPT SHOW",
+   "offers": {
+    "@type": "Offer",
+    "price": "25.20",
+    "priceCurrency": "EUR",
+    "url": "https://vvk.link/4tgvt4g",
+    "validFrom": "2027-04-28T20:00+0200"
+   },
+   "organizer": {
+    "@type": "Organization",
+    "name": "eskapaden booking",
+    "url": "https://rausgegangen.de/organizations/page-for-team-eskapaden-booking-1/"
+   },
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "tosha"
+   },
+   "startDate": "2027-04-28T20:00+0200"
   }
  }
 }

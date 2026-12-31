@@ -1,45 +1,11 @@
 {
- "https://rausgegangen.de/events/berlins-biggest-haus-party-0/": {
-  "fetched": "2026-12-31T16:30:38+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Silvester, wie es sein soll: keine steife Gala, kein Clubstress, sondern eine richtig große Hausparty. Am 31. Dezember machen wir im LA18 in Reinickendorf die Türen auf und feiern bis morgens um sechs ins neue Jahr.🎤 Hip-Hop-Floor: Beats, Bars und Tracks, bei denen alle mitrappen. ⚡ Electro-Floor: Treibender Sound für alle, die bis zum Schluss tanzen wollen. 🎲 Games: Fordere deine Freunde heraus oder lern beim Spielen neue Leute kennen. 🛋️ Chill: Hinsetzen, durchatmen, quatschen. Und dann zurück auf den Floor.Dazu gibt's Drinks und viele Gründe, das Zimmer zu wechseln. Komm mit deiner Crew oder allein: Auf einer Hausparty bleibt niemand lange fremd.Wann: Donnerstag, 31. Dezember 2026, 20 bis 6 Uhr Wo: LA18 Foundation, Lindauer Allee 18, 13407 Berlin Tickets: 15 € im Vorverkauf, 20 € an der AbendkasseSichere dir dein Ticket im Vorverkauf und rutsch mit uns rein!",
-   "endDate": "2027-01-01T06:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/aed674e3d06d4076bc94551d6830daf2_la18_nye_hausparty_16x9.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "13407",
-     "streetAddress": "Lindauer Allee 18"
-    },
-    "name": "LA18 Foundation e.V."
-   },
-   "name": "Berlins Biggest Hausparty – NYE 2026 @ LA18",
-   "offers": {
-    "@type": "Offer",
-    "availability": "https://schema.org/InStock",
-    "price": "15.00",
-    "priceCurrency": "EUR",
-    "url": "https://t.rausgegangen.de/tickets/berlins-biggest-hausparty-nye-2026-la18",
-    "validFrom": "2026-12-26T22:43+0100"
-   },
-   "startDate": "2026-12-31T20:00+0100"
-  }
- },
- "https://rausgegangen.de/events/blackblock-by-moderat-8/": {
-  "fetched": "2026-12-31T16:30:38+01:00",
+ "https://rausgegangen.de/events/blackblock-by-moderat-4/": {
+  "fetched": "2026-12-31T22:59:26+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
    "description": "Der Klang erreicht Dich aus allen Richtungen. Für BLACKBLOCK lösen Moderat die übliche Trennung zwischen sich und dem Publikum auf und teilen den Raum mit ihren Gästen 👀",
-   "endDate": "2027-10-15T22:00+0200",
+   "endDate": "2027-10-09T22:00+0200",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
     "https://s3.eu-central-1.amazonaws.com/rausgegangen/4c5427a734514e7aba3f65e4a68a56ee_blackblock_facebook_1920x1080.jpg"
@@ -60,13 +26,107 @@
     "@type": "Offer",
     "price": 0,
     "priceCurrency": "EUR",
-    "validFrom": "2027-10-15T20:00+0200"
+    "url": "https://blackblock.live/",
+    "validFrom": "2027-10-09T20:00+0200"
    },
-   "startDate": "2027-10-15T20:00+0200"
+   "organizer": {
+    "@type": "Organization",
+    "name": "TingelTangel",
+    "url": "https://rausgegangen.de/organizations/tingel-tangel-gmbh/"
+   },
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "MODERAT"
+   },
+   "startDate": "2027-10-09T20:00+0200"
+  }
+ },
+ "https://rausgegangen.de/events/bruchbude-bis-keiner-mehr-kann-tour-2027-2/": {
+  "fetched": "2026-12-31T22:59:26+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Bevor BRUCHBUDE eine Band waren, machten die Zwillinge Finn und Jonas als Duo Musik. Auf der Bühne hörst Du sie jetzt mit Gitarren, die ordentlich knistern ⚡",
+   "endDate": "2027-10-25T23:00+0200",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/a36d1c51f9934950b0483b34ccbc3e06_facebook-event-header-bruchbude-bis-keiner-mehr-kann-tour-2027-1.jpg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10997",
+     "streetAddress": "Cuvrystr. 7"
+    },
+    "name": "Lido"
+   },
+   "name": "BRUCHBUDE • BIS KEINER MEHR KANN TOUR 2027",
+   "offers": {
+    "@type": "Offer",
+    "price": "35.10",
+    "priceCurrency": "EUR",
+    "url": "https://bruchbude.krasserstoff.com",
+    "validFrom": "2027-10-25T19:00+0200"
+   },
+   "organizer": {
+    "@type": "Organization",
+    "name": "LANDSTREICHER BOOKING",
+    "url": "https://rausgegangen.de/organizations/landstreicher-booking-ah-fk3y/"
+   },
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "BRUCHBUDE"
+   },
+   "startDate": "2027-10-25T19:00+0200"
+  }
+ },
+ "https://rausgegangen.de/events/charlotte-adigery-bolis-pupul-5/": {
+  "fetched": "2026-12-31T22:59:26+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Der Titel Mainland Madinina verweist auf die familiären Wurzeln von Charlotte Adigéry und Bolis Pupul in China und auf Martinique. Auf dem neuen Album geht es auch um Trauer und Elternschaft 👀",
+   "endDate": "2027-03-11T22:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/d60e5aba4fed494aba014a7c9c88cee3_261025_cb_tour-poster_tt_germany_16x9.jpg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10245",
+     "streetAddress": "Revaler Straße 99"
+    },
+    "name": "Astra Kulturhaus"
+   },
+   "name": "Charlotte Adigéry & Bolis Pupul",
+   "offers": {
+    "@type": "Offer",
+    "price": 0,
+    "priceCurrency": "EUR",
+    "url": "https://tingeltangel.berlin/shows/cabp",
+    "validFrom": "2027-03-11T20:00+0100"
+   },
+   "organizer": {
+    "@type": "Organization",
+    "name": "TingelTangel",
+    "url": "https://rausgegangen.de/organizations/tingel-tangel-gmbh/"
+   },
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "Charlotte Adigéry & Bolis Pupul"
+   },
+   "startDate": "2027-03-11T20:00+0100"
   }
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-0/": {
-  "fetched": "2026-12-31T16:30:38+01:00",
+  "fetched": "2026-12-31T22:59:26+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -104,7 +164,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-31T16:30:38+01:00",
+  "fetched": "2026-12-31T22:59:26+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -142,7 +202,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-31T16:30:38+01:00",
+  "fetched": "2026-12-31T22:59:26+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -180,7 +240,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-31T16:30:38+01:00",
+  "fetched": "2026-12-31T22:59:26+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -218,7 +278,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-31T16:30:38+01:00",
+  "fetched": "2026-12-31T22:59:26+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -256,7 +316,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-31T16:30:38+01:00",
+  "fetched": "2026-12-31T22:59:26+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -294,7 +354,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-31T16:30:38+01:00",
+  "fetched": "2026-12-31T22:59:26+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -332,7 +392,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-4/": {
-  "fetched": "2026-12-31T16:30:38+01:00",
+  "fetched": "2026-12-31T22:59:26+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -370,7 +430,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-5/": {
-  "fetched": "2026-12-31T16:30:38+01:00",
+  "fetched": "2026-12-31T22:59:26+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -447,8 +507,80 @@
   "tickets": "duct-tape-11",
   "tickets_ok": false
  },
+ "https://rausgegangen.de/events/elysium-the-drag-show-0/": {
+  "fetched": "2026-12-31T22:59:26+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "ELYSIUM – A Drag Show by Angel De VilEin Sonntag, sieben Drag-Artists und eine Bühne voller Glamour!Bei ELYSIUM treffen vier Berliner Drag-Sensationen auf drei aufstrebende Artists, die die Chance bekommen, gemeinsam mit erfahrenen Profis die Bühne zu erobern. Freu dich auf einen abwechslungsreichen Abend voller Lip-Sync, extravaganten Looks, großer Persönlichkeiten und jeder Menge Drag-Magie!Ob eingefleischter Drag-Fan oder neugieriger Neuling, komm vorbei, genieß die Show und feier mit uns im Privatclub Berlin.Und das Beste: Wir starten früh!Einlass ist um 17:30 Uhr, Showbeginn um 18:00 Uhr. So bleibt noch genug vom Sonntag übrig, ganz ohne schlechtes Gewissen am nächsten Morgen. Sieben Artists. Eine Bühne. Ein Abend voller Drag. Wir sehen uns im ELYSIUM!",
+   "endDate": "2027-01-24T21:30+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/94b8fbb957e14b6881d433f1c34c5638_design-ohne-titel.png"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10997",
+     "streetAddress": "Skalitzer Strasse 85-86"
+    },
+    "name": "Privatclub Berlin"
+   },
+   "name": "Elysium - The Drag Show",
+   "offers": {
+    "@type": "Offer",
+    "price": "9.45",
+    "priceCurrency": "EUR",
+    "url": "https://www.universe.com/events/elysium-tickets-3Z61T8?ref=Rausgegangen",
+    "validFrom": "2027-01-24T17:30+0100"
+   },
+   "organizer": {
+    "@type": "Organization",
+    "name": "Angel De Vil",
+    "url": "https://rausgegangen.de/organizations/angel-de-vil/"
+   },
+   "startDate": "2027-01-24T17:30+0100"
+  }
+ },
+ "https://rausgegangen.de/events/espresso-martini-workshop-17/": {
+  "fetched": "2026-12-31T22:59:26+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Der eleganteste Drink der Welt – Espresso Martini WorkshopIn unserem Workshop lernst du, wie du diesen ikonischen Cocktail perfekt zubereitest: cremig, stark und perfekt balanciert. Unter professioneller Anleitung erfährst du, worauf es bei Espresso, Kaffeelikör und Shaking-Technik wirklich ankommt. Neu dabei: leichte vegetarische und vegane Flammkuchen – frisch, knusprig und ideal zum Teilen während des Kurses.Ein Abend zwischen Workshop und Bar – voller Geschmack, Atmosphäre und Koffein.Wie läuft der Kurs ab?Nach einem herzlichen Empfang starten wir mit einer kurzen Einführung in die Geschichte und den Hype rund um den Espresso Martini. Anschließend geht’s direkt an den Shaker:Einführung in die Zutaten und Mixtechnik Schritt-für-Schritt-Anleitung für den klassischen Espresso Martini Individuelle Variationen (z. B. Salted Caramel, Coconut Cream oder Classic) Tasting der Drinks mit passenden Snacks und frischen, vegetarischen sowie veganen FlammkuchenZiele des KursesNach dem Kurs weißt du, wie du den perfekten Espresso Martini zubereitest und welche kleinen Handgriffe ihn auf Bar-Niveau bringen. Du lernst, Aromen zu balancieren, Texturen und Crema zu kontrollieren und deinen eigenen Signature-Style zu entwickeln.Inklusivleistungen2-stündiger Cocktailkurs mit professioneller Anleitung Welcome Drink Zubereitung von 3 Espresso-Martini-Variationen Mineralwasser und Snacks Vegetarische und vegane Flammkuchen als Snack – frisch, knusprig, ideal zum Teilen Tipps und Tricks vom Profi-BarkeeperWas du mit nach Hause nimmstDas Know-how für den perfekten Espresso Martini Eine Rezeptkarte zum Nachmixen Tipps zu Espresso, Equipment und Variationen Inspiration für deinen eigenen CocktailabendFür wen ist der Kurs geeignet?Für alle, die Espresso Martini lieben oder ihn endlich verstehen wollen – egal, ob Einsteiger:in oder Hobby-Mixolog:in. Perfekt für Freundesgruppen, Paare, Kolleg:innen oder als besonderes Geschenk.Ort und TeilnahmeDer Kurs findet ab sofort immer in unserer neuen Bar-Location statt. Adresse: Großbeerenstraße 32, 10965 Berlin-Kreuzberg.Bitte plane deine Anreise entsprechend ein. Weitere organisatorische Informationen erhältst du rechtzeitig vor deinem Event per E-Mail (bitte auch den SPAM-Ordner im Blick behalten).HinweisDie Teilnahme ist ab 18 Jahren möglich. Der Kurs beinhaltet die Verkostung alkoholischer Getränke und ist daher nicht für Minderjährige oder Personen geeignet, die keinen Alkohol konsumieren möchten.",
+   "endDate": "2027-01-10T17:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/4eac7b20f176431fab1dbd3cf1ccc763_design-ohne-titel.png"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10965",
+     "streetAddress": "Großbeerenstraße 32"
+    },
+    "name": "baracademy studio32"
+   },
+   "name": "Espresso Martini Workshop",
+   "offers": {
+    "@type": "Offer",
+    "availability": "https://schema.org/InStock",
+    "price": "65.00",
+    "priceCurrency": "EUR",
+    "url": "https://t.rausgegangen.de/tickets/espresso-martini-workshop-17",
+    "validFrom": "2026-12-29T09:20+0100"
+   },
+   "startDate": "2027-01-10T15:00+0100"
+  }
+ },
  "https://rausgegangen.de/events/house-of-pride-hop-berlin-the-main-party-of-berlin-pride-0/": {
-  "fetched": "2026-12-31T16:30:38+01:00",
+  "fetched": "2026-12-31T22:59:26+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -537,16 +669,50 @@
   "tickets": "house-of-pride-hop-berlin-the-main-party-of-berlin-pride",
   "tickets_ok": true
  },
- "https://rausgegangen.de/events/jacky-oh-weinhaus-miss-ivanka-t-su-leiwand-0/": {
-  "fetched": "2026-12-31T16:30:38+01:00",
+ "https://rausgegangen.de/events/kalin-brothers-first-time-in-berlin-mad-series-0/": {
+  "fetched": "2026-12-31T22:59:26+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Talkgäst*innen: 03.01.27 - Darius Galasi & JOEL (The Voice Of Germany)Geballte Power aus den Gefilden des Weißwurstäquators: Oberfranken und Oberösterreich vereint auf einer Bühne. Jacky-Oh Weinhaus und Miss Ivanka T. laden vollmundig zur neuen Showsensation Süß & Leiwand ins BKA Theater ein. Mit einer rasanten Mischung aus Klamauk und Aufklärung moderieren die beiden Diven durch eine neue Variante von Weinhausens beliebtem Lifestyle- und Abendmagazin. Mit wechselnden Gäst*innen aus Politik, Film, Musik und Influencer*innentum wird dem geneigten Publikum eine unterhaltsame Mischung aus Inhalt, Quatsch und Mundart geboten. Süß & Leiwand. Dein neues Lieblingsformat aus dem BKA Theater. Live, in Farbe, mit bunt und natürlich in jedem Internet – auch in deiner Nähe. Iconic, legendär und definitiv sensationell. ",
-   "endDate": "2027-01-04T05:00+0100",
+   "description": "KALIN BROTHERS – First Time in Berlin by MAD SERIES Zum ersten Mal in Berlin: Am 2. Januar 2027 bringt MAD SERIES die @kalinbrothersofficial aus Belgien ins THE CLOUD.Feiert mit uns ihre Berlin-Premiere und startet mit House, Afro House & Global Sound ins neue Jahr!DJ Line-up: @kalinbrothersofficial (Belgien), @alexanderdagreat.ofc (Berlin), @miguel_wave (Berlin), @this.is_kj (Leipzig)Location: THE CLOUD, Alexanderstraße 7, Berlin – Eingang Otto-Braun-StraßeEinlass: Samstag, 02.01.2027 ab 23 Uhr, ab 18 JahrenSound: House, Afro House, Global SoundNur begrenztes Ticketkontingen",
+   "endDate": "2027-01-03T05:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/zTF71phDTjGG50m1Nq7i_suss-und-leiwand-motiv-jacky-oh-weinhaus-original.jpg"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/d855457bee2a4404a3525378ca087032_8761d6cf-5c16-4e12-bdbf-4e2c041c6773.png"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10178",
+     "streetAddress": "Alexanderstraße 7"
+    },
+    "name": "The Cloud"
+   },
+   "name": "Kalin Brothers – First Time in Berlin | Mad Series",
+   "offers": {
+    "@type": "AggregateOffer",
+    "highPrice": null,
+    "lowPrice": null,
+    "offerCount": 0,
+    "offers": [],
+    "priceCurrency": "EUR"
+   },
+   "startDate": "2027-01-02T23:00+0100"
+  }
+ },
+ "https://rausgegangen.de/events/meo-wulf-therapie-1/": {
+  "fetched": "2026-12-31T22:59:26+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Stargäst*innen: Stargäst*innen:10.01.27 Aminata Belli02.04.27 Alex Mariah Peter14.07.27 Daniel ZillmannA-Prominente müssen zur Therapie. Das ist doch klar. Zum Glück gibt es Dr. Chris Darling ‒ eine Koryphäe auf ihrem Gebiet.Einmal pro Quartal lädt Dr. Darling einen Stargast in ihre Sprechstunde. Bevor den Promis aber Tabletten verschrieben werden, ist eine gründliche Anamnese notwendig.Das Erstgespräch. Und Sie dürfen dabei zuschauen!Die Vorbereitungen auf eine Therapiesitzung sind sehr aufschlussreich, bleiben jedoch vertraulich und sind nicht für die Öffentlichkeit bestimmt.  Nur so viel: Man muss viel schlucken – und zur richtigen Zeit die richtigen Fragen stellen: Was ist geschehen? Wann war das? Und warum tut das Herz manchmal so doll weh? Eine professionelle Diagnose verlangt viel Geschick. Und wenn es gut läuft, eine Menge Zupftücher.»Therapie« war bist jetzt mit den Stargäst:innen: Désirée Nick, Katja Riemann, Jochen Schropp und addeN.",
+   "endDate": "2027-01-11T05:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/dQ1A0YarRoWP6t5eACOw_meo-wulf-therapie-foto-maya-tuulia-frank-bb.jpg"
    ],
    "location": {
     "@type": "Place",
@@ -559,26 +725,27 @@
     },
     "name": "BKA Theater"
    },
-   "name": "Jacky-Oh Weinhaus & Miss Ivanka T.: Süß & Leiwand",
+   "name": "Meo Wulf: Therapie",
    "offers": {
     "@type": "Offer",
-    "price": "27.00",
+    "price": "24.00",
     "priceCurrency": "EUR",
-    "validFrom": "2027-01-03T19:00+0100"
+    "url": "https://bka-theater-webshop.comfortticket.de/de/produktion/0d60aa6d-479d-4320-8251-af131be95f9c/528",
+    "validFrom": "2027-01-10T19:00+0100"
    },
-   "startDate": "2027-01-03T19:00+0100"
+   "startDate": "2027-01-10T19:00+0100"
   }
  },
- "https://rausgegangen.de/events/jungle-by-night-20/": {
-  "fetched": "2026-12-31T16:30:38+01:00",
+ "https://rausgegangen.de/events/stop-over-6-large-ensembles-part-2-0/": {
+  "fetched": "2026-12-31T22:59:26+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Endlos durch Feeds scrollen und auf Bestätigung warten: Davon erzählen Jungle by Night auf ihrem Album Bar Dancing. Zum ersten Mal hörst Du die bisher instrumentale Band dabei auch singen 👀",
-   "endDate": "2027-04-16T22:00+0200",
+   "description": "Mit STOP OVER 6 – Large Ensembles widmet sich die Pilotphase Zentrum Under Construction groß besetzten Jazz- und Improvisationsensembles. Das Format rückt herausragende Komponist*innen und Ensembles der Freien Szene in den Mittelpunkt, stellt die notwendigen organisatorischen und finanziellen Ressourcen bereit, die für Projekte dieser Größenordnung erforderlich sind und eröffnet damit die Möglichkeit für künstlerische Kooperationen und Positionen außerhalb etablierter Institutionen wie Rundfunk-Bigbands. Für STOP OVER 6 entwickeln insgesamt fünf Komponist*innen im Vorfeld neue Programme für Ensembles mit 12 bis 18 Musiker*innen, die nach einer intensiven Probenphase am 26. und 27. Januar 2027 im Konzerthaus Berlin zur Uraufführung kommen. Die Projekte wurden von einem unabhängigen Kuratorium ausgewählt und stehen exemplarisch für die künstlerische Vielfalt und Innovationskraft der aktuellen Jazz- und Improvisationsszene. Von traditionell geprägten Big-Band-Konzepten bis hin zu experimentellen Large-Ensemble-Formaten soll die Bandbreite aktueller Jazzpositionen sichtbar werden. STOP OVER 6 schafft den Raum, großformatige künstlerische Visionen unter professionellen Bedingungen zu realisieren und präsentieren. Kuratorium Peter Ehwald, Niels Klein und Lisa Wulff27. Januar 2027 | 19 Uhr | Konzerthaus Berlin | Werner-Otto-Saal SET 1Spielvereinigung Sued – Rebecca Trescher Rebecca Trescher: Komposition Lukas Diller: AltsaxophonSimon Bodensiek: AltsaxophonJohannes Moritz: TenorsaxophonLorenz Bergler: TenorsaxophonFriederike Bartel: Baritonsaxophon Patrick Schanze: TrompeteLuke Strange: TrompeteFrida Beck: TrompeteJannicke Hagen: Trompete Stephan Krause: PosauneAndreas Uhlmann: PosauneLudwig Kociok: PosauneMaxine Troglauer: Posaune Andreas Feith: KlavierMax Löbner: GitarreLorenz Heigenhuber: KontrabassMax Stadtfeld: Schlagzeug ",
+   "endDate": "2027-01-27T21:15+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/54717896913a47f9a5cfeeb7863f9732_jbn-bdt_1920x1080_de-dates.jpg"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/fd706c2f3eed41378f7e6d81e5cb39fa_so6_keyvisual_lineup_jan27.png"
    ],
    "location": {
     "@type": "Place",
@@ -586,115 +753,29 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10997",
-     "streetAddress": "Cuvrystr. 7"
+     "postalCode": "10117",
+     "streetAddress": "Gendarmenmarkt"
     },
-    "name": "Lido"
+    "name": "Konzerthaus Berlin"
    },
-   "name": "Jungle by Night",
+   "name": "STOP OVER 6 – Large Ensembles | Part 2",
    "offers": {
     "@type": "Offer",
-    "price": 0,
+    "price": "27.30",
     "priceCurrency": "EUR",
-    "url": "https://tingeltangel.berlin/shows/junglebynight",
-    "validFrom": "2027-04-16T20:00+0200"
+    "url": "https://tickets.konzerthaus.de/eventim.webshop/webticket/shop?da=27.01.2027&uz=19%3A00&spst=20",
+    "validFrom": "2027-01-27T19:00+0100"
    },
    "organizer": {
     "@type": "Organization",
-    "name": "TingelTangel",
-    "url": "https://rausgegangen.de/organizations/tingel-tangel-gmbh/"
+    "name": "ZENTRUM UNDER CONSTRUCTION – Ein Zentrum für Jazz und Improvisierte Musik in Berlin – STOP OVER SERIES",
+    "url": "https://rausgegangen.de/organizations/zentrum-under-construction/"
    },
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "Jungle By Night"
-   },
-   "startDate": "2027-04-16T20:00+0200"
-  }
- },
- "https://rausgegangen.de/events/movie2menu-presents-harry-potter-und-die-kammer-des-schrecke-4/": {
-  "fetched": "2026-12-31T16:30:38+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Harry Potter und die Kammer des Schreckens – Movie2Menu Experience Begleite Harry, Ron und Hermine zurück nach Hogwarts, wenn sich die Kammer des Schreckens öffnet und schmecke jedes Abenteuer mit. Genau in dem Augenblick, in dem die magischen Speisen und Getränke auf der Leinwand erscheinen, bringen wir sie frisch an deinen Platz. Movie2Menu ist kein klassisches Dinner, sondern ein immersives Erlebnis, bei dem Kino und Kulinarik zu einer neuen Form der Erlebnisgastronomie verschmelzen.Filmbeginn ist immer 30 Minuten nach Einlass.Einlass: 18:30 Uhr - 18:45 UhrFilmbegin: 19:00 Uhr Dauer: ca. 3 Stunden  Wir bieten sowohl alkoholische als auch alkoholfreie Begleitung an – bitte bei der Buchung auswählen.",
-   "endDate": "2027-06-25T06:00+0200",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/779d240c5aae4608ac7897e20d785163_titelbild.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10781",
-     "streetAddress": "Goltzstraße 32"
-    },
-    "name": "studio32"
-   },
-   "name": "Movie2Menu presents: Harry Potter und die Kammer des Schreckens",
-   "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": null,
-    "lowPrice": null,
-    "offerCount": 5,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Plant Based mit Alkohol",
-      "price": "129.98",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Plant Based ohne Alkohol",
-      "price": "129.98",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Klassisch mit Alkohol",
-      "price": "129.98",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Klassisch ohne Alkohol",
-      "price": "129.98",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Getränkepauschale",
-      "price": "28.56",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
-   },
-   "organizer": [
-    {
-     "@type": "Organization",
-     "name": "Movie2Menu",
-     "url": "https://rausgegangen.de/organizations/movie2menu/"
-    },
-    {
-     "@type": "Organization",
-     "name": "Team - Movie2Menu GmbH",
-     "url": "https://rausgegangen.de/organizations/p-team-movie2menu-gmbh/"
-    }
-   ],
-   "startDate": "2027-06-24T18:30+0200"
+   "startDate": "2027-01-27T19:00+0100"
   }
  },
  "https://rausgegangen.de/events/tosha-offscript-show-0/": {
-  "fetched": "2026-12-31T16:30:38+01:00",
+  "fetched": "2026-12-31T22:59:26+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -736,7 +817,7 @@
   }
  },
  "https://rausgegangen.de/events/valentinstag-drag-show-by-duct-tape-2-shows-0/": {
-  "fetched": "2026-12-31T16:30:38+01:00",
+  "fetched": "2026-12-31T22:59:26+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -800,7 +881,7 @@
   "tickets_ok": true
  },
  "https://rausgegangen.de/events/valentinstag-drag-show-by-duct-tape-2-shows-1/": {
-  "fetched": "2026-12-31T16:30:38+01:00",
+  "fetched": "2026-12-31T22:59:26+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",

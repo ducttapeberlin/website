@@ -1,14 +1,14 @@
 {
- "https://rausgegangen.de/events/afro-haus-silvester-1/": {
-  "fetched": "2026-12-31T07:54:52+01:00",
+ "https://rausgegangen.de/events/berlins-biggest-haus-party-0/": {
+  "fetched": "2026-12-31T16:30:38+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "TBA",
-   "endDate": "2027-01-01T05:00+0100",
+   "description": "Silvester, wie es sein soll: keine steife Gala, kein Clubstress, sondern eine richtig große Hausparty. Am 31. Dezember machen wir im LA18 in Reinickendorf die Türen auf und feiern bis morgens um sechs ins neue Jahr.🎤 Hip-Hop-Floor: Beats, Bars und Tracks, bei denen alle mitrappen. ⚡ Electro-Floor: Treibender Sound für alle, die bis zum Schluss tanzen wollen. 🎲 Games: Fordere deine Freunde heraus oder lern beim Spielen neue Leute kennen. 🛋️ Chill: Hinsetzen, durchatmen, quatschen. Und dann zurück auf den Floor.Dazu gibt's Drinks und viele Gründe, das Zimmer zu wechseln. Komm mit deiner Crew oder allein: Auf einer Hausparty bleibt niemand lange fremd.Wann: Donnerstag, 31. Dezember 2026, 20 bis 6 Uhr Wo: LA18 Foundation, Lindauer Allee 18, 13407 Berlin Tickets: 15 € im Vorverkauf, 20 € an der AbendkasseSichere dir dein Ticket im Vorverkauf und rutsch mit uns rein!",
+   "endDate": "2027-01-01T06:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/6ba5a713f0714839a83d2725e7cc3a18_31122026-afro-haus-silvester-hd-event-1920x1080px.jpg"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/aed674e3d06d4076bc94551d6830daf2_la18_nye_hausparty_16x9.jpg"
    ],
    "location": {
     "@type": "Place",
@@ -16,35 +16,30 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10997",
-     "streetAddress": "Wrangelstraße 100"
+     "postalCode": "13407",
+     "streetAddress": "Lindauer Allee 18"
     },
-    "name": "YARD 900 - Creative Playground"
+    "name": "LA18 Foundation e.V."
    },
-   "name": "AFRO HAUS - Silvester",
+   "name": "Berlins Biggest Hausparty – NYE 2026 @ LA18",
    "offers": {
     "@type": "Offer",
     "availability": "https://schema.org/InStock",
-    "price": "33.70",
+    "price": "15.00",
     "priceCurrency": "EUR",
-    "url": "https://t.rausgegangen.de/tickets/afro-haus-silvester-1",
-    "validFrom": "2026-11-04T10:46+0100"
+    "url": "https://t.rausgegangen.de/tickets/berlins-biggest-hausparty-nye-2026-la18",
+    "validFrom": "2026-12-26T22:43+0100"
    },
-   "organizer": {
-    "@type": "Organization",
-    "name": "AFRO HAUS",
-    "url": "https://rausgegangen.de/organizations/afro-haus/"
-   },
-   "startDate": "2026-12-31T22:00+0100"
+   "startDate": "2026-12-31T20:00+0100"
   }
  },
- "https://rausgegangen.de/events/blackblock-by-moderat-7/": {
-  "fetched": "2026-12-31T07:54:52+01:00",
+ "https://rausgegangen.de/events/blackblock-by-moderat-8/": {
+  "fetched": "2026-12-31T16:30:38+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
    "description": "Der Klang erreicht Dich aus allen Richtungen. Für BLACKBLOCK lösen Moderat die übliche Trennung zwischen sich und dem Publikum auf und teilen den Raum mit ihren Gästen 👀",
-   "endDate": "2027-10-14T22:00+0200",
+   "endDate": "2027-10-15T22:00+0200",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
     "https://s3.eu-central-1.amazonaws.com/rausgegangen/4c5427a734514e7aba3f65e4a68a56ee_blackblock_facebook_1920x1080.jpg"
@@ -65,13 +60,13 @@
     "@type": "Offer",
     "price": 0,
     "priceCurrency": "EUR",
-    "validFrom": "2027-10-14T20:00+0200"
+    "validFrom": "2027-10-15T20:00+0200"
    },
-   "startDate": "2027-10-14T20:00+0200"
+   "startDate": "2027-10-15T20:00+0200"
   }
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-0/": {
-  "fetched": "2026-12-31T07:54:52+01:00",
+  "fetched": "2026-12-31T16:30:38+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -109,7 +104,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-31T07:54:52+01:00",
+  "fetched": "2026-12-31T16:30:38+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -147,7 +142,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-31T07:54:52+01:00",
+  "fetched": "2026-12-31T16:30:38+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -185,7 +180,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-31T07:54:52+01:00",
+  "fetched": "2026-12-31T16:30:38+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -223,7 +218,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-1/": {
-  "fetched": "2026-12-31T07:54:52+01:00",
+  "fetched": "2026-12-31T16:30:38+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -261,7 +256,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-2/": {
-  "fetched": "2026-12-31T07:54:52+01:00",
+  "fetched": "2026-12-31T16:30:38+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -299,7 +294,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-3/": {
-  "fetched": "2026-12-31T07:54:52+01:00",
+  "fetched": "2026-12-31T16:30:38+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -337,7 +332,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-4/": {
-  "fetched": "2026-12-31T07:54:52+01:00",
+  "fetched": "2026-12-31T16:30:38+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -375,7 +370,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-5/": {
-  "fetched": "2026-12-31T07:54:52+01:00",
+  "fetched": "2026-12-31T16:30:38+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -413,7 +408,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/duct-tape-11/": {
-  "fetched": "2026-12-31T07:54:52+01:00",
+  "fetched": "2026-12-31T16:30:38+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -452,57 +447,8 @@
   "tickets": "duct-tape-11",
   "tickets_ok": false
  },
- "https://rausgegangen.de/events/food-footage-notes-on-remembering-0/": {
-  "fetched": "2026-12-31T07:54:52+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Was bleibt von einem Leben unter politischer Verfolgung? In A Memory in Khaki erzählen fünf Menschen von ihren Erinnerungen nach der syrischen Revolution. Du kannst den Film kostenlos sehen 👀",
-   "endDate": "2027-01-28T05:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/7686bd4f4b364ec68af8a5cf30c0e866_ff_notes-on-remembering_banner.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10551",
-     "streetAddress": "Siemensstraße 27"
-    },
-    "name": "ZK/U - Zentrum für Kunst und Urbanistik"
-   },
-   "name": "FOOD & FOOTAGE: Notes on Remembering",
-   "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": "15.00",
-    "lowPrice": "0.00",
-    "offerCount": 2,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "FOOD & FOOTAGE (Film inkl. Menü)",
-      "price": "15.00",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "FOOTAGE (nur Film)",
-      "price": "0.00",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
-   },
-   "startDate": "2027-01-27T18:30+0100"
-  }
- },
  "https://rausgegangen.de/events/house-of-pride-hop-berlin-the-main-party-of-berlin-pride-0/": {
-  "fetched": "2026-12-31T07:54:52+01:00",
+  "fetched": "2026-12-31T16:30:38+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -591,8 +537,40 @@
   "tickets": "house-of-pride-hop-berlin-the-main-party-of-berlin-pride",
   "tickets_ok": true
  },
+ "https://rausgegangen.de/events/jacky-oh-weinhaus-miss-ivanka-t-su-leiwand-0/": {
+  "fetched": "2026-12-31T16:30:38+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Talkgäst*innen: 03.01.27 - Darius Galasi & JOEL (The Voice Of Germany)Geballte Power aus den Gefilden des Weißwurstäquators: Oberfranken und Oberösterreich vereint auf einer Bühne. Jacky-Oh Weinhaus und Miss Ivanka T. laden vollmundig zur neuen Showsensation Süß & Leiwand ins BKA Theater ein. Mit einer rasanten Mischung aus Klamauk und Aufklärung moderieren die beiden Diven durch eine neue Variante von Weinhausens beliebtem Lifestyle- und Abendmagazin. Mit wechselnden Gäst*innen aus Politik, Film, Musik und Influencer*innentum wird dem geneigten Publikum eine unterhaltsame Mischung aus Inhalt, Quatsch und Mundart geboten. Süß & Leiwand. Dein neues Lieblingsformat aus dem BKA Theater. Live, in Farbe, mit bunt und natürlich in jedem Internet – auch in deiner Nähe. Iconic, legendär und definitiv sensationell. ",
+   "endDate": "2027-01-04T05:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/zTF71phDTjGG50m1Nq7i_suss-und-leiwand-motiv-jacky-oh-weinhaus-original.jpg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10961",
+     "streetAddress": "Mehringdamm 34"
+    },
+    "name": "BKA Theater"
+   },
+   "name": "Jacky-Oh Weinhaus & Miss Ivanka T.: Süß & Leiwand",
+   "offers": {
+    "@type": "Offer",
+    "price": "27.00",
+    "priceCurrency": "EUR",
+    "validFrom": "2027-01-03T19:00+0100"
+   },
+   "startDate": "2027-01-03T19:00+0100"
+  }
+ },
  "https://rausgegangen.de/events/jungle-by-night-20/": {
-  "fetched": "2026-12-31T07:54:52+01:00",
+  "fetched": "2026-12-31T16:30:38+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -633,16 +611,16 @@
    "startDate": "2027-04-16T20:00+0200"
   }
  },
- "https://rausgegangen.de/events/kalin-brothers-first-time-in-berlin-mad-series-0/": {
-  "fetched": "2026-12-31T07:54:52+01:00",
+ "https://rausgegangen.de/events/movie2menu-presents-harry-potter-und-die-kammer-des-schrecke-4/": {
+  "fetched": "2026-12-31T16:30:38+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "KALIN BROTHERS – First Time in Berlin by MAD SERIES Zum ersten Mal in Berlin: Am 2. Januar 2027 bringt MAD SERIES die @kalinbrothersofficial aus Belgien ins THE CLOUD.Feiert mit uns ihre Berlin-Premiere und startet mit House, Afro House & Global Sound ins neue Jahr!DJ Line-up: @kalinbrothersofficial (Belgien), @alexanderdagreat.ofc (Berlin), @miguel_wave (Berlin), @this.is_kj (Leipzig)Location: THE CLOUD, Alexanderstraße 7, Berlin – Eingang Otto-Braun-StraßeEinlass: Samstag, 02.01.2027 ab 23 Uhr, ab 18 JahrenSound: House, Afro House, Global SoundNur begrenztes Ticketkontingen",
-   "endDate": "2027-01-03T05:00+0100",
+   "description": "Harry Potter und die Kammer des Schreckens – Movie2Menu Experience Begleite Harry, Ron und Hermine zurück nach Hogwarts, wenn sich die Kammer des Schreckens öffnet und schmecke jedes Abenteuer mit. Genau in dem Augenblick, in dem die magischen Speisen und Getränke auf der Leinwand erscheinen, bringen wir sie frisch an deinen Platz. Movie2Menu ist kein klassisches Dinner, sondern ein immersives Erlebnis, bei dem Kino und Kulinarik zu einer neuen Form der Erlebnisgastronomie verschmelzen.Filmbeginn ist immer 30 Minuten nach Einlass.Einlass: 18:30 Uhr - 18:45 UhrFilmbegin: 19:00 Uhr Dauer: ca. 3 Stunden  Wir bieten sowohl alkoholische als auch alkoholfreie Begleitung an – bitte bei der Buchung auswählen.",
+   "endDate": "2027-06-25T06:00+0200",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/d855457bee2a4404a3525378ca087032_8761d6cf-5c16-4e12-bdbf-4e2c041c6773.png"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/779d240c5aae4608ac7897e20d785163_titelbild.png"
    ],
    "location": {
     "@type": "Place",
@@ -650,121 +628,115 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10178",
-     "streetAddress": "Alexanderstraße 7"
+     "postalCode": "10781",
+     "streetAddress": "Goltzstraße 32"
     },
-    "name": "The Cloud"
+    "name": "studio32"
    },
-   "name": "Kalin Brothers – First Time in Berlin | Mad Series",
+   "name": "Movie2Menu presents: Harry Potter und die Kammer des Schreckens",
    "offers": {
     "@type": "AggregateOffer",
     "highPrice": null,
     "lowPrice": null,
-    "offerCount": 0,
-    "offers": [],
-    "priceCurrency": "EUR"
-   },
-   "startDate": "2027-01-02T23:00+0100"
-  }
- },
- "https://rausgegangen.de/events/millennial-mixtape-das-revival-der-nullerjahre-auf-3-floors-1/": {
-  "fetched": "2026-12-31T07:54:52+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Mainfloor: DJ Bensh (Millennial Pop-Mix)Loungefloor: Little A (00er R'n'B HipHop)Salonfloor: Ms Lightning «Ist das noch Indie?!»  Wir bringen SexyBack! Am Samstag, den 09. Januar, verwandelt sich unser kleiner Wohlfühlclub in das Epizentrum für pure Nullerjahre-Nostalgie. Mit dem „Millennial Mixtape“ feiern wir den Sound und das Lebensgefühl eines unvergesslich unbeschwerten Jahrzehnts.Drei Floors – Drei Welten Egal, welche Musikrichtung eure Jugend geprägt hat – auf dem „Millennial Mixtape“ finden alle ihre ganz persönlichen absoluten 00er Banger:• Mainflloor: Die Pop-Explosion! – Hier regieren die Königinnen und Könige der Nullerjahre. Tanzt zu Britney Spears, den No Angels, Justin Timberlake, Shakira und der besten Kylie ever.• Radaufloor: Der Hip-Hop & R&B Mix – Hey Ya, willkommen In da Club! Fette Bässe und smoother Groove. Freut euch auf die Tracks von Eminem, 50 Cent, Beyoncé, Nelly und Usher.• Salon: Indie & Rock-Alternative selektiert von Ms Lightning – «Ist das noch Indie?!» Wir sagen: Das ist Disco! Von Arctic Monkeys bis Whitney Houston, von Kraftklub bis Charli XCX und von Two Door Cinema Club bis Nina Chuba wird für alle etwas dabei sein! Die Hardfacts:• Event: Millennial Mixtape – Das Revival der Nullerjahre auf 3 Floors!• Wann: Samstag, 09. Januar 2027, ab 21:00 Uhr• Wo: Frannz Club (in der Kulturbrauerei), Schönhauser Allee 36, 10435 Berlin• Eintritt: Early Bird für 8,00 Euro (nur von 21:00 bis 22:00 Uhr und nur an der Abendkasse), danach regulär 12,00 Euro an der Abendkasse. Sichert euch euren Platz auf der Tanzfläche und spult mit uns das Mixtape eurer Jugend zurück!",
-   "endDate": "2027-01-10T05:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/0b549f211e7b44feb9575056c0531dc0_mixtape-januar.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10435",
-     "streetAddress": "Schönhauser Allee 36"
-    },
-    "name": "frannz club berlin"
-   },
-   "name": "Millennial Mixtape -Das Revival der Nullerjahre auf 3 Floors!",
-   "offers": {
-    "@type": "Offer",
-    "price": "12.00",
-    "priceCurrency": "EUR",
-    "url": "https://shop.copilot.events/frannz/events/e3636ebc-152d-41ce-bc43-009031c7c381",
-    "validFrom": "2027-01-09T21:00+0100"
-   },
-   "startDate": "2027-01-09T21:00+0100"
-  }
- },
- "https://rausgegangen.de/events/skyline-bling-silvester-auf-dem-klunkerkranich-2026-0/": {
-  "fetched": "2026-12-31T07:54:52+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "895 Stufen vor Mitternacht, dann stehst Du zwischen drei Floors und einmal komplett Feuerwerk rundherum. Tickets gibt es nur im Vorverkauf, also kein spontanes Hochlaufen in Glitzer 🪩",
-   "endDate": "2027-01-01T07:30+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/X003uvlQSUpFrX70kn6f_kk-nye26-rausgegangen.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "12043",
-     "streetAddress": "Karl-Marx-Straße 66"
-    },
-    "name": "KLUNKERKRANICH"
-   },
-   "name": "SKYLINE BLING  * Silvester auf dem  Klunkerkranich 2026",
-   "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": null,
-    "lowPrice": null,
-    "offerCount": 4,
+    "offerCount": 5,
     "offers": [
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
-      "name": "Phase 3",
-      "price": "53.60",
+      "name": "Plant Based mit Alkohol",
+      "price": "129.98",
       "priceCurrency": "EUR"
      },
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
-      "name": "Phase 1",
-      "price": "48.30",
+      "name": "Plant Based ohne Alkohol",
+      "price": "129.98",
       "priceCurrency": "EUR"
      },
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
-      "name": "Phase 2",
-      "price": "53.60",
+      "name": "Klassisch mit Alkohol",
+      "price": "129.98",
       "priceCurrency": "EUR"
      },
      {
       "@type": "Offer",
       "availabilty": "https://schema.org/InStock",
-      "name": "After Fireworks – Party Ticket",
-      "price": "19.68",
+      "name": "Klassisch ohne Alkohol",
+      "price": "129.98",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Getränkepauschale",
+      "price": "28.56",
       "priceCurrency": "EUR"
      }
     ],
     "priceCurrency": "EUR"
    },
-   "startDate": "2026-12-31T19:00+0100"
+   "organizer": [
+    {
+     "@type": "Organization",
+     "name": "Movie2Menu",
+     "url": "https://rausgegangen.de/organizations/movie2menu/"
+    },
+    {
+     "@type": "Organization",
+     "name": "Team - Movie2Menu GmbH",
+     "url": "https://rausgegangen.de/organizations/p-team-movie2menu-gmbh/"
+    }
+   ],
+   "startDate": "2027-06-24T18:30+0200"
+  }
+ },
+ "https://rausgegangen.de/events/tosha-offscript-show-0/": {
+  "fetched": "2026-12-31T16:30:38+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Toshas Stimme pendelt zwischen Autotune und trockenem Flow. Bei ihrer ersten eigenen Show als Hauptact in Berlin kannst Du hören, wie sie das mit melodischem Trap verbindet 🎟️",
+   "endDate": "2027-04-29T06:00+0200",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/1ec8f2316de54f23aa9b105f4d70ba91_01_credit_keabartsch.jpg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10999",
+     "streetAddress": "Skalitzer Str. 134"
+    },
+    "name": "Monarch"
+   },
+   "name": "tosha - OFFSCRIPT SHOW",
+   "offers": {
+    "@type": "Offer",
+    "price": "25.20",
+    "priceCurrency": "EUR",
+    "url": "https://vvk.link/4tgvt4g",
+    "validFrom": "2027-04-28T20:00+0200"
+   },
+   "organizer": {
+    "@type": "Organization",
+    "name": "eskapaden booking",
+    "url": "https://rausgegangen.de/organizations/page-for-team-eskapaden-booking-1/"
+   },
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "tosha"
+   },
+   "startDate": "2027-04-28T20:00+0200"
   }
  },
  "https://rausgegangen.de/events/valentinstag-drag-show-by-duct-tape-2-shows-0/": {
-  "fetched": "2026-12-31T07:54:52+01:00",
+  "fetched": "2026-12-31T16:30:38+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -828,7 +800,7 @@
   "tickets_ok": true
  },
  "https://rausgegangen.de/events/valentinstag-drag-show-by-duct-tape-2-shows-1/": {
-  "fetched": "2026-12-31T07:54:52+01:00",
+  "fetched": "2026-12-31T16:30:38+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",

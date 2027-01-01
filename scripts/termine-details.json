@@ -1,11 +1,11 @@
 {
- "https://rausgegangen.de/events/blackblock-by-moderat-1/": {
-  "fetched": "2027-01-01T12:30:06+01:00",
+ "https://rausgegangen.de/events/blackblock-by-moderat-5/": {
+  "fetched": "2027-01-01T21:08:35+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
    "description": "Der Klang erreicht Dich aus allen Richtungen. Für BLACKBLOCK lösen Moderat die übliche Trennung zwischen sich und dem Publikum auf und teilen den Raum mit ihren Gästen 👀",
-   "endDate": "2027-10-02T22:00+0200",
+   "endDate": "2027-10-07T22:00+0200",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
     "https://s3.eu-central-1.amazonaws.com/rausgegangen/4c5427a734514e7aba3f65e4a68a56ee_blackblock_facebook_1920x1080.jpg"
@@ -26,23 +26,45 @@
     "@type": "Offer",
     "price": 0,
     "priceCurrency": "EUR",
-    "url": "https://blackblock.live/",
-    "validFrom": "2027-10-02T20:00+0200"
+    "validFrom": "2027-10-07T20:00+0200"
    },
-   "organizer": {
-    "@type": "Organization",
-    "name": "TingelTangel",
-    "url": "https://rausgegangen.de/organizations/tingel-tangel-gmbh/"
+   "startDate": "2027-10-07T20:00+0200"
+  }
+ },
+ "https://rausgegangen.de/events/blackblock-by-moderat-7/": {
+  "fetched": "2027-01-01T21:08:35+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Der Klang erreicht Dich aus allen Richtungen. Für BLACKBLOCK lösen Moderat die übliche Trennung zwischen sich und dem Publikum auf und teilen den Raum mit ihren Gästen 👀",
+   "endDate": "2027-10-14T22:00+0200",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/4c5427a734514e7aba3f65e4a68a56ee_blackblock_facebook_1920x1080.jpg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "12435",
+     "streetAddress": "Eichenstraße 4"
+    },
+    "name": "BLACKBLOCK"
    },
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "MODERAT"
+   "name": "BLACKBLOCK by MODERAT",
+   "offers": {
+    "@type": "Offer",
+    "price": 0,
+    "priceCurrency": "EUR",
+    "validFrom": "2027-10-14T20:00+0200"
    },
-   "startDate": "2027-10-02T20:00+0200"
+   "startDate": "2027-10-14T20:00+0200"
   }
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-0/": {
-  "fetched": "2027-01-01T12:30:06+01:00",
+  "fetched": "2027-01-01T21:08:35+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -80,7 +102,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-1/": {
-  "fetched": "2027-01-01T12:30:06+01:00",
+  "fetched": "2027-01-01T21:08:35+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -118,7 +140,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-2/": {
-  "fetched": "2027-01-01T12:30:06+01:00",
+  "fetched": "2027-01-01T21:08:35+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -156,7 +178,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-3/": {
-  "fetched": "2027-01-01T12:30:06+01:00",
+  "fetched": "2027-01-01T21:08:35+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -194,7 +216,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-1/": {
-  "fetched": "2027-01-01T12:30:06+01:00",
+  "fetched": "2027-01-01T21:08:35+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -232,7 +254,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-2/": {
-  "fetched": "2027-01-01T12:30:06+01:00",
+  "fetched": "2027-01-01T21:08:35+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -270,7 +292,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-3/": {
-  "fetched": "2027-01-01T12:30:06+01:00",
+  "fetched": "2027-01-01T21:08:35+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -308,7 +330,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-4/": {
-  "fetched": "2027-01-01T12:30:06+01:00",
+  "fetched": "2027-01-01T21:08:35+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -346,7 +368,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-5/": {
-  "fetched": "2027-01-01T12:30:06+01:00",
+  "fetched": "2027-01-01T21:08:35+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -384,7 +406,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/duct-tape-11/": {
-  "fetched": "2027-01-01T12:30:06+01:00",
+  "fetched": "2027-01-01T21:08:35+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -423,42 +445,8 @@
   "tickets": "duct-tape-11",
   "tickets_ok": false
  },
- "https://rausgegangen.de/events/espresso-martini-workshop-17/": {
-  "fetched": "2027-01-01T12:30:06+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Der eleganteste Drink der Welt – Espresso Martini WorkshopIn unserem Workshop lernst du, wie du diesen ikonischen Cocktail perfekt zubereitest: cremig, stark und perfekt balanciert. Unter professioneller Anleitung erfährst du, worauf es bei Espresso, Kaffeelikör und Shaking-Technik wirklich ankommt. Neu dabei: leichte vegetarische und vegane Flammkuchen – frisch, knusprig und ideal zum Teilen während des Kurses.Ein Abend zwischen Workshop und Bar – voller Geschmack, Atmosphäre und Koffein.Wie läuft der Kurs ab?Nach einem herzlichen Empfang starten wir mit einer kurzen Einführung in die Geschichte und den Hype rund um den Espresso Martini. Anschließend geht’s direkt an den Shaker:Einführung in die Zutaten und Mixtechnik Schritt-für-Schritt-Anleitung für den klassischen Espresso Martini Individuelle Variationen (z. B. Salted Caramel, Coconut Cream oder Classic) Tasting der Drinks mit passenden Snacks und frischen, vegetarischen sowie veganen FlammkuchenZiele des KursesNach dem Kurs weißt du, wie du den perfekten Espresso Martini zubereitest und welche kleinen Handgriffe ihn auf Bar-Niveau bringen. Du lernst, Aromen zu balancieren, Texturen und Crema zu kontrollieren und deinen eigenen Signature-Style zu entwickeln.Inklusivleistungen2-stündiger Cocktailkurs mit professioneller Anleitung Welcome Drink Zubereitung von 3 Espresso-Martini-Variationen Mineralwasser und Snacks Vegetarische und vegane Flammkuchen als Snack – frisch, knusprig, ideal zum Teilen Tipps und Tricks vom Profi-BarkeeperWas du mit nach Hause nimmstDas Know-how für den perfekten Espresso Martini Eine Rezeptkarte zum Nachmixen Tipps zu Espresso, Equipment und Variationen Inspiration für deinen eigenen CocktailabendFür wen ist der Kurs geeignet?Für alle, die Espresso Martini lieben oder ihn endlich verstehen wollen – egal, ob Einsteiger:in oder Hobby-Mixolog:in. Perfekt für Freundesgruppen, Paare, Kolleg:innen oder als besonderes Geschenk.Ort und TeilnahmeDer Kurs findet ab sofort immer in unserer neuen Bar-Location statt. Adresse: Großbeerenstraße 32, 10965 Berlin-Kreuzberg.Bitte plane deine Anreise entsprechend ein. Weitere organisatorische Informationen erhältst du rechtzeitig vor deinem Event per E-Mail (bitte auch den SPAM-Ordner im Blick behalten).HinweisDie Teilnahme ist ab 18 Jahren möglich. Der Kurs beinhaltet die Verkostung alkoholischer Getränke und ist daher nicht für Minderjährige oder Personen geeignet, die keinen Alkohol konsumieren möchten.",
-   "endDate": "2027-01-10T17:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/4eac7b20f176431fab1dbd3cf1ccc763_design-ohne-titel.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10965",
-     "streetAddress": "Großbeerenstraße 32"
-    },
-    "name": "baracademy studio32"
-   },
-   "name": "Espresso Martini Workshop",
-   "offers": {
-    "@type": "Offer",
-    "availability": "https://schema.org/InStock",
-    "price": "65.00",
-    "priceCurrency": "EUR",
-    "url": "https://t.rausgegangen.de/tickets/espresso-martini-workshop-17",
-    "validFrom": "2026-12-29T09:20+0100"
-   },
-   "startDate": "2027-01-10T15:00+0100"
-  }
- },
  "https://rausgegangen.de/events/house-of-pride-hop-berlin-the-main-party-of-berlin-pride-0/": {
-  "fetched": "2027-01-01T12:30:06+01:00",
+  "fetched": "2027-01-01T21:08:35+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -547,40 +535,8 @@
   "tickets": "house-of-pride-hop-berlin-the-main-party-of-berlin-pride",
   "tickets_ok": true
  },
- "https://rausgegangen.de/events/jacky-oh-weinhaus-miss-ivanka-t-su-leiwand-0/": {
-  "fetched": "2027-01-01T12:30:06+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Talkgäst*innen: 03.01.27 - Darius Galasi & JOEL (The Voice Of Germany)Geballte Power aus den Gefilden des Weißwurstäquators: Oberfranken und Oberösterreich vereint auf einer Bühne. Jacky-Oh Weinhaus und Miss Ivanka T. laden vollmundig zur neuen Showsensation Süß & Leiwand ins BKA Theater ein. Mit einer rasanten Mischung aus Klamauk und Aufklärung moderieren die beiden Diven durch eine neue Variante von Weinhausens beliebtem Lifestyle- und Abendmagazin. Mit wechselnden Gäst*innen aus Politik, Film, Musik und Influencer*innentum wird dem geneigten Publikum eine unterhaltsame Mischung aus Inhalt, Quatsch und Mundart geboten. Süß & Leiwand. Dein neues Lieblingsformat aus dem BKA Theater. Live, in Farbe, mit bunt und natürlich in jedem Internet – auch in deiner Nähe. Iconic, legendär und definitiv sensationell. ",
-   "endDate": "2027-01-04T05:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/zTF71phDTjGG50m1Nq7i_suss-und-leiwand-motiv-jacky-oh-weinhaus-original.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10961",
-     "streetAddress": "Mehringdamm 34"
-    },
-    "name": "BKA Theater"
-   },
-   "name": "Jacky-Oh Weinhaus & Miss Ivanka T.: Süß & Leiwand",
-   "offers": {
-    "@type": "Offer",
-    "price": "27.00",
-    "priceCurrency": "EUR",
-    "validFrom": "2027-01-03T19:00+0100"
-   },
-   "startDate": "2027-01-03T19:00+0100"
-  }
- },
  "https://rausgegangen.de/events/jungle-by-night-20/": {
-  "fetched": "2027-01-01T12:30:06+01:00",
+  "fetched": "2027-01-01T21:08:35+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -621,16 +577,16 @@
    "startDate": "2027-04-16T20:00+0200"
   }
  },
- "https://rausgegangen.de/events/love-at-first-slide-berlin-power-point-dating-by-rausgegange-15/": {
-  "fetched": "2027-01-01T12:30:06+01:00",
+ "https://rausgegangen.de/events/kalin-brothers-first-time-in-berlin-mad-series-0/": {
+  "fetched": "2027-01-01T21:08:35+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Wir bringen mit LOVE AT FIRST SLIDE Dating auf die Bühne: Freund:innen stellen in kurzen Power Point Präsentationen ihre Lieblingssingle vor – charmant, humorvoll und ganz ohne Swipe. Nach den witzigen Pitches kannst du bei Speed-Dating und Barabend neue Begegnungen entdecken. 💘🎤💫",
-   "endDate": "2027-02-18T23:00+0100",
+   "description": "KALIN BROTHERS – First Time in Berlin by MAD SERIES Zum ersten Mal in Berlin: Am 2. Januar 2027 bringt MAD SERIES die @kalinbrothersofficial aus Belgien ins THE CLOUD.Feiert mit uns ihre Berlin-Premiere und startet mit House, Afro House & Global Sound ins neue Jahr!DJ Line-up: @kalinbrothersofficial (Belgien), @alexanderdagreat.ofc (Berlin), @miguel_wave (Berlin), @this.is_kj (Leipzig)Location: THE CLOUD, Alexanderstraße 7, Berlin – Eingang Otto-Braun-StraßeEinlass: Samstag, 02.01.2027 ab 23 Uhr, ab 18 JahrenSound: House, Afro House, Global SoundNur begrenztes Ticketkontingen",
+   "endDate": "2027-01-03T05:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/G4DW5S6EQHOrXfM562GP_lafsbannerappstraight-2-5.png"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/d855457bee2a4404a3525378ca087032_8761d6cf-5c16-4e12-bdbf-4e2c041c6773.png"
    ],
    "location": {
     "@type": "Place",
@@ -638,73 +594,25 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10625",
-     "streetAddress": "Kantstraße 127"
+     "postalCode": "10178",
+     "streetAddress": "Alexanderstraße 7"
     },
-    "name": "Dufte Berlin"
+    "name": "The Cloud"
    },
-   "name": "LOVE AT FIRST SLIDE Berlin | Power Point Dating by Rausgegangen 💖",
+   "name": "Kalin Brothers – First Time in Berlin | Mad Series",
    "offers": {
     "@type": "AggregateOffer",
-    "highPrice": "19.50",
-    "lowPrice": "10.00",
-    "offerCount": 5,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Presenterticket",
-      "price": "10.00",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Publikum Ticket | Ich bin eine hetero Frau",
-      "price": "19.50",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Publikum Ticket | Ich bin ein hetero Mann",
-      "price": "19.50",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Publikum Ticket | Ich bin queer",
-      "price": "19.50",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Mitgegangen",
-      "price": "3.80",
-      "priceCurrency": "EUR"
-     }
-    ],
+    "highPrice": null,
+    "lowPrice": null,
+    "offerCount": 0,
+    "offers": [],
     "priceCurrency": "EUR"
    },
-   "organizer": [
-    {
-     "@type": "Organization",
-     "name": "LOVE AT FIRST SLIDE BERLIN by Rausgegangen",
-     "url": "https://rausgegangen.de/organizations/love-at-first-slide-berlin-by-rausgegangen/"
-    },
-    {
-     "@type": "Organization",
-     "name": "LOVE AT FIRST SLIDE by Rausgegangen",
-     "url": "https://rausgegangen.de/organizations/love-at-first-slide-by-rausgegangen/"
-    }
-   ],
-   "startDate": "2027-02-18T19:00+0100"
+   "startDate": "2027-01-02T23:00+0100"
   }
  },
  "https://rausgegangen.de/events/mental-health-mindroutineclub-willkommen-2/": {
-  "fetched": "2027-01-01T12:30:06+01:00",
+  "fetched": "2027-01-01T21:08:35+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -757,16 +665,16 @@
    "startDate": "2027-01-05T19:55+0100"
   }
  },
- "https://rausgegangen.de/events/mon-laferte-femme-fatale-tour-berlin-0/": {
-  "fetched": "2027-01-01T12:30:06+01:00",
+ "https://rausgegangen.de/events/movie2menu-presents-herr-der-ringe-film-3/": {
+  "fetched": "2027-01-01T21:08:35+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Mon Laferte hält Widersprüche ziemlich locker zusammen: Bolero, Blues und Alternative Rock stehen bei ihr einfach nebeneinander. Für Deutschland bleibt es bei einem einzigen Termin, also eher seltene Gelegenheit als Routine 🎟️",
-   "endDate": "2027-01-24T23:00+0100",
+   "description": "Herr der Ringe (Film) – Movie2Menu Experience Begleite Frodo und die Gefährten vom grünen Auenland bis nach Mordor und schmecke jede Station ihrer Reise. Genau in dem Augenblick, in dem die Speisen und Getränke Mittelerdes auf der Leinwand erscheinen, bringen wir sie frisch an deinen Platz. Ein Kinoabend für alle Sinne. Movie2Menu ist kein klassisches Dinner, sondern ein immersives Erlebnis, bei dem Kino und Kulinarik zu einer neuen Form der Erlebnisgastronomie verschmelzen. Filmbeginn ist immer 30 Minuten nach Einlass. Einlass: 18:30 Uhr - 18:45 UhrFilmbegin: 19:00 Uhr Dauer: ca. 3 Stunden 30 Minuten Wir bieten sowohl alkoholische als auch alkoholfreie Begleitung an – bitte bei der Buchung auswählen.",
+   "endDate": "2027-05-10T06:00+0200",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/vtallFEmTN2k2yw8a3RC_rbk-laferte-fb-eventheader10-30.jpg"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/561f3059fe8d4337a4f570ab2ff62336_titelbild_klein.png"
    ],
    "location": {
     "@type": "Place",
@@ -774,33 +682,176 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10243",
-     "streetAddress": "Uber-Platz"
+     "postalCode": "10781",
+     "streetAddress": "Goltzstraße 32"
     },
-    "name": "Uber Eats Music Hall"
+    "name": "studio32"
    },
-   "name": "MON LAFERTE // FEMME FATALE TOUR // BERLIN",
+   "name": "Movie2Menu presents: Herr der Ringe (Film)",
+   "offers": {
+    "@type": "AggregateOffer",
+    "highPrice": null,
+    "lowPrice": null,
+    "offerCount": 5,
+    "offers": [
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Plant Based mit Alkohol",
+      "price": "129.98",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Plant Based ohne Alkohol",
+      "price": "129.98",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Klassisch mit Alkohol",
+      "price": "129.98",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Klassisch ohne Alkohol",
+      "price": "129.98",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Getränkepauschale",
+      "price": "28.56",
+      "priceCurrency": "EUR"
+     }
+    ],
+    "priceCurrency": "EUR"
+   },
+   "organizer": [
+    {
+     "@type": "Organization",
+     "name": "Movie2Menu",
+     "url": "https://rausgegangen.de/organizations/movie2menu/"
+    },
+    {
+     "@type": "Organization",
+     "name": "Team - Movie2Menu GmbH",
+     "url": "https://rausgegangen.de/organizations/p-team-movie2menu-gmbh/"
+    }
+   ],
+   "startDate": "2027-05-09T18:00+0200"
+  }
+ },
+ "https://rausgegangen.de/events/speed-dating-berlin-20-35-jahre-2/": {
+  "fetched": "2027-01-01T21:08:35+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Was fragst Du jemanden, den Du gerade erst kennengelernt hast? Bei dieser Ausgabe fürs heterosexuelle Dating bekommst Du Anregungen für die kurzen Gespräche, falls Dir der Einstieg schwerfällt 👀",
+   "endDate": "2027-01-19T23:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/YHsOcABSsCHTKph7xjgw_speeddating260806templatebannerapp-1-1.png"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10625",
+     "streetAddress": "Kantstraße 127"
+    },
+    "name": "Dufte Berlin"
+   },
+   "name": "SPEED DATING Berlin | 20 - 35 Jahre",
+   "offers": {
+    "@type": "AggregateOffer",
+    "highPrice": null,
+    "lowPrice": null,
+    "offerCount": 2,
+    "offers": [
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Ticket | Ich bin ein Mann",
+      "price": "24.90",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Ticket | Ich bin eine Frau",
+      "price": "24.90",
+      "priceCurrency": "EUR"
+     }
+    ],
+    "priceCurrency": "EUR"
+   },
+   "organizer": [
+    {
+     "@type": "Organization",
+     "name": "Rausgegangen Events",
+     "url": "https://rausgegangen.de/organizations/rausgegangen-events/"
+    },
+    {
+     "@type": "Organization",
+     "name": "Speed Dating by Rausgegangen",
+     "url": "https://rausgegangen.de/organizations/speed-dating-by-rausgegangen/"
+    }
+   ],
+   "startDate": "2027-01-19T19:30+0100"
+  }
+ },
+ "https://rausgegangen.de/events/tosha-offscript-show-0/": {
+  "fetched": "2027-01-01T21:08:35+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Toshas Stimme pendelt zwischen Autotune und trockenem Flow. Bei ihrer ersten eigenen Show als Hauptact in Berlin kannst Du hören, wie sie das mit melodischem Trap verbindet 🎟️",
+   "endDate": "2027-04-29T06:00+0200",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/1ec8f2316de54f23aa9b105f4d70ba91_01_credit_keabartsch.jpg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10999",
+     "streetAddress": "Skalitzer Str. 134"
+    },
+    "name": "Monarch"
+   },
+   "name": "tosha - OFFSCRIPT SHOW",
    "offers": {
     "@type": "Offer",
-    "price": "60.00",
+    "price": "25.20",
     "priceCurrency": "EUR",
-    "url": "https://www.reservix.de/tickets-mon-laferte/bedd06484-a5ae-48c6-aceb-45c84144ef7d",
-    "validFrom": "2027-01-24T20:00+0100"
+    "url": "https://vvk.link/4tgvt4g",
+    "validFrom": "2027-04-28T20:00+0200"
    },
    "organizer": {
     "@type": "Organization",
-    "name": "RBK Fusion",
-    "url": "https://rausgegangen.de/organizations/rbk-fusion/"
+    "name": "eskapaden booking",
+    "url": "https://rausgegangen.de/organizations/page-for-team-eskapaden-booking-1/"
    },
    "performer": {
     "@type": "PerformingGroup",
-    "name": "Mon Laferte"
+    "name": "tosha"
    },
-   "startDate": "2027-01-24T20:00+0100"
+   "startDate": "2027-04-28T20:00+0200"
   }
  },
  "https://rausgegangen.de/events/valentinstag-drag-show-by-duct-tape-2-shows-0/": {
-  "fetched": "2027-01-01T12:30:06+01:00",
+  "fetched": "2027-01-01T21:08:35+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -864,7 +915,7 @@
   "tickets_ok": true
  },
  "https://rausgegangen.de/events/valentinstag-drag-show-by-duct-tape-2-shows-1/": {
-  "fetched": "2027-01-01T12:30:06+01:00",
+  "fetched": "2027-01-01T21:08:35+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",

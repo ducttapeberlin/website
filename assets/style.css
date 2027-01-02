@@ -208,7 +208,15 @@ section { padding: clamp(56px, 8vw, 104px) 0; border-bottom: 1px solid var(--lin
 @media (max-width: 760px) {
   .featured.theme-valentinstag { grid-template-columns: 1fr; grid-template-rows: auto auto auto; }
   .featured.theme-valentinstag .featured-body { grid-column: 1; grid-row: 2; padding: 22px 20px 16px; }
-  .featured.theme-valentinstag .featured-dates { grid-column: 1; grid-row: 3; padding: 0 20px 22px; }
+  .featured.theme-valentinstag .featured-dates { grid-column: 1; grid-row: 3; padding: 0 16px 18px; grid-template-columns: 1fr 1fr; gap: 10px; }
+  /* Handy: kompakt, die beiden Shows nebeneinander */
+  .featured.theme-valentinstag .featured-body { padding: 16px 16px 14px; }
+  .featured.theme-valentinstag h3 { font-size: 30px; margin: 6px 0 4px; }
+  .featured.theme-valentinstag .featured-body p { font-size: 15px; }
+  .featured.theme-valentinstag .featured-dates li { flex-direction: column; align-items: stretch; gap: 8px; padding: 12px; }
+  .featured.theme-valentinstag .featured-dates strong { font-size: 22px; }
+  .featured.theme-valentinstag .featured-dates small { margin-top: 4px; font-size: 11px; }
+  .featured.theme-valentinstag .featured-dates .btn { width: 100%; justify-content: center; padding: 8px 10px; font-size: 12px; }
 }
 @media (max-width: 720px) {
   /* Handy: Datum links, Tag/Name/Ort rechts daneben, Button kompakt darunter */

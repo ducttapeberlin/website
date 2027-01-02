@@ -1,11 +1,11 @@
 {
- "https://rausgegangen.de/events/blackblock-by-moderat-9/": {
-  "fetched": "2027-01-02T08:56:53+01:00",
+ "https://rausgegangen.de/events/blackblock-by-moderat-3/": {
+  "fetched": "2027-01-02T16:32:56+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
    "description": "Der Klang erreicht Dich aus allen Richtungen. Für BLACKBLOCK lösen Moderat die übliche Trennung zwischen sich und dem Publikum auf und teilen den Raum mit ihren Gästen 👀",
-   "endDate": "2027-10-16T22:00+0200",
+   "endDate": "2027-10-08T22:00+0200",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
     "https://s3.eu-central-1.amazonaws.com/rausgegangen/4c5427a734514e7aba3f65e4a68a56ee_blackblock_facebook_1920x1080.jpg"
@@ -26,21 +26,31 @@
     "@type": "Offer",
     "price": 0,
     "priceCurrency": "EUR",
-    "validFrom": "2027-10-16T20:00+0200"
+    "url": "https://blackblock.live/",
+    "validFrom": "2027-10-08T20:00+0200"
    },
-   "startDate": "2027-10-16T20:00+0200"
+   "organizer": {
+    "@type": "Organization",
+    "name": "TingelTangel",
+    "url": "https://rausgegangen.de/organizations/tingel-tangel-gmbh/"
+   },
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "MODERAT"
+   },
+   "startDate": "2027-10-08T20:00+0200"
   }
  },
- "https://rausgegangen.de/events/das-blaue-licht-er-i-das-blaue-licht-sie-0/": {
-  "fetched": "2027-01-02T08:56:53+01:00",
+ "https://rausgegangen.de/events/blackblock-by-moderat-6/": {
+  "fetched": "2027-01-02T16:32:56+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Das blaue LichtDas Hexenberg Ensemble zeigt an einem einzigen Abend zweimal dasselbe Märchen: einmal aus der Perspektive eines Mannes, einmal aus der Perspektive einer Frau. Zwei Solo-Inszenierungen von je rund 30 Minuten, zwei radikal verschiedene Erzählweisen – und am Ende entscheidet das Publikum.Ein entlassener Soldat, ein magisches Licht, eine Königstochter, die Nacht für Nacht entführt wird. Das Märchen, das die Brüder Grimm als „Das blaue Licht“ und Hans Christian Andersen als „Das Feuerzeug“ erzählt haben, handelt von einem Mann, dem Unrecht geschieht – und der, kaum dass er Macht besitzt, selbst Unrecht tut. Ist er Opfer, Täter oder beides? Das Hexenberg Ensemble stellt diese Frage gleich zweimal. Der Prozess – mit Vlad Chiriac: In der ersten Fassung steht Vlad Chiriac allein auf der Bühne. Der Abend ist ein Flashback innerhalb eines Gerichtsverfahrens: Der Soldat sitzt in seiner Zelle, wird verhört, live sind die Stimmen der Zeug*innen zu hören. Schritt für Schritt setzt sich zusammen, was er getan hat. Das Stück formt kein Urteil vor – es legt die Taten offen.Das Publikum stimmt selbst ab: Wird der Soldat freigesprochen – oder landet er am Galgen?Die Nacht vor dem Urteil – mit Samia Chancrin: In der zweiten Fassung erzählt Samia Chancrin dieselbe Geschichte – als Schauspielerin, Sängerin und DJane. Sie spielt alle Figuren, allen voran den Soldaten, und erzeugt den Sound des Abends live: mit Loops, vertonten Passagen aus dem Originaltext des Märchens, eigenen Texten und Liedern. Es entsteht ein neues Format zwischen Konzert, Performance und Monolog.Ihre Fassung rückt in den Mittelpunkt, was in der Märchentradition oft unsichtbar bleibt: männlichen Übergriffe und die Verletzungen der Frauen. Sie fragt, was ein verletzter Mann mit seinem Schmerz tut, sobald er Macht hat. Gibt er ihn als Rache weiter – oder kann er ihn annehmen und die Kette durchbrechen?»Das blaue Licht« macht das Theater zum Gerichtssaal und die Zuschauer*innen zu Geschworenen – ein einmaliges Theatererlebnis über Schuld, Macht und Verantwortung.  -----Nur für Erwachsene – Zutritt ab 14 Jahren",
-   "endDate": "2027-01-16T05:00+0100",
+   "description": "Der Klang erreicht Dich aus allen Richtungen. Für BLACKBLOCK lösen Moderat die übliche Trennung zwischen sich und dem Publikum auf und teilen den Raum mit ihren Gästen 👀",
+   "endDate": "2027-10-10T22:00+0200",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://rausgegangen.s3.amazonaws.com/uywgxanzfhiy.jpg"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/4c5427a734514e7aba3f65e4a68a56ee_blackblock_facebook_1920x1080.jpg"
    ],
    "location": {
     "@type": "Place",
@@ -48,24 +58,23 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10119",
-     "streetAddress": "Schönhauser Allee 176"
+     "postalCode": "12435",
+     "streetAddress": "Eichenstraße 4"
     },
-    "name": "Pfefferberg Theater"
+    "name": "BLACKBLOCK"
    },
-   "name": "Das blaue Licht * ER  I Das blaue Licht * SIE",
+   "name": "BLACKBLOCK by MODERAT",
    "offers": {
     "@type": "Offer",
     "price": 0,
     "priceCurrency": "EUR",
-    "url": "https://pfefferberg.billeto.net/basket/event/39/2038309121",
-    "validFrom": "2027-01-15T19:30+0100"
+    "validFrom": "2027-10-10T20:00+0200"
    },
-   "startDate": "2027-01-15T19:30+0100"
+   "startDate": "2027-10-10T20:00+0200"
   }
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-0/": {
-  "fetched": "2027-01-02T08:56:53+01:00",
+  "fetched": "2027-01-02T16:32:56+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -103,7 +112,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-1/": {
-  "fetched": "2027-01-02T08:56:53+01:00",
+  "fetched": "2027-01-02T16:32:56+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -141,7 +150,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-2/": {
-  "fetched": "2027-01-02T08:56:53+01:00",
+  "fetched": "2027-01-02T16:32:56+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -179,7 +188,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-3/": {
-  "fetched": "2027-01-02T08:56:53+01:00",
+  "fetched": "2027-01-02T16:32:56+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -217,7 +226,7 @@
   "seen": "2026-12-01T20:03:41+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-1/": {
-  "fetched": "2027-01-02T08:56:53+01:00",
+  "fetched": "2027-01-02T16:32:56+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -255,7 +264,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-2/": {
-  "fetched": "2027-01-02T08:56:53+01:00",
+  "fetched": "2027-01-02T16:32:56+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -293,7 +302,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-3/": {
-  "fetched": "2027-01-02T08:56:53+01:00",
+  "fetched": "2027-01-02T16:32:56+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -331,7 +340,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-4/": {
-  "fetched": "2027-01-02T08:56:53+01:00",
+  "fetched": "2027-01-02T16:32:56+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -369,7 +378,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/drag-bingo-night-torte-bar-by-duct-tape-5/": {
-  "fetched": "2027-01-02T08:56:53+01:00",
+  "fetched": "2027-01-02T16:32:56+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -407,7 +416,7 @@
   "seen": "2026-11-20T16:39:24+01:00"
  },
  "https://rausgegangen.de/events/duct-tape-11/": {
-  "fetched": "2027-01-02T08:56:53+01:00",
+  "fetched": "2027-01-02T16:32:56+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -447,7 +456,7 @@
   "tickets_ok": false
  },
  "https://rausgegangen.de/events/house-of-pride-hop-berlin-the-main-party-of-berlin-pride-0/": {
-  "fetched": "2027-01-02T08:56:53+01:00",
+  "fetched": "2027-01-02T16:32:56+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -536,16 +545,16 @@
   "tickets": "house-of-pride-hop-berlin-the-main-party-of-berlin-pride",
   "tickets_ok": true
  },
- "https://rausgegangen.de/events/jacky-oh-weinhaus-miss-ivanka-t-su-leiwand-0/": {
-  "fetched": "2027-01-02T08:56:53+01:00",
+ "https://rausgegangen.de/events/jungle-by-night-20/": {
+  "fetched": "2027-01-02T16:32:56+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Talkgäst*innen: 03.01.27 - Darius Galasi & JOEL (The Voice Of Germany)Geballte Power aus den Gefilden des Weißwurstäquators: Oberfranken und Oberösterreich vereint auf einer Bühne. Jacky-Oh Weinhaus und Miss Ivanka T. laden vollmundig zur neuen Showsensation Süß & Leiwand ins BKA Theater ein. Mit einer rasanten Mischung aus Klamauk und Aufklärung moderieren die beiden Diven durch eine neue Variante von Weinhausens beliebtem Lifestyle- und Abendmagazin. Mit wechselnden Gäst*innen aus Politik, Film, Musik und Influencer*innentum wird dem geneigten Publikum eine unterhaltsame Mischung aus Inhalt, Quatsch und Mundart geboten. Süß & Leiwand. Dein neues Lieblingsformat aus dem BKA Theater. Live, in Farbe, mit bunt und natürlich in jedem Internet – auch in deiner Nähe. Iconic, legendär und definitiv sensationell. ",
-   "endDate": "2027-01-04T05:00+0100",
+   "description": "Endlos durch Feeds scrollen und auf Bestätigung warten: Davon erzählen Jungle by Night auf ihrem Album Bar Dancing. Zum ersten Mal hörst Du die bisher instrumentale Band dabei auch singen 👀",
+   "endDate": "2027-04-16T22:00+0200",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/zTF71phDTjGG50m1Nq7i_suss-und-leiwand-motiv-jacky-oh-weinhaus-original.jpg"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/54717896913a47f9a5cfeeb7863f9732_jbn-bdt_1920x1080_de-dates.jpg"
    ],
    "location": {
     "@type": "Place",
@@ -553,57 +562,33 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10961",
-     "streetAddress": "Mehringdamm 34"
+     "postalCode": "10997",
+     "streetAddress": "Cuvrystr. 7"
     },
-    "name": "BKA Theater"
+    "name": "Lido"
    },
-   "name": "Jacky-Oh Weinhaus & Miss Ivanka T.: Süß & Leiwand",
+   "name": "Jungle by Night",
    "offers": {
     "@type": "Offer",
-    "price": "27.00",
+    "price": 0,
     "priceCurrency": "EUR",
-    "validFrom": "2027-01-03T19:00+0100"
+    "url": "https://tingeltangel.berlin/shows/junglebynight",
+    "validFrom": "2027-04-16T20:00+0200"
    },
-   "startDate": "2027-01-03T19:00+0100"
-  }
- },
- "https://rausgegangen.de/events/kalin-brothers-first-time-in-berlin-mad-series-0/": {
-  "fetched": "2027-01-02T08:56:53+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "KALIN BROTHERS – First Time in Berlin by MAD SERIES Zum ersten Mal in Berlin: Am 2. Januar 2027 bringt MAD SERIES die @kalinbrothersofficial aus Belgien ins THE CLOUD.Feiert mit uns ihre Berlin-Premiere und startet mit House, Afro House & Global Sound ins neue Jahr!DJ Line-up: @kalinbrothersofficial (Belgien), @alexanderdagreat.ofc (Berlin), @miguel_wave (Berlin), @this.is_kj (Leipzig)Location: THE CLOUD, Alexanderstraße 7, Berlin – Eingang Otto-Braun-StraßeEinlass: Samstag, 02.01.2027 ab 23 Uhr, ab 18 JahrenSound: House, Afro House, Global SoundNur begrenztes Ticketkontingen",
-   "endDate": "2027-01-03T05:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/d855457bee2a4404a3525378ca087032_8761d6cf-5c16-4e12-bdbf-4e2c041c6773.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10178",
-     "streetAddress": "Alexanderstraße 7"
-    },
-    "name": "The Cloud"
+   "organizer": {
+    "@type": "Organization",
+    "name": "TingelTangel",
+    "url": "https://rausgegangen.de/organizations/tingel-tangel-gmbh/"
    },
-   "name": "Kalin Brothers – First Time in Berlin | Mad Series",
-   "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": null,
-    "lowPrice": null,
-    "offerCount": 0,
-    "offers": [],
-    "priceCurrency": "EUR"
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "Jungle By Night"
    },
-   "startDate": "2027-01-02T23:00+0100"
+   "startDate": "2027-04-16T20:00+0200"
   }
  },
  "https://rausgegangen.de/events/love-at-first-slide-berlin-power-point-dating-by-rausgegange-15/": {
-  "fetched": "2027-01-02T08:56:53+01:00",
+  "fetched": "2027-01-02T16:32:56+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -684,16 +669,16 @@
    "startDate": "2027-02-18T19:00+0100"
   }
  },
- "https://rausgegangen.de/events/the-chemical-brothers-1/": {
-  "fetched": "2027-01-02T08:56:53+01:00",
+ "https://rausgegangen.de/events/mental-health-mindroutineclub-willkommen-2/": {
+  "fetched": "2027-01-02T16:32:56+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Angefangen haben Tom Rowlands und Ed Simons als DJs auf Undergroundpartys. Heute kannst Du die beiden als The Chemical Brothers auf der Bühne erleben, mit elektronischer Musik und psychedelischen Bildern ⚡",
-   "endDate": "2027-08-06T22:00+0200",
+   "description": "Starte 2027 mit einem Raum, in dem du ankommen kannst.🌙 Donnerstagabend, 20 Uhr Du sitzt auf der Couch und denkst: Eigentlich wäre es schön, mal in Ruhe mit Menschen zu sprechen, die zuhören, ohne zu bewerten. Ohne Ratschläge, ohne Small Talk. Aber wo findet man das?Du hast viel im Kopf und niemanden, bei dem du es einfach sagen kannst, ohne dass gleich eine Lösung kommt.Das ist vollkommen normal. Und du bist damit nicht allein.Wir kümmern uns um Job, Wohnung und Kalender. Aber wo ist der Ort, an dem wir einfach mal ehrlich sagen können, wie es uns geht?🌱 Tu dir selbst was Gutes Lern den MindRoutineClub kostenlos kennen, ohne Vorwissen und ohne Druck, in einer kleinen Gruppe von bis zu 15 Personen. Starte mit Mental Health 2027 durch.💡 Warum das wichtig ist Wer sich in einer Gruppe sicher fühlt, kann offener sprechen und besser zuhören. Genau dafür legen wir hier die Grundlage.✅ Was nimmst du mit?🧭 Einen klaren Überblick, wie der MindRoutineClub funktioniert🤝 Die Grundhaltung der Gruppe: Erfahrung statt Rat, kein Urteil, Vertraulichkeit💬 Du übst direkt mit anderen, zuzuhören und von dir zu erzählen🌿 Du lernst, ein Gefühl genau zu benennen🎓 Ein erfahrener Coach führt dich durch den Abend📄 Das Material zum Mitnehmen, damit du zu Hause weitermachen kannst🌱 Du gehst danach gestärkt und mit mehr Klarheit nach Hause und hast etwas für dich getan🗓️ Warum du teilnehmen solltest Weil du die Grundhaltung nicht nur liest, sondern erlebst. Weil andere dir zeigen, wie sie es machen. Und weil ein Termin im Kalender oft der Unterschied ist, ob man etwas für sich tut oder nur darüber nachdenkt.🏡 Das ist der MindRoutineClub Der MindRoutineClub ist ein Raum für mentale Fitness in Berlin-Friedrichshain: moderierte Gruppen-Sessions, in denen du dich austauschst und Neues ausprobierst. Wir glauben, dass mentale Gesundheit nicht erst Behandlung braucht, sondern Pflege, ganz normal und im Alltag. Warm, modern und ohne Therapie-Ton. 👉 Mehr dazu auf https://mindroutineclub.de🕐 Ablauf19:55 Uhr: Treffen im Open Space, wir gehen gemeinsam in den Raum20:00 Uhr: pünktlicher Start21:30 Uhr: Ende📍 Wann und wo Dienstag, 8. Dezember 2026 und Montag, 14. Dezember 2026, jeweils 19:55 bis 21:30 Uhr Papillon Tanz, Boxhagener Str. 18, 2. HH, 1. OG, 10245 Berlin-Friedrichshain Bis zu 15 Personen⚠️ Wichtig: Bitte sei pünktlich. Wer zu spät kommt, kann leider nicht teilnehmen, weil das den Abend für alle stört. Bring dir bitte Hausschuhe oder dicke Wollsocken mit, denn im Space dürfen wir keine Straßenschuhe tragen.Der Abend ist eine Anregung für den Alltag und ersetzt keine Therapie.",
+   "endDate": "2027-01-05T21:30+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/c670b0b4107247168c22e2ce29f74f53_chemical-brothers_germany_v2_16-9.jpg"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/b660f58ecc194236b384dc64f5c9762d_2026-11-19-rausgegangen-willkommen-16x9.jpg"
    ],
    "location": {
     "@type": "Place",
@@ -701,33 +686,78 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "13599",
-     "streetAddress": "Am Juliusturm 64"
+     "postalCode": "10245",
+     "streetAddress": "Boxhagener Straße 18"
     },
-    "name": "Zitadelle Spandau"
+    "name": "MindRoutineClub Friedrichshain / Papillon Tanz"
    },
-   "name": "The Chemical Brothers",
+   "name": "Mental Health - MindRoutineClub Willkommen",
    "offers": {
-    "@type": "Offer",
-    "price": "53.00",
-    "priceCurrency": "EUR",
-    "url": "https://tingeltangel.berlin/shows/thechemicalbrothers",
-    "validFrom": "2027-08-06T20:00+0200"
+    "@type": "AggregateOffer",
+    "highPrice": null,
+    "lowPrice": null,
+    "offerCount": 2,
+    "offers": [
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Standard",
+      "price": "0.00",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Supporter",
+      "price": "10.00",
+      "priceCurrency": "EUR"
+     }
+    ],
+    "priceCurrency": "EUR"
    },
    "organizer": {
     "@type": "Organization",
-    "name": "TingelTangel",
-    "url": "https://rausgegangen.de/organizations/tingel-tangel-gmbh/"
+    "name": "MindRoutineClub",
+    "url": "https://rausgegangen.de/organizations/mindroutineclub/"
    },
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "The Chemical Brothers"
+   "startDate": "2027-01-05T19:55+0100"
+  }
+ },
+ "https://rausgegangen.de/events/millennial-mixtape-das-revival-der-nullerjahre-auf-3-floors-1/": {
+  "fetched": "2027-01-02T16:32:56+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Mainfloor: DJ Bensh (Millennial Pop-Mix)Loungefloor: Little A (00er R'n'B HipHop)Salonfloor: Ms Lightning «Ist das noch Indie?!»  Wir bringen SexyBack! Am Samstag, den 09. Januar, verwandelt sich unser kleiner Wohlfühlclub in das Epizentrum für pure Nullerjahre-Nostalgie. Mit dem „Millennial Mixtape“ feiern wir den Sound und das Lebensgefühl eines unvergesslich unbeschwerten Jahrzehnts.Drei Floors – Drei Welten Egal, welche Musikrichtung eure Jugend geprägt hat – auf dem „Millennial Mixtape“ finden alle ihre ganz persönlichen absoluten 00er Banger:• Mainflloor: Die Pop-Explosion! – Hier regieren die Königinnen und Könige der Nullerjahre. Tanzt zu Britney Spears, den No Angels, Justin Timberlake, Shakira und der besten Kylie ever.• Radaufloor: Der Hip-Hop & R&B Mix – Hey Ya, willkommen In da Club! Fette Bässe und smoother Groove. Freut euch auf die Tracks von Eminem, 50 Cent, Beyoncé, Nelly und Usher.• Salon: Indie & Rock-Alternative selektiert von Ms Lightning – «Ist das noch Indie?!» Wir sagen: Das ist Disco! Von Arctic Monkeys bis Whitney Houston, von Kraftklub bis Charli XCX und von Two Door Cinema Club bis Nina Chuba wird für alle etwas dabei sein! Die Hardfacts:• Event: Millennial Mixtape – Das Revival der Nullerjahre auf 3 Floors!• Wann: Samstag, 09. Januar 2027, ab 21:00 Uhr• Wo: Frannz Club (in der Kulturbrauerei), Schönhauser Allee 36, 10435 Berlin• Eintritt: Early Bird für 8,00 Euro (nur von 21:00 bis 22:00 Uhr und nur an der Abendkasse), danach regulär 12,00 Euro an der Abendkasse. Sichert euch euren Platz auf der Tanzfläche und spult mit uns das Mixtape eurer Jugend zurück!",
+   "endDate": "2027-01-10T05:00+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/0b549f211e7b44feb9575056c0531dc0_mixtape-januar.jpg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10435",
+     "streetAddress": "Schönhauser Allee 36"
+    },
+    "name": "frannz club berlin"
    },
-   "startDate": "2027-08-06T20:00+0200"
+   "name": "Millennial Mixtape -Das Revival der Nullerjahre auf 3 Floors!",
+   "offers": {
+    "@type": "Offer",
+    "price": "12.00",
+    "priceCurrency": "EUR",
+    "url": "https://shop.copilot.events/frannz/events/e3636ebc-152d-41ce-bc43-009031c7c381",
+    "validFrom": "2027-01-09T21:00+0100"
+   },
+   "startDate": "2027-01-09T21:00+0100"
   }
  },
  "https://rausgegangen.de/events/valentinstag-drag-show-by-duct-tape-2-shows-0/": {
-  "fetched": "2027-01-02T08:56:53+01:00",
+  "fetched": "2027-01-02T16:32:56+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
@@ -791,7 +821,7 @@
   "tickets_ok": true
  },
  "https://rausgegangen.de/events/valentinstag-drag-show-by-duct-tape-2-shows-1/": {
-  "fetched": "2027-01-02T08:56:53+01:00",
+  "fetched": "2027-01-02T16:32:56+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",

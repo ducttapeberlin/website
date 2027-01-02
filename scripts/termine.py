@@ -171,7 +171,9 @@ def when(row):
 def title_html(row):
     page = (row.get("Eventseite") or "").strip()
     title = (row.get("Titel") or "").strip()
-    return link(page, title) if page.startswith("http") else esc(title)
+    # "… Drag Show" bleibt beim Umbruch zusammen (Emanuel 2027-01-02: "Drag" gehört in die zweite Zeile)
+    out = link(page, title) if page.startswith("http") else esc(title)
+    return re.sub(r" Drag Show(?=<|$)", " Drag&nbsp;Show", out)
 
 
 def city(row):

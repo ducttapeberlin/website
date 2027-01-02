@@ -1,36 +1,4 @@
 {
- "https://rausgegangen.de/events/blackblock-by-moderat-5/": {
-  "fetched": "2027-01-01T21:08:35+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Der Klang erreicht Dich aus allen Richtungen. Für BLACKBLOCK lösen Moderat die übliche Trennung zwischen sich und dem Publikum auf und teilen den Raum mit ihren Gästen 👀",
-   "endDate": "2027-10-07T22:00+0200",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/4c5427a734514e7aba3f65e4a68a56ee_blackblock_facebook_1920x1080.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "12435",
-     "streetAddress": "Eichenstraße 4"
-    },
-    "name": "BLACKBLOCK"
-   },
-   "name": "BLACKBLOCK by MODERAT",
-   "offers": {
-    "@type": "Offer",
-    "price": 0,
-    "priceCurrency": "EUR",
-    "validFrom": "2027-10-07T20:00+0200"
-   },
-   "startDate": "2027-10-07T20:00+0200"
-  }
- },
  "https://rausgegangen.de/events/blackblock-by-moderat-7/": {
   "fetched": "2027-01-01T21:08:35+01:00",
   "ld": {
@@ -61,6 +29,48 @@
     "validFrom": "2027-10-14T20:00+0200"
    },
    "startDate": "2027-10-14T20:00+0200"
+  }
+ },
+ "https://rausgegangen.de/events/bruchbude-bis-keiner-mehr-kann-tour-2027-2/": {
+  "fetched": "2027-01-02T02:20:59+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Bevor BRUCHBUDE eine Band waren, machten die Zwillinge Finn und Jonas als Duo Musik. Auf der Bühne hörst Du sie jetzt mit Gitarren, die ordentlich knistern ⚡",
+   "endDate": "2027-10-25T23:00+0200",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/a36d1c51f9934950b0483b34ccbc3e06_facebook-event-header-bruchbude-bis-keiner-mehr-kann-tour-2027-1.jpg"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10997",
+     "streetAddress": "Cuvrystr. 7"
+    },
+    "name": "Lido"
+   },
+   "name": "BRUCHBUDE • BIS KEINER MEHR KANN TOUR 2027",
+   "offers": {
+    "@type": "Offer",
+    "price": "35.10",
+    "priceCurrency": "EUR",
+    "url": "https://bruchbude.krasserstoff.com",
+    "validFrom": "2027-10-25T19:00+0200"
+   },
+   "organizer": {
+    "@type": "Organization",
+    "name": "LANDSTREICHER BOOKING",
+    "url": "https://rausgegangen.de/organizations/landstreicher-booking-ah-fk3y/"
+   },
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "BRUCHBUDE"
+   },
+   "startDate": "2027-10-25T19:00+0200"
   }
  },
  "https://rausgegangen.de/events/drag-bingo-night-bademeister-bar-by-duct-tape-0/": {
@@ -445,6 +455,86 @@
   "tickets": "duct-tape-11",
   "tickets_ok": false
  },
+ "https://rausgegangen.de/events/geheimkonzert-berlin-25-by-rausgegangen-0/": {
+  "fetched": "2027-01-02T02:20:59+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Na Hallo! Es ist wieder so weit: Ein Abend voller Überraschung - denn wer auf der Bühne steht, bleibt bis zum ersten Ton geheim. Wir hatten schon Blond, Berq, Ennio, Futurebae, Jassin, Anais, Katha Pauer & viele mehr zu Gast – und das schon bevor sie die großen Bühnen der Nation gestürmt haben. Also entdecke die Stars von morgen bei unseren Geheimkonzerten. 🪩",
+   "endDate": "2027-02-12T22:15+0100",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/fa5397f4d47c4712bb1c0e6db81ca744_geheimkonzert-kv-hiphop-und-rap-edition-oval.png"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin"
+    },
+    "name": "Secret location"
+   },
+   "name": "Geheimkonzert Berlin | Rap & HipHop Edition",
+   "offers": {
+    "@type": "AggregateOffer",
+    "highPrice": "27.90",
+    "lowPrice": "19.43",
+    "offerCount": 5,
+    "offers": [
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "EARLY BIRD",
+      "price": "21.90",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "REGULAR",
+      "price": "25.90",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "4er FRIENDS BUNDLE",
+      "price": "19.43",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "LAST MINUTE",
+      "price": "27.90",
+      "priceCurrency": "EUR"
+     },
+     {
+      "@type": "Offer",
+      "availabilty": "https://schema.org/InStock",
+      "name": "Mitgegangen",
+      "price": "3.80",
+      "priceCurrency": "EUR"
+     }
+    ],
+    "priceCurrency": "EUR"
+   },
+   "organizer": [
+    {
+     "@type": "Organization",
+     "name": "Rausgegangen Geheimkonzerte",
+     "url": "https://rausgegangen.de/organizations/rausgegangen-geheimkonzerte/"
+    },
+    {
+     "@type": "Organization",
+     "name": "Rausgegangen Geheimkonzerte Berlin",
+     "url": "https://rausgegangen.de/organizations/rausgegangen-geheimkonzerte-3/"
+    }
+   ],
+   "startDate": "2027-02-12T20:00+0100"
+  }
+ },
  "https://rausgegangen.de/events/house-of-pride-hop-berlin-the-main-party-of-berlin-pride-0/": {
   "fetched": "2027-01-01T21:08:35+01:00",
   "ld": {
@@ -535,48 +625,6 @@
   "tickets": "house-of-pride-hop-berlin-the-main-party-of-berlin-pride",
   "tickets_ok": true
  },
- "https://rausgegangen.de/events/jungle-by-night-20/": {
-  "fetched": "2027-01-01T21:08:35+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Endlos durch Feeds scrollen und auf Bestätigung warten: Davon erzählen Jungle by Night auf ihrem Album Bar Dancing. Zum ersten Mal hörst Du die bisher instrumentale Band dabei auch singen 👀",
-   "endDate": "2027-04-16T22:00+0200",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/54717896913a47f9a5cfeeb7863f9732_jbn-bdt_1920x1080_de-dates.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10997",
-     "streetAddress": "Cuvrystr. 7"
-    },
-    "name": "Lido"
-   },
-   "name": "Jungle by Night",
-   "offers": {
-    "@type": "Offer",
-    "price": 0,
-    "priceCurrency": "EUR",
-    "url": "https://tingeltangel.berlin/shows/junglebynight",
-    "validFrom": "2027-04-16T20:00+0200"
-   },
-   "organizer": {
-    "@type": "Organization",
-    "name": "TingelTangel",
-    "url": "https://rausgegangen.de/organizations/tingel-tangel-gmbh/"
-   },
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "Jungle By Night"
-   },
-   "startDate": "2027-04-16T20:00+0200"
-  }
- },
  "https://rausgegangen.de/events/kalin-brothers-first-time-in-berlin-mad-series-0/": {
   "fetched": "2027-01-01T21:08:35+01:00",
   "ld": {
@@ -611,16 +659,16 @@
    "startDate": "2027-01-02T23:00+0100"
   }
  },
- "https://rausgegangen.de/events/mental-health-mindroutineclub-willkommen-2/": {
-  "fetched": "2027-01-01T21:08:35+01:00",
+ "https://rausgegangen.de/events/lucia-tallova-deutsche-bank-artist-of-the-year-2026-100/": {
+  "fetched": "2027-01-02T02:20:59+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Starte 2027 mit einem Raum, in dem du ankommen kannst.🌙 Donnerstagabend, 20 Uhr Du sitzt auf der Couch und denkst: Eigentlich wäre es schön, mal in Ruhe mit Menschen zu sprechen, die zuhören, ohne zu bewerten. Ohne Ratschläge, ohne Small Talk. Aber wo findet man das?Du hast viel im Kopf und niemanden, bei dem du es einfach sagen kannst, ohne dass gleich eine Lösung kommt.Das ist vollkommen normal. Und du bist damit nicht allein.Wir kümmern uns um Job, Wohnung und Kalender. Aber wo ist der Ort, an dem wir einfach mal ehrlich sagen können, wie es uns geht?🌱 Tu dir selbst was Gutes Lern den MindRoutineClub kostenlos kennen, ohne Vorwissen und ohne Druck, in einer kleinen Gruppe von bis zu 15 Personen. Starte mit Mental Health 2027 durch.💡 Warum das wichtig ist Wer sich in einer Gruppe sicher fühlt, kann offener sprechen und besser zuhören. Genau dafür legen wir hier die Grundlage.✅ Was nimmst du mit?🧭 Einen klaren Überblick, wie der MindRoutineClub funktioniert🤝 Die Grundhaltung der Gruppe: Erfahrung statt Rat, kein Urteil, Vertraulichkeit💬 Du übst direkt mit anderen, zuzuhören und von dir zu erzählen🌿 Du lernst, ein Gefühl genau zu benennen🎓 Ein erfahrener Coach führt dich durch den Abend📄 Das Material zum Mitnehmen, damit du zu Hause weitermachen kannst🌱 Du gehst danach gestärkt und mit mehr Klarheit nach Hause und hast etwas für dich getan🗓️ Warum du teilnehmen solltest Weil du die Grundhaltung nicht nur liest, sondern erlebst. Weil andere dir zeigen, wie sie es machen. Und weil ein Termin im Kalender oft der Unterschied ist, ob man etwas für sich tut oder nur darüber nachdenkt.🏡 Das ist der MindRoutineClub Der MindRoutineClub ist ein Raum für mentale Fitness in Berlin-Friedrichshain: moderierte Gruppen-Sessions, in denen du dich austauschst und Neues ausprobierst. Wir glauben, dass mentale Gesundheit nicht erst Behandlung braucht, sondern Pflege, ganz normal und im Alltag. Warm, modern und ohne Therapie-Ton. 👉 Mehr dazu auf https://mindroutineclub.de🕐 Ablauf19:55 Uhr: Treffen im Open Space, wir gehen gemeinsam in den Raum20:00 Uhr: pünktlicher Start21:30 Uhr: Ende📍 Wann und wo Dienstag, 8. Dezember 2026 und Montag, 14. Dezember 2026, jeweils 19:55 bis 21:30 Uhr Papillon Tanz, Boxhagener Str. 18, 2. HH, 1. OG, 10245 Berlin-Friedrichshain Bis zu 15 Personen⚠️ Wichtig: Bitte sei pünktlich. Wer zu spät kommt, kann leider nicht teilnehmen, weil das den Abend für alle stört. Bring dir bitte Hausschuhe oder dicke Wollsocken mit, denn im Space dürfen wir keine Straßenschuhe tragen.Der Abend ist eine Anregung für den Alltag und ersetzt keine Therapie.",
-   "endDate": "2027-01-05T21:30+0100",
+   "description": "Die Deutsche Bank zeichnet Lucia Tallová als „Artist of the Year“ 2026 aus. 1985 in Bratislava geboren, absolvierte Tallová ihr Studium an der dortigen Kunstakademie und erlangte 2022 internationale Bekanntheit durch ihre Teilnahme an der Biennale in Lyon. Für ihre Collagen nutzt sie Fotografien aus alten Büchern und Zeitschriften, teils kombiniert mit Fundstücken wie Möbelfragmenten und Naturmaterialien. An der Schnittstelle von Malerei, Collage und Installation entfaltet sie eine eindrucksvolle Bildsprache. Dabei befasst sie sich mit Themen wie Ökologie, verdrängten weiblichen Geschichten, Moderne, Verlust und Utopie. Ihre Auszeichnung zur „Künstlerin des Jahres“ würdigt die Relevanz von Tallovás poetischer Auseinandersetzung mit der Fragilität von Erinnerung in einer beschleunigten, digitalen Gegenwart.Eine umfangreiche Einzelpräsentation der Werke von Lucia Tallová wird ab September 2026 im PalaisPopulaire in Berlin zu sehen sein.",
+   "endDate": "2027-01-04T18:00+0100",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/b660f58ecc194236b384dc64f5c9762d_2026-11-19-rausgegangen-willkommen-16x9.jpg"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/eMyqnZCNSKKtma66jSjB_tallova-photo-mironota.jpg"
    ],
    "location": {
     "@type": "Place",
@@ -628,53 +676,73 @@
      "@type": "PostalAddress",
      "addressCountry": "DE",
      "addressLocality": "Berlin",
-     "postalCode": "10245",
-     "streetAddress": "Boxhagener Straße 18"
+     "postalCode": "10117",
+     "streetAddress": "Unter den Linden 5"
     },
-    "name": "MindRoutineClub Friedrichshain / Papillon Tanz"
+    "name": "PalaisPopulaire"
    },
-   "name": "Mental Health - MindRoutineClub Willkommen",
+   "name": "Lucia Tallová: Moving Clouds",
    "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": null,
-    "lowPrice": null,
-    "offerCount": 2,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Standard",
-      "price": "0.00",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Supporter",
-      "price": "10.00",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
+    "@type": "Offer",
+    "price": 0,
+    "priceCurrency": "EUR",
+    "validFrom": "2027-01-04T11:00+0100"
    },
-   "organizer": {
-    "@type": "Organization",
-    "name": "MindRoutineClub",
-    "url": "https://rausgegangen.de/organizations/mindroutineclub/"
-   },
-   "startDate": "2027-01-05T19:55+0100"
+   "startDate": "2027-01-04T11:00+0100"
   }
  },
- "https://rausgegangen.de/events/movie2menu-presents-herr-der-ringe-film-3/": {
-  "fetched": "2027-01-01T21:08:35+01:00",
+ "https://rausgegangen.de/events/maliiik-friends-0/": {
+  "fetched": "2027-01-02T02:20:59+01:00",
   "ld": {
    "@context": "https://schema.org",
    "@type": "Event",
-   "description": "Herr der Ringe (Film) – Movie2Menu Experience Begleite Frodo und die Gefährten vom grünen Auenland bis nach Mordor und schmecke jede Station ihrer Reise. Genau in dem Augenblick, in dem die Speisen und Getränke Mittelerdes auf der Leinwand erscheinen, bringen wir sie frisch an deinen Platz. Ein Kinoabend für alle Sinne. Movie2Menu ist kein klassisches Dinner, sondern ein immersives Erlebnis, bei dem Kino und Kulinarik zu einer neuen Form der Erlebnisgastronomie verschmelzen. Filmbeginn ist immer 30 Minuten nach Einlass. Einlass: 18:30 Uhr - 18:45 UhrFilmbegin: 19:00 Uhr Dauer: ca. 3 Stunden 30 Minuten Wir bieten sowohl alkoholische als auch alkoholfreie Begleitung an – bitte bei der Buchung auswählen.",
-   "endDate": "2027-05-10T06:00+0200",
+   "description": "Rap und Bass gehören bei *maliiik zusammen. Der Berliner Musiker hat mit anderen Künstler:innen das Kollektiv GOODCOMPANY. gegründet, bei *maliiik & Friends kannst Du ihn live erleben 👀",
+   "endDate": "2027-04-02T22:00+0200",
    "eventStatus": "https://schema.org/EventScheduled",
    "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/561f3059fe8d4337a4f570ab2ff62336_titelbild_klein.png"
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/1bd6363e66f349dd9047627c7edc4e5c_maliiik_smile2_sl3py_boy.png"
+   ],
+   "location": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE",
+     "addressLocality": "Berlin",
+     "postalCode": "10243",
+     "streetAddress": "Am Wriezener Bahnhof"
+    },
+    "name": "Kantine am Berghain Berlin"
+   },
+   "name": "*maliiik & Friends",
+   "offers": {
+    "@type": "Offer",
+    "price": "27.50",
+    "priceCurrency": "EUR",
+    "url": "https://chimperator-tickets.de/maliiik",
+    "validFrom": "2027-04-02T19:00+0200"
+   },
+   "organizer": {
+    "@type": "Organization",
+    "name": "Chimperator Live GmbH - Touring",
+    "url": "https://rausgegangen.de/organizations/chimperator-live-gmbh-touring/"
+   },
+   "performer": {
+    "@type": "PerformingGroup",
+    "name": "*maliiik"
+   },
+   "startDate": "2027-04-02T19:00+0200"
+  }
+ },
+ "https://rausgegangen.de/events/movie2menu-presents-harry-potter-und-die-kammer-des-schrecke-4/": {
+  "fetched": "2027-01-02T02:20:59+01:00",
+  "ld": {
+   "@context": "https://schema.org",
+   "@type": "Event",
+   "description": "Harry Potter und die Kammer des Schreckens – Movie2Menu Experience Begleite Harry, Ron und Hermine zurück nach Hogwarts, wenn sich die Kammer des Schreckens öffnet und schmecke jedes Abenteuer mit. Genau in dem Augenblick, in dem die magischen Speisen und Getränke auf der Leinwand erscheinen, bringen wir sie frisch an deinen Platz. Movie2Menu ist kein klassisches Dinner, sondern ein immersives Erlebnis, bei dem Kino und Kulinarik zu einer neuen Form der Erlebnisgastronomie verschmelzen.Filmbeginn ist immer 30 Minuten nach Einlass.Einlass: 18:30 Uhr - 18:45 UhrFilmbegin: 19:00 Uhr Dauer: ca. 3 Stunden  Wir bieten sowohl alkoholische als auch alkoholfreie Begleitung an – bitte bei der Buchung auswählen.",
+   "endDate": "2027-06-25T06:00+0200",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "image": [
+    "https://s3.eu-central-1.amazonaws.com/rausgegangen/779d240c5aae4608ac7897e20d785163_titelbild.png"
    ],
    "location": {
     "@type": "Place",
@@ -687,7 +755,7 @@
     },
     "name": "studio32"
    },
-   "name": "Movie2Menu presents: Herr der Ringe (Film)",
+   "name": "Movie2Menu presents: Harry Potter und die Kammer des Schreckens",
    "offers": {
     "@type": "AggregateOffer",
     "highPrice": null,
@@ -744,110 +812,7 @@
      "url": "https://rausgegangen.de/organizations/p-team-movie2menu-gmbh/"
     }
    ],
-   "startDate": "2027-05-09T18:00+0200"
-  }
- },
- "https://rausgegangen.de/events/speed-dating-berlin-20-35-jahre-2/": {
-  "fetched": "2027-01-01T21:08:35+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Was fragst Du jemanden, den Du gerade erst kennengelernt hast? Bei dieser Ausgabe fürs heterosexuelle Dating bekommst Du Anregungen für die kurzen Gespräche, falls Dir der Einstieg schwerfällt 👀",
-   "endDate": "2027-01-19T23:00+0100",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/YHsOcABSsCHTKph7xjgw_speeddating260806templatebannerapp-1-1.png"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10625",
-     "streetAddress": "Kantstraße 127"
-    },
-    "name": "Dufte Berlin"
-   },
-   "name": "SPEED DATING Berlin | 20 - 35 Jahre",
-   "offers": {
-    "@type": "AggregateOffer",
-    "highPrice": null,
-    "lowPrice": null,
-    "offerCount": 2,
-    "offers": [
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Ticket | Ich bin ein Mann",
-      "price": "24.90",
-      "priceCurrency": "EUR"
-     },
-     {
-      "@type": "Offer",
-      "availabilty": "https://schema.org/InStock",
-      "name": "Ticket | Ich bin eine Frau",
-      "price": "24.90",
-      "priceCurrency": "EUR"
-     }
-    ],
-    "priceCurrency": "EUR"
-   },
-   "organizer": [
-    {
-     "@type": "Organization",
-     "name": "Rausgegangen Events",
-     "url": "https://rausgegangen.de/organizations/rausgegangen-events/"
-    },
-    {
-     "@type": "Organization",
-     "name": "Speed Dating by Rausgegangen",
-     "url": "https://rausgegangen.de/organizations/speed-dating-by-rausgegangen/"
-    }
-   ],
-   "startDate": "2027-01-19T19:30+0100"
-  }
- },
- "https://rausgegangen.de/events/tosha-offscript-show-0/": {
-  "fetched": "2027-01-01T21:08:35+01:00",
-  "ld": {
-   "@context": "https://schema.org",
-   "@type": "Event",
-   "description": "Toshas Stimme pendelt zwischen Autotune und trockenem Flow. Bei ihrer ersten eigenen Show als Hauptact in Berlin kannst Du hören, wie sie das mit melodischem Trap verbindet 🎟️",
-   "endDate": "2027-04-29T06:00+0200",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "image": [
-    "https://s3.eu-central-1.amazonaws.com/rausgegangen/1ec8f2316de54f23aa9b105f4d70ba91_01_credit_keabartsch.jpg"
-   ],
-   "location": {
-    "@type": "Place",
-    "address": {
-     "@type": "PostalAddress",
-     "addressCountry": "DE",
-     "addressLocality": "Berlin",
-     "postalCode": "10999",
-     "streetAddress": "Skalitzer Str. 134"
-    },
-    "name": "Monarch"
-   },
-   "name": "tosha - OFFSCRIPT SHOW",
-   "offers": {
-    "@type": "Offer",
-    "price": "25.20",
-    "priceCurrency": "EUR",
-    "url": "https://vvk.link/4tgvt4g",
-    "validFrom": "2027-04-28T20:00+0200"
-   },
-   "organizer": {
-    "@type": "Organization",
-    "name": "eskapaden booking",
-    "url": "https://rausgegangen.de/organizations/page-for-team-eskapaden-booking-1/"
-   },
-   "performer": {
-    "@type": "PerformingGroup",
-    "name": "tosha"
-   },
-   "startDate": "2027-04-28T20:00+0200"
+   "startDate": "2027-06-24T18:30+0200"
   }
  },
  "https://rausgegangen.de/events/valentinstag-drag-show-by-duct-tape-2-shows-0/": {
